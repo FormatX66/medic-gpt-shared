@@ -1,5 +1,5 @@
 {
- "generated_ts": 1795885488,
+ "generated_ts": 1795890887,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3159,7 +3159,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1795890884
   },
   {
    "id": "cal-383b98aecb99af10",
@@ -3178,6 +3180,17 @@
    "owner": "medic",
    "eta_ts": 1795896000,
    "escalate_ts": 1795896000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-ae98e1a2bcf71506",
+   "title": "Refractive map \u2014 step 2: Process the calibration walk against the captured baseline",
+   "owner": "medic",
+   "eta_ts": 1795899600,
+   "escalate_ts": 1795899600,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
