@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795889454,
+ "generated_ts": 1795891254,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-r75sj6jdh5843ofu",
-   "title": "Process sample emails \u2014 midday",
-   "owner": "crew",
-   "eta_ts": 1795890600,
-   "source": "planned-work-calendar",
-   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261128T180000Z"
-  },
   {
    "id": "cal-kf8m5q279lscmbj7",
    "title": "GameGPT live NMS edits \u2014 step 4: Back up save and execute the one approved edit through the guarded pipeline",
@@ -193,6 +185,22 @@
    "eta_ts": 1796063400,
    "source": "planned-work-calendar",
    "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261130T180000Z"
+  },
+  {
+   "id": "cal-e2fq3rsc181gf2mb",
+   "title": "Project 255 \u2014 step 3: Re-score the broker exposure for both sites and record whether the fog landed",
+   "owner": "crew",
+   "eta_ts": 1796065200,
+   "source": "planned-work-calendar",
+   "event_id": "e2fq3rsc181gf2mbb712buh758"
+  },
+  {
+   "id": "cal-mm2tv82d6m7mp0fm",
+   "title": "Minecraft chat-to-game side quest \u2014 step 4: Send one allowed command through bridge and capture chat-to-world correlated receipt",
+   "owner": "crew",
+   "eta_ts": 1796065200,
+   "source": "planned-work-calendar",
+   "event_id": "mm2tv82d6m7mp0fmpgjbkpogg8"
   }
  ]
 }
