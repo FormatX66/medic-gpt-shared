@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795891254,
+ "generated_ts": 1795893047,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-kf8m5q279lscmbj7",
-   "title": "GameGPT live NMS edits \u2014 step 4: Back up save and execute the one approved edit through the guarded pipeline",
-   "owner": "crew",
-   "eta_ts": 1795892400,
-   "source": "planned-work-calendar",
-   "event_id": "kf8m5q279lscmbj725bcamb44g"
-  },
   {
    "id": "cal-eorevbn45291kfc5",
    "title": "GameGPT live NMS edits \u2014 step 5: Independently compare intended effect, save integrity and grant consumption; verify rollback evidence",
