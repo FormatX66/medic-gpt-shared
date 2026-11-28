@@ -1,5 +1,5 @@
 {
- "generated_ts": 1795893047,
+ "generated_ts": 1795894853,
  "horizon_h": 48,
  "items": [
   {
@@ -193,6 +193,14 @@
    "eta_ts": 1796065200,
    "source": "planned-work-calendar",
    "event_id": "mm2tv82d6m7mp0fmpgjbkpogg8"
+  },
+  {
+   "id": "cal-p9ev93danr2apqf4",
+   "title": "Minecraft chat-to-game side quest \u2014 step 5: Verify one intended in-world effect and no duplicate action; inspect rollback",
+   "owner": "crew",
+   "eta_ts": 1796068800,
+   "source": "planned-work-calendar",
+   "event_id": "p9ev93danr2apqf4fqkto3hggk"
   }
  ]
 }
