@@ -1,5 +1,5 @@
 {
- "generated_ts": 1795963254,
+ "generated_ts": 1795966845,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3208,6 +3208,28 @@
    "escalate_ts": 1795899600,
    "state": "held",
    "t_claimed": 1795894859,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-a9042bcdf5ea8e24",
+   "title": "Process sample emails \u2014 evening",
+   "owner": "crew",
+   "eta_ts": 1795905000,
+   "escalate_ts": 1795905000,
+   "state": "held",
+   "t_claimed": 1795966845,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-c5c8a08e4748b992",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1795960200,
+   "escalate_ts": 1795960200,
+   "state": "held",
+   "t_claimed": 1795966845,
    "t_effect": null,
    "source": "planned-work-calendar"
   }
