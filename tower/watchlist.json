@@ -1,23 +1,7 @@
 {
- "generated_ts": 1795959650,
+ "generated_ts": 1795961442,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bp2sbbsj0elgghf4",
-   "title": "Vet Samples prospects",
-   "owner": "crew",
-   "eta_ts": 1795960200,
-   "source": "planned-work-calendar",
-   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261129T133000Z"
-  },
-  {
-   "id": "cal-u1s13r0voggomob1",
-   "title": "GameGPT R&D discovery copilot \u2014 step 1: Locate existing laptop findings/profile files read-only and record provenance/version",
-   "owner": "crew",
-   "eta_ts": 1795960800,
-   "source": "planned-work-calendar",
-   "event_id": "u1s13r0voggomob13ol5n6j5l8"
-  },
   {
    "id": "cal-ap7ca5ev74e5553r",
    "title": "ORM daemon round-robin \u2014 crew design review (plausibility, hiccups, bottlenecks, build preplan); returns due, Medic synthesis",
@@ -209,6 +193,14 @@
    "eta_ts": 1796133000,
    "source": "planned-work-calendar",
    "event_id": "bp2sbbsj0elgghf4q384807m8k_20261201T133000Z"
+  },
+  {
+   "id": "cal-bcvd6iakvgodj3sv",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796135400,
+   "source": "planned-work-calendar",
+   "event_id": "bcvd6iakvgodj3svvuflece30k_20261201T140000Z"
   }
  ]
 }
