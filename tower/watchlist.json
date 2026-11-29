@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795970447,
+ "generated_ts": 1795972246,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-0jga3h7mu67e1jc8",
-   "title": "Refractive map \u2014 step 3: Closing \u2014 the map is calibrated against the walk data and the result recorded; verified by Medic",
-   "owner": "crew",
-   "eta_ts": 1795971600,
-   "source": "planned-work-calendar",
-   "event_id": "0jga3h7mu67e1jc83ficsv1m8c"
-  },
   {
    "id": "cal-v3gbq4js8qtekhbh",
    "title": "GameGPT R&D discovery copilot \u2014 step 4: Replay profile fixtures with address mismatch and version-drift cases; quarantine mismatches",
