@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795977639,
+ "generated_ts": 1795981239,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-63ike4efuuki0vhn",
-   "title": "GameGPT R&D discovery copilot \u2014 step 5: Review provenance and reproduce selected fixture results independently",
-   "owner": "crew",
-   "eta_ts": 1795980600,
-   "source": "planned-work-calendar",
-   "event_id": "63ike4efuuki0vhns6eq8qarko"
-  },
   {
    "id": "cal-bornoimsclsd8sl9",
    "title": "GameGPT R&D discovery copilot \u2014 step 6: Close discovery handoff with tested profiles, evidence index and explicit unknowns; verifier Medic",
@@ -177,6 +169,14 @@
    "eta_ts": 1796151600,
    "source": "planned-work-calendar",
    "event_id": "egqe235ft4jprttf7afartac4o"
+  },
+  {
+   "id": "cal-vqmvm3m1300541kr",
+   "title": "NMS AI Sentinel companion \u2014 step 5: Check build hashes and behavior evidence independently against checklist",
+   "owner": "crew",
+   "eta_ts": 1796155200,
+   "source": "planned-work-calendar",
+   "event_id": "vqmvm3m1300541krcuuliji0c8"
   }
  ]
 }
