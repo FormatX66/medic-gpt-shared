@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795968644,
+ "generated_ts": 1795970447,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-rdu1991bl9h8fkgn",
-   "title": "GameGPT R&D discovery copilot \u2014 step 3: Map recovered findings to exact versioned profiles and mark stale/unproven entries",
-   "owner": "crew",
-   "eta_ts": 1795969800,
-   "source": "planned-work-calendar",
-   "event_id": "rdu1991bl9h8fkgnfh5ptls81o"
-  },
   {
    "id": "cal-0jga3h7mu67e1jc8",
    "title": "Refractive map \u2014 step 3: Closing \u2014 the map is calibrated against the walk data and the result recorded; verified by Medic",
