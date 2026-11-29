@@ -1,5 +1,5 @@
 {
- "generated_ts": 1795966838,
+ "generated_ts": 1795968644,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,14 @@
    "eta_ts": 1796137200,
    "source": "planned-work-calendar",
    "event_id": "ilbkdk4c32gfc0h5gb1p4jj9k4"
+  },
+  {
+   "id": "cal-kp0aboubmqo55t3p",
+   "title": "NMS AI Sentinel companion \u2014 step 2: Bind Bruce's observations to exact mod/build/save version and reproduce failures in available fixtures",
+   "owner": "crew",
+   "eta_ts": 1796142600,
+   "source": "planned-work-calendar",
+   "event_id": "kp0aboubmqo55t3pv9hj8l80fk"
   }
  ]
 }
