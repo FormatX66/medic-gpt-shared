@@ -1,5 +1,5 @@
 {
- "generated_ts": 1795981239,
+ "generated_ts": 1795984844,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,14 @@
    "eta_ts": 1796155200,
    "source": "planned-work-calendar",
    "event_id": "vqmvm3m1300541krcuuliji0c8"
+  },
+  {
+   "id": "cal-1n6mll8o6k2jn2ab",
+   "title": "NMS AI Sentinel companion \u2014 step 6: Close companion milestone with accepted behavior, recoverable save and documented limits; verifier Medic, acceptance Bruce",
+   "owner": "crew",
+   "eta_ts": 1796158800,
+   "source": "planned-work-calendar",
+   "event_id": "1n6mll8o6k2jn2abrk3mvt6go4"
   }
  ]
 }
