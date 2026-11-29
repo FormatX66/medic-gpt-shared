@@ -1,5 +1,5 @@
 {
- "generated_ts": 1795966845,
+ "generated_ts": 1795977644,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3230,6 +3230,17 @@
    "escalate_ts": 1795960200,
    "state": "held",
    "t_claimed": 1795966845,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-e79ffd0a5d0dd639",
+   "title": "GameGPT R&D discovery copilot \u2014 step 1: Locate existing laptop findings/profile files read-only and record provenance/version",
+   "owner": "rivet",
+   "eta_ts": 1795960800,
+   "escalate_ts": 1795960800,
+   "state": "held",
+   "t_claimed": 1795977644,
    "t_effect": null,
    "source": "planned-work-calendar"
   }
