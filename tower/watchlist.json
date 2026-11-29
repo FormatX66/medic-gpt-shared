@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795975862,
+ "generated_ts": 1795977639,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-r75sj6jdh5843ofu",
-   "title": "Process sample emails \u2014 midday",
-   "owner": "crew",
-   "eta_ts": 1795977000,
-   "source": "planned-work-calendar",
-   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261129T180000Z"
-  },
   {
    "id": "cal-63ike4efuuki0vhn",
    "title": "GameGPT R&D discovery copilot \u2014 step 5: Review provenance and reproduce selected fixture results independently",
@@ -177,6 +169,14 @@
    "eta_ts": 1796149800,
    "source": "planned-work-calendar",
    "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261201T180000Z"
+  },
+  {
+   "id": "cal-egqe235ft4jprttf",
+   "title": "NMS AI Sentinel companion \u2014 step 4: Run the candidate in his backed-up test save and demonstrate companion behavior against the agreed checklist",
+   "owner": "crew",
+   "eta_ts": 1796151600,
+   "source": "planned-work-calendar",
+   "event_id": "egqe235ft4jprttf7afartac4o"
   }
  ]
 }
