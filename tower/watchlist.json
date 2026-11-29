@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795963247,
+ "generated_ts": 1795965047,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-iv1i6sdiubbam7tm",
-   "title": "GameGPT R&D discovery copilot \u2014 step 2: Copy the existing NMS findings/address report into the private handoff if no agent-readable route exists",
-   "owner": "crew",
-   "eta_ts": 1795964400,
-   "source": "planned-work-calendar",
-   "event_id": "iv1i6sdiubbam7tmusebl9e54s"
-  },
   {
    "id": "cal-28eos6ua7fj0rbao",
    "title": "Medic\u2013GPT automated loop \u2014 step 4: Closing \u2014 the claim-or-hold protocol is adopted into the standing notes and the loop's convergence conditions are all met on record; verified by Medic, accepted by Bruce",
