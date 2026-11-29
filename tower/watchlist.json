@@ -1,15 +1,7 @@
 {
- "generated_ts": 1795974048,
+ "generated_ts": 1795975862,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-v3gbq4js8qtekhbh",
-   "title": "GameGPT R&D discovery copilot \u2014 step 4: Replay profile fixtures with address mismatch and version-drift cases; quarantine mismatches",
-   "owner": "crew",
-   "eta_ts": 1795975200,
-   "source": "planned-work-calendar",
-   "event_id": "v3gbq4js8qtekhbhnsos72mivs"
-  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
@@ -177,6 +169,14 @@
    "eta_ts": 1796148000,
    "source": "planned-work-calendar",
    "event_id": "oqimr8arft6lo5dep7gmj1t6n4"
+  },
+  {
+   "id": "cal-r75sj6jdh5843ofu",
+   "title": "Process sample emails \u2014 midday",
+   "owner": "crew",
+   "eta_ts": 1796149800,
+   "source": "planned-work-calendar",
+   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261201T180000Z"
   }
  ]
 }
