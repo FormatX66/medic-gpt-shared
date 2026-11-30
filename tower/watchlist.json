@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796073046,
+ "generated_ts": 1796074843,
  "horizon_h": 48,
  "items": [
   {
@@ -17,6 +17,14 @@
    "eta_ts": 1796133000,
    "source": "planned-work-calendar",
    "event_id": "bp2sbbsj0elgghf4q384807m8k_20261201T133000Z"
+  },
+  {
+   "id": "cal-8r51ectggmr7ku6r",
+   "title": "Offload Governor \u2014 Hex sensor build (Tally)",
+   "owner": "crew",
+   "eta_ts": 1796162400,
+   "source": "planned-work-calendar",
+   "event_id": "8r51ectggmr7ku6r6o8se0sh2k"
   },
   {
    "id": "cal-bcvd6iakvgodj3sv",
@@ -105,6 +113,14 @@
    "eta_ts": 1796220000,
    "source": "planned-work-calendar",
    "event_id": "e1156m4244lb22b1un9nlgjsss"
+  },
+  {
+   "id": "cal-57dq94ulfo1v7klh",
+   "title": "Offload Governor \u2014 actuator build (Medic), report-only gated",
+   "owner": "crew",
+   "eta_ts": 1796248800,
+   "source": "planned-work-calendar",
+   "event_id": "57dq94ulfo1v7klh6p7n6j7708"
   },
   {
    "id": "cal-bcvd6iakvgodj3sv",
