@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796069445,
+ "generated_ts": 1796071254,
  "horizon_h": 48,
  "items": [
   {
@@ -169,6 +169,14 @@
    "eta_ts": 1796241600,
    "source": "planned-work-calendar",
    "event_id": "okc2c6aaovcdacm5fvrjlbiv24"
+  },
+  {
+   "id": "cal-vhtbvm39lrln6trd",
+   "title": "PryMortal Phase 0 prototype \u2014 step 6: Close Phase 0 with runnable prototype, scored comparison, cost ledger and rollback; verifier Medic, acceptance Bruce",
+   "owner": "crew",
+   "eta_ts": 1796245200,
+   "source": "planned-work-calendar",
+   "event_id": "vhtbvm39lrln6trdmctfa767do"
   }
  ]
 }
