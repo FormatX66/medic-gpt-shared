@@ -1,23 +1,7 @@
 {
- "generated_ts": 1796046043,
+ "generated_ts": 1796047847,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-09a5h591lnkm783r",
-   "title": "Minecraft chat-to-game side quest \u2014 step 1: Read bridge source/status and identify one supported offline test command and current failure",
-   "owner": "crew",
-   "eta_ts": 1796047200,
-   "source": "planned-work-calendar",
-   "event_id": "09a5h591lnkm783r6jbr0914u0"
-  },
-  {
-   "id": "cal-bp2sbbsj0elgghf4",
-   "title": "Vet Samples prospects",
-   "owner": "crew",
-   "eta_ts": 1796046600,
-   "source": "planned-work-calendar",
-   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261130T133000Z"
-  },
   {
    "id": "cal-bcvd6iakvgodj3sv",
    "title": "Process sample emails \u2014 morning",
@@ -193,6 +177,14 @@
    "eta_ts": 1796220000,
    "source": "planned-work-calendar",
    "event_id": "e1156m4244lb22b1un9nlgjsss"
+  },
+  {
+   "id": "cal-bcvd6iakvgodj3sv",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796221800,
+   "source": "planned-work-calendar",
+   "event_id": "bcvd6iakvgodj3svvuflece30k_20261202T140000Z"
   }
  ]
 }
