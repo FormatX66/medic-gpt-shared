@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796055046,
+ "generated_ts": 1796056851,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,14 @@
    "eta_ts": 1796225400,
    "source": "planned-work-calendar",
    "event_id": "ahs3ib1mql1un260j38nr2m0i8"
+  },
+  {
+   "id": "cal-4pau1bbkhutoj417",
+   "title": "PryMortal Phase 0 prototype \u2014 step 3: Run bounded bake-off with usage ledger and stop before authorized cap",
+   "owner": "crew",
+   "eta_ts": 1796230800,
+   "source": "planned-work-calendar",
+   "event_id": "4pau1bbkhutoj417rdj12iqc68"
   }
  ]
 }
