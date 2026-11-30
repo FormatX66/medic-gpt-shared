@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796047847,
+ "generated_ts": 1796049642,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1796049000,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261130T140000Z"
-  },
   {
    "id": "cal-n3n6v83aejrpdv4a",
    "title": "Minecraft chat-to-game side quest \u2014 step 2: Repair smallest bridge fault and validate parsing, allowed-command checks and duplicate rejection in fixtures",
