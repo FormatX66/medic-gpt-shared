@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796076652,
+ "generated_ts": 1796078084,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -901,8 +901,8 @@
    "owner": "crew",
    "eta_ts": 1795473000,
    "escalate_ts": 1795473000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796078084,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -2492,7 +2492,7 @@
    "owner": "rivet",
    "eta_ts": 1795644000,
    "escalate_ts": 1795644000,
-   "state": "queued",
+   "state": "done",
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar",
@@ -3507,7 +3507,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796078082
   },
   {
    "id": "cal-97a2fb2e0121d475",
@@ -3515,6 +3517,28 @@
    "owner": "Medic. Build a BLE HID-over-GATT peripheral (keyboard+mouse combo) on BBPI4 (kali-raspberrypi, BlueZ 5.85) so the Pi can inject hardware-level input into Hex, incl. login screen. Recipe-first: adapt the maintained hidbridge project (BlueZ dongle backend, dbus+PyGObject). Deliverables: HID service 0x1812 + DIS + Battery, advertisement \"BBPI4 Keys\", control CLI on the Pi (type/key/move/click), systemd unit enabled only after interactive proof, pairing with Hex as final step (may need one tap from Bruce at Hex). Do not disturb pi-tower. ETA: Pi side verified advertising by ~18:00 EST 2026-11-30.",
    "eta_ts": 1796079600,
    "escalate_ts": 1796079600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-c679c7f1968d8815",
+   "title": "BBPI4 Item 2 \u2014 UxPlay AirPlay receiver (PiTower)",
+   "owner": "crew",
+   "eta_ts": 1796084400,
+   "escalate_ts": 1796084400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8e66bc2aed1228da",
+   "title": "BBPI4 Item 3 \u2014 Echo hub phase 1 (Home Assistant + Alexa Media, desk Echo first)",
+   "owner": "crew",
+   "eta_ts": 1796085300,
+   "escalate_ts": 1796085300,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
