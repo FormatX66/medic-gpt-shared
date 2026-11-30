@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796067648,
+ "generated_ts": 1796069445,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-p9ev93danr2apqf4",
-   "title": "Minecraft chat-to-game side quest \u2014 step 5: Verify one intended in-world effect and no duplicate action; inspect rollback",
-   "owner": "crew",
-   "eta_ts": 1796068800,
-   "source": "planned-work-calendar",
-   "event_id": "p9ev93danr2apqf4fqkto3hggk"
-  },
   {
    "id": "cal-la6psg4nctedqvk9",
    "title": "Minecraft chat-to-game side quest \u2014 step 6: Close bridge milestone with verified local roundtrip and disable/rollback guide; verifier Medic, acceptance Bruce",
