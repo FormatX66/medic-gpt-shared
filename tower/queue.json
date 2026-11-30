@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796072705,
+ "generated_ts": 1796073582,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3119,8 +3119,8 @@
    "owner": "copilot",
    "eta_ts": 1795885200,
    "escalate_ts": 1795885200,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "claimed",
+   "t_claimed": 1796073582,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3609,6 +3609,17 @@
    "source": "planned-work-calendar"
   },
   {
+   "id": "cal-48c2f5896afceca9",
+   "title": "Offload Governor \u2014 Hex sensor build (Tally)",
+   "owner": "crew",
+   "eta_ts": 1796162400,
+   "escalate_ts": 1796162400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
    "id": "cal-072171881f3c74d3",
    "title": "Process sample emails \u2014 evening",
    "owner": "crew",
@@ -3713,6 +3724,17 @@
    "owner": "rivet",
    "eta_ts": 1796245200,
    "escalate_ts": 1796245200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-509763b134a91b11",
+   "title": "Offload Governor \u2014 actuator build (Medic), report-only gated",
+   "owner": "crew",
+   "eta_ts": 1796248800,
+   "escalate_ts": 1796248800,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
