@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796049642,
+ "generated_ts": 1796051476,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,14 @@
    "eta_ts": 1796221800,
    "source": "planned-work-calendar",
    "event_id": "bcvd6iakvgodj3svvuflece30k_20261202T140000Z"
+  },
+  {
+   "id": "cal-ahs3ib1mql1un260",
+   "title": "PryMortal Phase 0 prototype \u2014 step 2: Read Phase 0 design and define comparable fixtures, scoring rubric and stop budget",
+   "owner": "crew",
+   "eta_ts": 1796225400,
+   "source": "planned-work-calendar",
+   "event_id": "ahs3ib1mql1un260j38nr2m0i8"
   }
  ]
 }
