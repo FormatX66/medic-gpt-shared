@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796046050,
+ "generated_ts": 1796047854,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -243,8 +243,8 @@
    "owner": "medic",
    "eta_ts": 1795442400,
    "escalate_ts": 1795442400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796047854,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3263,6 +3263,17 @@
    "escalate_ts": 1795962600,
    "state": "held",
    "t_claimed": 1795979445,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-ffccb5935758eba5",
+   "title": "GameGPT R&D discovery copilot \u2014 step 2: Copy the existing NMS findings/address report into the private handoff if no agent-readable route exists",
+   "owner": "bruce",
+   "eta_ts": 1795964400,
+   "escalate_ts": 1795964400,
+   "state": "held",
+   "t_claimed": 1796047854,
    "t_effect": null,
    "source": "planned-work-calendar"
   }
