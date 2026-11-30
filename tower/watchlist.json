@@ -1,5 +1,5 @@
 {
- "generated_ts": 1795992043,
+ "generated_ts": 1796046043,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,22 @@
    "eta_ts": 1796164200,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261201T220000Z"
+  },
+  {
+   "id": "cal-bp2sbbsj0elgghf4",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796219400,
+   "source": "planned-work-calendar",
+   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261202T133000Z"
+  },
+  {
+   "id": "cal-e1156m4244lb22b1",
+   "title": "PryMortal Phase 0 prototype \u2014 step 1: Set the Titan bake-off maximum spend and permitted paid providers/models, or choose no paid runs",
+   "owner": "crew",
+   "eta_ts": 1796220000,
+   "source": "planned-work-calendar",
+   "event_id": "e1156m4244lb22b1un9nlgjsss"
   }
  ]
 }
