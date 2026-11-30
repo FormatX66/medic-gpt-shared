@@ -1,7 +1,15 @@
 {
- "generated_ts": 1796074843,
+ "generated_ts": 1796076645,
  "horizon_h": 48,
  "items": [
+  {
+   "id": "cal-4a9hic5miqjd1boc",
+   "title": "BBPI4 as BLE keyboard+mouse for Hex (BlueZ HOGP build)",
+   "owner": "crew",
+   "eta_ts": 1796079600,
+   "source": "planned-work-calendar",
+   "event_id": "4a9hic5miqjd1bocjem3at27ko"
+  },
   {
    "id": "cal-ht37mik1jt0ohnn5",
    "title": "Process sample emails \u2014 evening",
@@ -177,6 +185,14 @@
    "eta_ts": 1796245200,
    "source": "planned-work-calendar",
    "event_id": "vhtbvm39lrln6trdmctfa767do"
+  },
+  {
+   "id": "cal-ht37mik1jt0ohnn5",
+   "title": "Process sample emails \u2014 evening",
+   "owner": "crew",
+   "eta_ts": 1796250600,
+   "source": "planned-work-calendar",
+   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261202T220000Z"
   }
  ]
 }
