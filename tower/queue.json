@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796062250,
+ "generated_ts": 1796063686,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -515,8 +515,8 @@
    "owner": "medic",
    "eta_ts": 1795457700,
    "escalate_ts": 1795457700,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796063686,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -528,8 +528,8 @@
    "owner": "medic",
    "eta_ts": 1795457700,
    "escalate_ts": 1795457700,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796063686,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -541,8 +541,8 @@
    "owner": "bruce",
    "eta_ts": 1795458600,
    "escalate_ts": 1795458600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796063686,
    "t_effect": null,
    "source": "planned-work-calendar"
   },
@@ -552,8 +552,8 @@
    "owner": "crew",
    "eta_ts": 1795458600,
    "escalate_ts": 1795458600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796063686,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3429,7 +3429,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796063683
   },
   {
    "id": "cal-20365dbe912ccfa7",
@@ -3492,6 +3494,39 @@
    "owner": "crew",
    "eta_ts": 1796077800,
    "escalate_ts": 1796077800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-48cc7c45dc762972",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796133000,
+   "escalate_ts": 1796133000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-f2d95c46eca7b87a",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796135400,
+   "escalate_ts": 1796135400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-b836d08d6dfd682d",
+   "title": "NMS AI Sentinel companion \u2014 step 1: Load the Mini Minotaur fix in his existing approved NMS test save and report appearance, movement and failures",
+   "owner": "bruce",
+   "eta_ts": 1796137200,
+   "escalate_ts": 1796137200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
