@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796076645,
+ "generated_ts": 1796078446,
  "horizon_h": 48,
  "items": [
   {
@@ -11,12 +11,20 @@
    "event_id": "4a9hic5miqjd1bocjem3at27ko"
   },
   {
-   "id": "cal-ht37mik1jt0ohnn5",
-   "title": "Process sample emails \u2014 evening",
+   "id": "cal-00qs7moc8h77ea6c",
+   "title": "BBPI4 Item 2 \u2014 UxPlay AirPlay receiver (PiTower)",
    "owner": "crew",
-   "eta_ts": 1796077800,
+   "eta_ts": 1796084400,
    "source": "planned-work-calendar",
-   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261130T220000Z"
+   "event_id": "00qs7moc8h77ea6cuk75p4tnqc"
+  },
+  {
+   "id": "cal-hvaj4rn3kode3q4p",
+   "title": "BBPI4 Item 3 \u2014 Echo hub phase 1 (Home Assistant + Alexa Media, desk Echo first)",
+   "owner": "crew",
+   "eta_ts": 1796085300,
+   "source": "planned-work-calendar",
+   "event_id": "hvaj4rn3kode3q4pn14hi2k4gg"
   },
   {
    "id": "cal-bp2sbbsj0elgghf4",
