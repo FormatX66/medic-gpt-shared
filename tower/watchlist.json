@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796078446,
+ "generated_ts": 1796080245,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-4a9hic5miqjd1boc",
-   "title": "BBPI4 as BLE keyboard+mouse for Hex (BlueZ HOGP build)",
-   "owner": "crew",
-   "eta_ts": 1796079600,
-   "source": "planned-work-calendar",
-   "event_id": "4a9hic5miqjd1bocjem3at27ko"
-  },
   {
    "id": "cal-00qs7moc8h77ea6c",
    "title": "BBPI4 Item 2 \u2014 UxPlay AirPlay receiver (PiTower)",
