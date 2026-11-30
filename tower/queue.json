@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796053240,
+ "generated_ts": 1796055053,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -319,8 +319,8 @@
    "owner": "medic",
    "eta_ts": 1795449600,
    "escalate_ts": 1795449600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796055053,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3329,6 +3329,17 @@
    "escalate_ts": 1795977000,
    "state": "held",
    "t_claimed": 1796053240,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-78b179dba27756a6",
+   "title": "GameGPT R&D discovery copilot \u2014 step 5: Review provenance and reproduce selected fixture results independently",
+   "owner": "medic",
+   "eta_ts": 1795980600,
+   "escalate_ts": 1795980600,
+   "state": "held",
+   "t_claimed": 1796055053,
    "t_effect": null,
    "source": "planned-work-calendar"
   }
