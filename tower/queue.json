@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796049649,
+ "generated_ts": 1796051492,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -282,8 +282,8 @@
    "owner": "medic",
    "eta_ts": 1795446000,
    "escalate_ts": 1795446000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796051492,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -306,8 +306,8 @@
    "owner": "medic",
    "eta_ts": 1795446000,
    "escalate_ts": 1795446000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796051492,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3285,6 +3285,39 @@
    "escalate_ts": 1795966800,
    "state": "held",
    "t_claimed": 1796049649,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-86b7cbe7e6d111b2",
+   "title": "GameGPT R&D discovery copilot \u2014 step 3: Map recovered findings to exact versioned profiles and mark stale/unproven entries",
+   "owner": "rivet",
+   "eta_ts": 1795969800,
+   "escalate_ts": 1795969800,
+   "state": "held",
+   "t_claimed": 1796051492,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-21d445a65fa28352",
+   "title": "Refractive map \u2014 step 3: Closing \u2014 the map is calibrated against the walk data and the result recorded; verified by Medic",
+   "owner": "medic",
+   "eta_ts": 1795971600,
+   "escalate_ts": 1795971600,
+   "state": "held",
+   "t_claimed": 1796051492,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d39db290d90ab488",
+   "title": "GameGPT R&D discovery copilot \u2014 step 4: Replay profile fixtures with address mismatch and version-drift cases; quarantine mismatches",
+   "owner": "rivet",
+   "eta_ts": 1795975200,
+   "escalate_ts": 1795975200,
+   "state": "held",
+   "t_claimed": 1796051492,
    "t_effect": null,
    "source": "planned-work-calendar"
   }
