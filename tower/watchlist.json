@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796051476,
+ "generated_ts": 1796055046,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-n3n6v83aejrpdv4a",
-   "title": "Minecraft chat-to-game side quest \u2014 step 2: Repair smallest bridge fault and validate parsing, allowed-command checks and duplicate rejection in fixtures",
-   "owner": "crew",
-   "eta_ts": 1796054400,
-   "source": "planned-work-calendar",
-   "event_id": "n3n6v83aejrpdv4apf9fnd85kk"
-  },
   {
    "id": "cal-ufdriq5po4bmutu6",
    "title": "Minecraft chat-to-game side quest \u2014 step 3: Launch a disposable local Minecraft world and permit the single harmless bridge test",
