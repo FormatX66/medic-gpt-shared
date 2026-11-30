@@ -1,23 +1,7 @@
 {
- "generated_ts": 1796071254,
+ "generated_ts": 1796073046,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-la6psg4nctedqvk9",
-   "title": "Minecraft chat-to-game side quest \u2014 step 6: Close bridge milestone with verified local roundtrip and disable/rollback guide; verifier Medic, acceptance Bruce",
-   "owner": "crew",
-   "eta_ts": 1796072400,
-   "source": "planned-work-calendar",
-   "event_id": "la6psg4nctedqvk906blgdlieo"
-  },
-  {
-   "id": "cal-m8sh55egdneo0g01",
-   "title": "Project 255 \u2014 step 4: Closing \u2014 both shortlist sites are fogged and the re-score is on record (official layer untouched, per the plan); verified by Medic",
-   "owner": "crew",
-   "eta_ts": 1796072400,
-   "source": "planned-work-calendar",
-   "event_id": "m8sh55egdneo0g015v8gfj4ul8"
-  },
   {
    "id": "cal-ht37mik1jt0ohnn5",
    "title": "Process sample emails \u2014 evening",
