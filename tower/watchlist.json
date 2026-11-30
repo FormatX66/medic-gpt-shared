@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796062245,
+ "generated_ts": 1796064047,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-r75sj6jdh5843ofu",
-   "title": "Process sample emails \u2014 midday",
-   "owner": "crew",
-   "eta_ts": 1796063400,
-   "source": "planned-work-calendar",
-   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261130T180000Z"
-  },
   {
    "id": "cal-e2fq3rsc181gf2mb",
    "title": "Project 255 \u2014 step 3: Re-score the broker exposure for both sites and record whether the fog landed",
@@ -185,6 +177,14 @@
    "eta_ts": 1796236200,
    "source": "planned-work-calendar",
    "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261202T180000Z"
+  },
+  {
+   "id": "cal-v9k90lq7l3v1ubu2",
+   "title": "PryMortal Phase 0 prototype \u2014 step 4: Assemble smallest Phase 0 prototype using winning qualified configuration",
+   "owner": "crew",
+   "eta_ts": 1796238000,
+   "source": "planned-work-calendar",
+   "event_id": "v9k90lq7l3v1ubu2fsqhikoqpo"
   }
  ]
 }
