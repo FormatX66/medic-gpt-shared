@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796069084,
+ "generated_ts": 1796071259,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -719,8 +719,8 @@
    "owner": "medic",
    "eta_ts": 1795464900,
    "escalate_ts": 1795464900,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796071259,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -732,8 +732,8 @@
    "owner": "medic",
    "eta_ts": 1795465800,
    "escalate_ts": 1795465800,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796071259,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3643,6 +3643,28 @@
    "owner": "crew",
    "eta_ts": 1796221800,
    "escalate_ts": 1796221800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-b1d5f98e0c60b0ef",
+   "title": "PryMortal Phase 0 prototype \u2014 step 2: Read Phase 0 design and define comparable fixtures, scoring rubric and stop budget",
+   "owner": "rivet",
+   "eta_ts": 1796225400,
+   "escalate_ts": 1796225400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d7fc331c031f61ff",
+   "title": "PryMortal Phase 0 prototype \u2014 step 3: Run bounded bake-off with usage ledger and stop before authorized cap",
+   "owner": "rivet",
+   "eta_ts": 1796230800,
+   "escalate_ts": 1796230800,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
