@@ -1,10 +1,10 @@
 {
- "generated_ts": 1796157641,
+ "generated_ts": 1796159466,
  "horizon_h": 48,
  "items": [
   {
    "id": "cal-8r51ectggmr7ku6r",
-   "title": "Offload Governor \u2014 Hex sensor build (Tally)",
+   "title": "Offload Governor - Hex sensor build (Tally). Package on this machine: C:\\Users\\bruce\\MedicHub\\tally-seat\\hex-sensor\\ - read HANDOFF-BRIEF.md first, build per SENSOR-CONTRACT.md + readings.schema.json in that folder.",
    "owner": "crew",
    "eta_ts": 1796162400,
    "source": "planned-work-calendar",
@@ -25,14 +25,6 @@
    "eta_ts": 1796162400,
    "source": "planned-work-calendar",
    "event_id": "u1giq6sgucdsmjjfesiqhqj6ak"
-  },
-  {
-   "id": "cal-1n6mll8o6k2jn2ab",
-   "title": "NMS AI Sentinel companion \u2014 step 6: Close companion milestone with accepted behavior, recoverable save and documented limits; verifier Medic, acceptance Bruce",
-   "owner": "crew",
-   "eta_ts": 1796158800,
-   "source": "planned-work-calendar",
-   "event_id": "1n6mll8o6k2jn2abrk3mvt6go4"
   },
   {
    "id": "cal-ht37mik1jt0ohnn5",
