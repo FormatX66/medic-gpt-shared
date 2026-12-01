@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796146854,
+ "generated_ts": 1796148647,
  "horizon_h": 48,
  "items": [
   {
@@ -17,14 +17,6 @@
    "eta_ts": 1796162400,
    "source": "planned-work-calendar",
    "event_id": "29bkd9qh1h0kq9ettsgktl4mh8"
-  },
-  {
-   "id": "cal-oqimr8arft6lo5de",
-   "title": "NMS AI Sentinel companion \u2014 step 3: Repair confirmed companion defects and package one reversible candidate with install/uninstall instructions",
-   "owner": "crew",
-   "eta_ts": 1796148000,
-   "source": "planned-work-calendar",
-   "event_id": "oqimr8arft6lo5dep7gmj1t6n4"
   },
   {
    "id": "cal-r75sj6jdh5843ofu",
@@ -217,6 +209,14 @@
    "eta_ts": 1796320800,
    "source": "planned-work-calendar",
    "event_id": "n27ajsk20c0g93dusun0op7chs"
+  },
+  {
+   "id": "cal-r75sj6jdh5843ofu",
+   "title": "Process sample emails \u2014 midday",
+   "owner": "crew",
+   "eta_ts": 1796322600,
+   "source": "planned-work-calendar",
+   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261203T180000Z"
   }
  ]
 }
