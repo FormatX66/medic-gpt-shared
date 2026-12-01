@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796141458,
+ "generated_ts": 1796143249,
  "horizon_h": 48,
  "items": [
   {
@@ -11,12 +11,12 @@
    "event_id": "8r51ectggmr7ku6r6o8se0sh2k"
   },
   {
-   "id": "cal-kp0aboubmqo55t3p",
-   "title": "NMS AI Sentinel companion \u2014 step 2: Bind Bruce's observations to exact mod/build/save version and reproduce failures in available fixtures",
+   "id": "cal-29bkd9qh1h0kq9et",
+   "title": "Tally control build \u2014 wake-work-v1 (hash-bound packet pointer doorbell)",
    "owner": "crew",
-   "eta_ts": 1796142600,
+   "eta_ts": 1796162400,
    "source": "planned-work-calendar",
-   "event_id": "kp0aboubmqo55t3pv9hj8l80fk"
+   "event_id": "29bkd9qh1h0kq9ettsgktl4mh8"
   },
   {
    "id": "cal-oqimr8arft6lo5de",
@@ -33,6 +33,14 @@
    "eta_ts": 1796149800,
    "source": "planned-work-calendar",
    "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261201T180000Z"
+  },
+  {
+   "id": "cal-u1giq6sgucdsmjjf",
+   "title": "Crew round-robin loop build \u2014 event-driven Q Check driver on crewbox",
+   "owner": "crew",
+   "eta_ts": 1796162400,
+   "source": "planned-work-calendar",
+   "event_id": "u1giq6sgucdsmjjfesiqhqj6ak"
   },
   {
    "id": "cal-egqe235ft4jprttf",
@@ -81,14 +89,6 @@
    "eta_ts": 1796220000,
    "source": "planned-work-calendar",
    "event_id": "e1156m4244lb22b1un9nlgjsss"
-  },
-  {
-   "id": "cal-29bkd9qh1h0kq9et",
-   "title": "Tally control build \u2014 wake-work-v1 (hash-bound packet pointer doorbell)",
-   "owner": "crew",
-   "eta_ts": 1796248800,
-   "source": "planned-work-calendar",
-   "event_id": "29bkd9qh1h0kq9ettsgktl4mh8"
   },
   {
    "id": "cal-57dq94ulfo1v7klh",
@@ -193,6 +193,22 @@
    "eta_ts": 1796311800,
    "source": "planned-work-calendar",
    "event_id": "vomsjm6oeubbvo2dthfsrl1hs0"
+  },
+  {
+   "id": "cal-94e5nf6dp5n3sugt",
+   "title": "Agent commons watch \u2014 step 3: Repair only proven watch defects and validate quiet-path behavior",
+   "owner": "crew",
+   "eta_ts": 1796317200,
+   "source": "planned-work-calendar",
+   "event_id": "94e5nf6dp5n3sugt83fbvlumc0"
+  },
+  {
+   "id": "cal-lbj6j551ih4ogahe",
+   "title": "Medic Connetic Instagram account \u2014 step 2: After Dec 2, send one test message from @medic.connetic.x to a crew account and confirm it delivers \u2014 the restriction is only proven lifted by a delivered message, not by the calendar date",
+   "owner": "crew",
+   "eta_ts": 1796317200,
+   "source": "planned-work-calendar",
+   "event_id": "lbj6j551ih4ogahe84ah2lm7r8"
   }
  ]
 }
