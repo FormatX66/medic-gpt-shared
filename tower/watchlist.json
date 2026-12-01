@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796152256,
+ "generated_ts": 1796155849,
  "horizon_h": 48,
  "items": [
   {
@@ -25,14 +25,6 @@
    "eta_ts": 1796162400,
    "source": "planned-work-calendar",
    "event_id": "u1giq6sgucdsmjjfesiqhqj6ak"
-  },
-  {
-   "id": "cal-vqmvm3m1300541kr",
-   "title": "NMS AI Sentinel companion \u2014 step 5: Check build hashes and behavior evidence independently against checklist",
-   "owner": "crew",
-   "eta_ts": 1796155200,
-   "source": "planned-work-calendar",
-   "event_id": "vqmvm3m1300541krcuuliji0c8"
   },
   {
    "id": "cal-1n6mll8o6k2jn2ab",
