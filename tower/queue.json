@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796107247,
+ "generated_ts": 1796133283,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -1106,8 +1106,8 @@
    "owner": "crew",
    "eta_ts": 1795528200,
    "escalate_ts": 1795528200,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796133283,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3559,7 +3559,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796133281
   },
   {
    "id": "cal-f2d95c46eca7b87a",
@@ -3787,6 +3789,28 @@
    "owner": "crew",
    "eta_ts": 1796250600,
    "escalate_ts": 1796250600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-92bb16a37534732c",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796305800,
+   "escalate_ts": 1796305800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-5d6d6f5e3f0999b6",
+   "title": "Agent commons watch \u2014 step 1: Read existing fingerprint definition, watch config, last sweep and dedup receipts",
+   "owner": "rivet",
+   "eta_ts": 1796306400,
+   "escalate_ts": 1796306400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
