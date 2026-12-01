@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796085640,
+ "generated_ts": 1796132443,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,22 @@
    "eta_ts": 1796250600,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261202T220000Z"
+  },
+  {
+   "id": "cal-bp2sbbsj0elgghf4",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796305800,
+   "source": "planned-work-calendar",
+   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261203T133000Z"
+  },
+  {
+   "id": "cal-fuvpl3f3gbagpdgv",
+   "title": "Agent commons watch \u2014 step 1: Read existing fingerprint definition, watch config, last sweep and dedup receipts",
+   "owner": "crew",
+   "eta_ts": 1796306400,
+   "source": "planned-work-calendar",
+   "event_id": "fuvpl3f3gbagpdgvdbk1gtana4"
   }
  ]
 }
