@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796137852,
+ "generated_ts": 1796141458,
  "horizon_h": 48,
  "items": [
   {
@@ -81,6 +81,14 @@
    "eta_ts": 1796220000,
    "source": "planned-work-calendar",
    "event_id": "e1156m4244lb22b1un9nlgjsss"
+  },
+  {
+   "id": "cal-29bkd9qh1h0kq9et",
+   "title": "Tally control build \u2014 wake-work-v1 (hash-bound packet pointer doorbell)",
+   "owner": "crew",
+   "eta_ts": 1796248800,
+   "source": "planned-work-calendar",
+   "event_id": "29bkd9qh1h0kq9ettsgktl4mh8"
   },
   {
    "id": "cal-57dq94ulfo1v7klh",
