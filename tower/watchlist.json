@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796155849,
+ "generated_ts": 1796157641,
  "horizon_h": 48,
  "items": [
   {
@@ -201,6 +201,14 @@
    "eta_ts": 1796324400,
    "source": "planned-work-calendar",
    "event_id": "1mpr5ngm3n3rua3dvhkiaok59s"
+  },
+  {
+   "id": "cal-0o2ro0u6ss3akoo9",
+   "title": "Agent commons watch \u2014 step 5: Close watch qualification with pinned rule, dedup and recovery receipts; verifier Medic",
+   "owner": "crew",
+   "eta_ts": 1796331600,
+   "source": "planned-work-calendar",
+   "event_id": "0o2ro0u6ss3akoo96u4qp92hjs"
   }
  ]
 }
