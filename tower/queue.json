@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796152264,
+ "generated_ts": 1796154049,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -1510,8 +1510,8 @@
    "owner": "gemini",
    "eta_ts": 1795548600,
    "escalate_ts": 1795548600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796154049,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
