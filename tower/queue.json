@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796145047,
+ "generated_ts": 1796146862,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -1371,8 +1371,8 @@
    "owner": "medic",
    "eta_ts": 1795541400,
    "escalate_ts": 1795541400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796146862,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3881,6 +3881,17 @@
    "owner": "medic",
    "eta_ts": 1796317200,
    "escalate_ts": 1796317200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-30e4796144dc677e",
+   "title": "Medic Connetic Instagram account \u2014 step 3: Close the project \u2014 done = profile verified public with the hold cleared (Step 1) and messaging proven working by the delivered test (Step 2); verifier is the receiving crew account's owne...",
+   "owner": "medic",
+   "eta_ts": 1796320800,
+   "escalate_ts": 1796320800,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
