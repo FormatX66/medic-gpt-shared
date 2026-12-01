@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796132443,
+ "generated_ts": 1796134255,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bp2sbbsj0elgghf4",
-   "title": "Vet Samples prospects",
-   "owner": "crew",
-   "eta_ts": 1796133000,
-   "source": "planned-work-calendar",
-   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261201T133000Z"
-  },
   {
    "id": "cal-8r51ectggmr7ku6r",
    "title": "Offload Governor \u2014 Hex sensor build (Tally)",
@@ -193,6 +185,14 @@
    "eta_ts": 1796306400,
    "source": "planned-work-calendar",
    "event_id": "fuvpl3f3gbagpdgvdbk1gtana4"
+  },
+  {
+   "id": "cal-bcvd6iakvgodj3sv",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796308200,
+   "source": "planned-work-calendar",
+   "event_id": "bcvd6iakvgodj3svvuflece30k_20261203T140000Z"
   }
  ]
 }
