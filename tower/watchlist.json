@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796148647,
+ "generated_ts": 1796150454,
  "horizon_h": 48,
  "items": [
   {
@@ -17,14 +17,6 @@
    "eta_ts": 1796162400,
    "source": "planned-work-calendar",
    "event_id": "29bkd9qh1h0kq9ettsgktl4mh8"
-  },
-  {
-   "id": "cal-r75sj6jdh5843ofu",
-   "title": "Process sample emails \u2014 midday",
-   "owner": "crew",
-   "eta_ts": 1796149800,
-   "source": "planned-work-calendar",
-   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261201T180000Z"
   },
   {
    "id": "cal-u1giq6sgucdsmjjf",
@@ -217,6 +209,14 @@
    "eta_ts": 1796322600,
    "source": "planned-work-calendar",
    "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261203T180000Z"
+  },
+  {
+   "id": "cal-1mpr5ngm3n3rua3d",
+   "title": "Agent commons watch \u2014 step 4: Independently review one existing sweep and fixture evidence against full fingerprint rule",
+   "owner": "crew",
+   "eta_ts": 1796324400,
+   "source": "planned-work-calendar",
+   "event_id": "1mpr5ngm3n3rua3dvhkiaok59s"
   }
  ]
 }
