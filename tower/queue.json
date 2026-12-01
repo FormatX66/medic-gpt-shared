@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796148289,
+ "generated_ts": 1796150088,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -1397,8 +1397,8 @@
    "owner": "crew",
    "eta_ts": 1795545000,
    "escalate_ts": 1795545000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796150088,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3622,7 +3622,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796150080
   },
   {
    "id": "cal-49049903a0f0a5bd",
@@ -3905,6 +3907,17 @@
    "owner": "crew",
    "eta_ts": 1796322600,
    "escalate_ts": 1796322600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d70647d1b5a7c102",
+   "title": "Agent commons watch \u2014 step 4: Independently review one existing sweep and fixture evidence against full fingerprint rule",
+   "owner": "medic",
+   "eta_ts": 1796324400,
+   "escalate_ts": 1796324400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
