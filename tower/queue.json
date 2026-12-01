@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796137861,
+ "generated_ts": 1796141320,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3778,6 +3778,17 @@
    "id": "cal-509763b134a91b11",
    "title": "Offload Governor \u2014 actuator build (Medic), report-only gated",
    "owner": "crew",
+   "eta_ts": 1796248800,
+   "escalate_ts": 1796248800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8de030524b4061ea",
+   "title": "Tally control build \u2014 wake-work-v1 (hash-bound packet pointer doorbell)",
+   "owner": "medic",
    "eta_ts": 1796248800,
    "escalate_ts": 1796248800,
    "state": "queued",
