@@ -1,31 +1,7 @@
 {
- "generated_ts": 1796159466,
+ "generated_ts": 1796163039,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-8r51ectggmr7ku6r",
-   "title": "Offload Governor - Hex sensor build (Tally). Package on this machine: C:\\Users\\bruce\\MedicHub\\tally-seat\\hex-sensor\\ - read HANDOFF-BRIEF.md first, build per SENSOR-CONTRACT.md + readings.schema.json in that folder.",
-   "owner": "crew",
-   "eta_ts": 1796162400,
-   "source": "planned-work-calendar",
-   "event_id": "8r51ectggmr7ku6r6o8se0sh2k"
-  },
-  {
-   "id": "cal-29bkd9qh1h0kq9et",
-   "title": "Tally control build \u2014 wake-work-v1 (hash-bound packet pointer doorbell)",
-   "owner": "crew",
-   "eta_ts": 1796162400,
-   "source": "planned-work-calendar",
-   "event_id": "29bkd9qh1h0kq9ettsgktl4mh8"
-  },
-  {
-   "id": "cal-u1giq6sgucdsmjjf",
-   "title": "Crew round-robin loop build \u2014 event-driven Q Check driver on crewbox",
-   "owner": "crew",
-   "eta_ts": 1796162400,
-   "source": "planned-work-calendar",
-   "event_id": "u1giq6sgucdsmjjfesiqhqj6ak"
-  },
   {
    "id": "cal-ht37mik1jt0ohnn5",
    "title": "Process sample emails \u2014 evening",
@@ -201,6 +177,14 @@
    "eta_ts": 1796331600,
    "source": "planned-work-calendar",
    "event_id": "0o2ro0u6ss3akoo96u4qp92hjs"
+  },
+  {
+   "id": "cal-ht37mik1jt0ohnn5",
+   "title": "Process sample emails \u2014 evening",
+   "owner": "crew",
+   "eta_ts": 1796337000,
+   "source": "planned-work-calendar",
+   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261203T220000Z"
   }
  ]
 }
