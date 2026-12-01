@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796141320,
+ "generated_ts": 1796142883,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3596,7 +3596,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796142881
   },
   {
    "id": "cal-6b6732bbc6bb77c4",
@@ -3657,6 +3659,28 @@
    "id": "cal-48c2f5896afceca9",
    "title": "Offload Governor \u2014 Hex sensor build (Tally)",
    "owner": "crew",
+   "eta_ts": 1796162400,
+   "escalate_ts": 1796162400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8de030524b4061ea",
+   "title": "Tally control build \u2014 wake-work-v1 (hash-bound packet pointer doorbell)",
+   "owner": "medic",
+   "eta_ts": 1796162400,
+   "escalate_ts": 1796162400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-b8473988204d3b3c",
+   "title": "Crew round-robin loop build \u2014 event-driven Q Check driver on crewbox",
+   "owner": "medic",
    "eta_ts": 1796162400,
    "escalate_ts": 1796162400,
    "state": "queued",
@@ -3786,17 +3810,6 @@
    "source": "planned-work-calendar"
   },
   {
-   "id": "cal-8de030524b4061ea",
-   "title": "Tally control build \u2014 wake-work-v1 (hash-bound packet pointer doorbell)",
-   "owner": "medic",
-   "eta_ts": 1796248800,
-   "escalate_ts": 1796248800,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
    "id": "cal-5b57a6c0d2d94857",
    "title": "Process sample emails \u2014 evening",
    "owner": "crew",
@@ -3846,6 +3859,28 @@
    "owner": "rivet",
    "eta_ts": 1796311800,
    "escalate_ts": 1796311800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-5aa8f9694c7ad52b",
+   "title": "Agent commons watch \u2014 step 3: Repair only proven watch defects and validate quiet-path behavior",
+   "owner": "rivet",
+   "eta_ts": 1796317200,
+   "escalate_ts": 1796317200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-7d528db7b1131f99",
+   "title": "Medic Connetic Instagram account \u2014 step 2: After Dec 2, send one test message from @medic.connetic.x to a crew account and confirm it delivers \u2014 the restriction is only proven lifted by a delivered message, not by the calendar date",
+   "owner": "medic",
+   "eta_ts": 1796317200,
+   "escalate_ts": 1796317200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
