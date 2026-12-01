@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796143249,
+ "generated_ts": 1796146854,
  "horizon_h": 48,
  "items": [
   {
@@ -209,6 +209,14 @@
    "eta_ts": 1796317200,
    "source": "planned-work-calendar",
    "event_id": "lbj6j551ih4ogahe84ah2lm7r8"
+  },
+  {
+   "id": "cal-n27ajsk20c0g93du",
+   "title": "Medic Connetic Instagram account \u2014 step 3: Close the project \u2014 done = profile verified public with the hold cleared (Step 1) and messaging proven working by the delivered test (Step 2); verifier is the receiving crew account's owne...",
+   "owner": "crew",
+   "eta_ts": 1796320800,
+   "source": "planned-work-calendar",
+   "event_id": "n27ajsk20c0g93dusun0op7chs"
   }
  ]
 }
