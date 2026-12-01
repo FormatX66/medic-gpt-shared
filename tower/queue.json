@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796159159,
+ "generated_ts": 1796159399,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3665,8 +3665,8 @@
   },
   {
    "id": "cal-48c2f5896afceca9",
-   "title": "Offload Governor \u2014 Hex sensor build (Tally)",
-   "owner": "copilot/tally",
+   "title": "Offload Governor - Hex sensor build (Tally). Package on this machine: C:\\Users\\bruce\\MedicHub\\tally-seat\\hex-sensor\\ - read HANDOFF-BRIEF.md first, build per SENSOR-CONTRACT.md + readings.schema.json in that folder.",
+   "owner": "tally",
    "eta_ts": 1796162400,
    "escalate_ts": 1796162400,
    "state": "queued",
