@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796150454,
+ "generated_ts": 1796152256,
  "horizon_h": 48,
  "items": [
   {
@@ -25,14 +25,6 @@
    "eta_ts": 1796162400,
    "source": "planned-work-calendar",
    "event_id": "u1giq6sgucdsmjjfesiqhqj6ak"
-  },
-  {
-   "id": "cal-egqe235ft4jprttf",
-   "title": "NMS AI Sentinel companion \u2014 step 4: Run the candidate in his backed-up test save and demonstrate companion behavior against the agreed checklist",
-   "owner": "crew",
-   "eta_ts": 1796151600,
-   "source": "planned-work-calendar",
-   "event_id": "egqe235ft4jprttf7afartac4o"
   },
   {
    "id": "cal-vqmvm3m1300541kr",
