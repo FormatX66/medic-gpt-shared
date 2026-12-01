@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796136051,
+ "generated_ts": 1796137852,
  "horizon_h": 48,
  "items": [
   {
@@ -9,14 +9,6 @@
    "eta_ts": 1796162400,
    "source": "planned-work-calendar",
    "event_id": "8r51ectggmr7ku6r6o8se0sh2k"
-  },
-  {
-   "id": "cal-ilbkdk4c32gfc0h5",
-   "title": "NMS AI Sentinel companion \u2014 step 1: Load the Mini Minotaur fix in his existing approved NMS test save and report appearance, movement and failures",
-   "owner": "crew",
-   "eta_ts": 1796137200,
-   "source": "planned-work-calendar",
-   "event_id": "ilbkdk4c32gfc0h5gb1p4jj9k4"
   },
   {
    "id": "cal-kp0aboubmqo55t3p",
@@ -185,6 +177,14 @@
    "eta_ts": 1796308200,
    "source": "planned-work-calendar",
    "event_id": "bcvd6iakvgodj3svvuflece30k_20261203T140000Z"
+  },
+  {
+   "id": "cal-vomsjm6oeubbvo2d",
+   "title": "Agent commons watch \u2014 step 2: Test full-match, partial-match, stale-source and duplicate cases in fixtures",
+   "owner": "crew",
+   "eta_ts": 1796311800,
+   "source": "planned-work-calendar",
+   "event_id": "vomsjm6oeubbvo2dthfsrl1hs0"
   }
  ]
 }
