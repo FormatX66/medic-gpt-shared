@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796085584,
+ "generated_ts": 1796087446,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -975,8 +975,8 @@
    "owner": "bruce",
    "eta_ts": 1795482000,
    "escalate_ts": 1795482000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796087446,
    "t_effect": null,
    "source": "planned-work-calendar"
   },
@@ -986,8 +986,8 @@
    "owner": "medic",
    "eta_ts": 1795482000,
    "escalate_ts": 1795482000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796087446,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -999,8 +999,8 @@
    "owner": "bruce",
    "eta_ts": 1795482000,
    "escalate_ts": 1795482000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796087446,
    "t_effect": null,
    "source": "planned-work-calendar"
   },
@@ -1010,8 +1010,8 @@
    "owner": "bruce",
    "eta_ts": 1795482000,
    "escalate_ts": 1795482000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796087446,
    "t_effect": null,
    "source": "planned-work-calendar"
   },
@@ -3543,8 +3543,8 @@
    "owner": "crew",
    "eta_ts": 1796085300,
    "escalate_ts": 1796085300,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796085900,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
