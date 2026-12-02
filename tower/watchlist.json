@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796236848,
+ "generated_ts": 1796238646,
  "horizon_h": 48,
  "items": [
   {
@@ -9,14 +9,6 @@
    "eta_ts": 1796248800,
    "source": "planned-work-calendar",
    "event_id": "57dq94ulfo1v7klh6p7n6j7708"
-  },
-  {
-   "id": "cal-v9k90lq7l3v1ubu2",
-   "title": "PryMortal Phase 0 prototype \u2014 step 4: Assemble smallest Phase 0 prototype using winning qualified configuration",
-   "owner": "crew",
-   "eta_ts": 1796238000,
-   "source": "planned-work-calendar",
-   "event_id": "v9k90lq7l3v1ubu2fsqhikoqpo"
   },
   {
    "id": "cal-okc2c6aaovcdacm5",
