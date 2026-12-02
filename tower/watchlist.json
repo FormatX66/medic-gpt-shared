@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796245844,
+ "generated_ts": 1796249450,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-57dq94ulfo1v7klh",
-   "title": "Offload Governor \u2014 actuator build (Medic), report-only gated",
-   "owner": "crew",
-   "eta_ts": 1796248800,
-   "source": "planned-work-calendar",
-   "event_id": "57dq94ulfo1v7klh6p7n6j7708"
-  },
   {
    "id": "cal-ht37mik1jt0ohnn5",
    "title": "Process sample emails \u2014 evening",
@@ -169,6 +161,14 @@
    "eta_ts": 1796418000,
    "source": "planned-work-calendar",
    "event_id": "6v85qi2ugvfn3e0d29i5bc2j9g"
+  },
+  {
+   "id": "cal-ht37mik1jt0ohnn5",
+   "title": "Process sample emails \u2014 evening",
+   "owner": "crew",
+   "eta_ts": 1796423400,
+   "source": "planned-work-calendar",
+   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261204T220000Z"
   }
  ]
 }
