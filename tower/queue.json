@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796170244,
+ "generated_ts": 1796173853,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -1834,8 +1834,8 @@
    "owner": "bruce",
    "eta_ts": 1795568400,
    "escalate_ts": 1795568400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796173853,
    "t_effect": null,
    "source": "planned-work-calendar"
   },
@@ -1845,8 +1845,8 @@
    "owner": "bruce",
    "eta_ts": 1795568400,
    "escalate_ts": 1795568400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796173853,
    "t_effect": null,
    "source": "planned-work-calendar"
   },
