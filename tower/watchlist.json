@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796235055,
+ "generated_ts": 1796236848,
  "horizon_h": 48,
  "items": [
   {
@@ -9,14 +9,6 @@
    "eta_ts": 1796248800,
    "source": "planned-work-calendar",
    "event_id": "57dq94ulfo1v7klh6p7n6j7708"
-  },
-  {
-   "id": "cal-r75sj6jdh5843ofu",
-   "title": "Process sample emails \u2014 midday",
-   "owner": "crew",
-   "eta_ts": 1796236200,
-   "source": "planned-work-calendar",
-   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261202T180000Z"
   },
   {
    "id": "cal-v9k90lq7l3v1ubu2",
@@ -185,6 +177,14 @@
    "eta_ts": 1796409000,
    "source": "planned-work-calendar",
    "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261204T180000Z"
+  },
+  {
+   "id": "cal-337ndb143shftep5",
+   "title": "Binary dual book cipher \u2014 step 4: Reproduce roundtrip and compare original/decoded bytes independently",
+   "owner": "crew",
+   "eta_ts": 1796410800,
+   "source": "planned-work-calendar",
+   "event_id": "337ndb143shftep5519or06ko8"
   }
  ]
 }
