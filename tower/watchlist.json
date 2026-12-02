@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796164843,
+ "generated_ts": 1796218843,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,22 @@
    "eta_ts": 1796337000,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261203T220000Z"
+  },
+  {
+   "id": "cal-bp2sbbsj0elgghf4",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796392200,
+   "source": "planned-work-calendar",
+   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261204T133000Z"
+  },
+  {
+   "id": "cal-ipabuf4sppktps27",
+   "title": "Binary dual book cipher \u2014 step 1: Provide the two exact book text files he may use and identify their editions",
+   "owner": "crew",
+   "eta_ts": 1796392800,
+   "source": "planned-work-calendar",
+   "event_id": "ipabuf4sppktps271veat9dq8s"
   }
  ]
 }
