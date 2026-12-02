@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796241881,
+ "generated_ts": 1796244046,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4041,6 +4041,17 @@
    "owner": "medic",
    "eta_ts": 1796410800,
    "escalate_ts": 1796410800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-79523b89e35aa243",
+   "title": "Binary dual book cipher \u2014 step 5: Close real-book demonstration with exact inputs, reproducible harness and limits; verifier Medic, acceptance Bruce",
+   "owner": "rivet",
+   "eta_ts": 1796418000,
+   "escalate_ts": 1796418000,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
