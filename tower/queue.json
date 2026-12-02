@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796224261,
+ "generated_ts": 1796225684,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -1978,8 +1978,8 @@
    "owner": "rivet",
    "eta_ts": 1795620600,
    "escalate_ts": 1795620600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796225684,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -1991,8 +1991,8 @@
    "owner": "medic",
    "eta_ts": 1795620600,
    "escalate_ts": 1795620600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796225684,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3759,7 +3759,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796225681
   },
   {
    "id": "cal-d7fc331c031f61ff",
