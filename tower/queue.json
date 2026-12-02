@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796173853,
+ "generated_ts": 1796218850,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3950,6 +3950,28 @@
    "owner": "crew",
    "eta_ts": 1796337000,
    "escalate_ts": 1796337000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-a2adb75f3e34d11e",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796392200,
+   "escalate_ts": 1796392200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8cd1467cf31b9fbe",
+   "title": "Binary dual book cipher \u2014 step 1: Provide the two exact book text files he may use and identify their editions",
+   "owner": "bruce",
+   "eta_ts": 1796392800,
+   "escalate_ts": 1796392800,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
