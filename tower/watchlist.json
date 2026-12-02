@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796220647,
+ "generated_ts": 1796222463,
  "horizon_h": 48,
  "items": [
   {
@@ -9,14 +9,6 @@
    "eta_ts": 1796248800,
    "source": "planned-work-calendar",
    "event_id": "57dq94ulfo1v7klh6p7n6j7708"
-  },
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1796221800,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261202T140000Z"
   },
   {
    "id": "cal-ahs3ib1mql1un260",
