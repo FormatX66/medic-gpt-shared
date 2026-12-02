@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796244046,
+ "generated_ts": 1796245484,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2375,8 +2375,8 @@
    "owner": "medic",
    "eta_ts": 1795640400,
    "escalate_ts": 1795640400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796245484,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -2388,8 +2388,8 @@
    "owner": "medic",
    "eta_ts": 1795640400,
    "escalate_ts": 1795640400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796245484,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -2401,8 +2401,8 @@
    "owner": "medic",
    "eta_ts": 1795640400,
    "escalate_ts": 1795640400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796245484,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -2414,8 +2414,8 @@
    "owner": "medic",
    "eta_ts": 1795640400,
    "escalate_ts": 1795640400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796245484,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3824,7 +3824,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796245481
   },
   {
    "id": "cal-509763b134a91b11",
