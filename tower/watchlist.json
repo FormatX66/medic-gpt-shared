@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796222463,
+ "generated_ts": 1796224254,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,14 @@
    "eta_ts": 1796394600,
    "source": "planned-work-calendar",
    "event_id": "bcvd6iakvgodj3svvuflece30k_20261204T140000Z"
+  },
+  {
+   "id": "cal-8rm1jvksl3o83vue",
+   "title": "Binary dual book cipher \u2014 step 2: Normalize copies under the existing cipher spec and pin input hashes/edition provenance",
+   "owner": "crew",
+   "eta_ts": 1796398200,
+   "source": "planned-work-calendar",
+   "event_id": "8rm1jvksl3o83vuesutkhf0iro"
   }
  ]
 }
