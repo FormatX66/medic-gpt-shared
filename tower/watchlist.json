@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796226046,
+ "generated_ts": 1796229645,
  "horizon_h": 48,
  "items": [
   {
@@ -177,6 +177,14 @@
    "eta_ts": 1796398200,
    "source": "planned-work-calendar",
    "event_id": "8rm1jvksl3o83vuesutkhf0iro"
+  },
+  {
+   "id": "cal-32v54ui2n4fr22dq",
+   "title": "Binary dual book cipher \u2014 step 3: Run real-text encode/decode roundtrip plus wrong-edition and malformed-input cases",
+   "owner": "crew",
+   "eta_ts": 1796403600,
+   "source": "planned-work-calendar",
+   "event_id": "32v54ui2n4fr22dqov81c3818s"
   }
  ]
 }
