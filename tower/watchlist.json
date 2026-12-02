@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796238646,
+ "generated_ts": 1796242247,
  "horizon_h": 48,
  "items": [
   {
@@ -9,14 +9,6 @@
    "eta_ts": 1796248800,
    "source": "planned-work-calendar",
    "event_id": "57dq94ulfo1v7klh6p7n6j7708"
-  },
-  {
-   "id": "cal-okc2c6aaovcdacm5",
-   "title": "PryMortal Phase 0 prototype \u2014 step 5: Reproduce acceptance fixtures and reconcile actual spend to cap",
-   "owner": "crew",
-   "eta_ts": 1796241600,
-   "source": "planned-work-calendar",
-   "event_id": "okc2c6aaovcdacm5fvrjlbiv24"
   },
   {
    "id": "cal-vhtbvm39lrln6trd",
