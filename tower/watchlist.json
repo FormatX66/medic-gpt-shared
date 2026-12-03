@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796335854,
+ "generated_ts": 1796337649,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-ht37mik1jt0ohnn5",
-   "title": "Process sample emails \u2014 evening",
-   "owner": "crew",
-   "eta_ts": 1796337000,
-   "source": "planned-work-calendar",
-   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261203T220000Z"
-  },
   {
    "id": "cal-bp2sbbsj0elgghf4",
    "title": "Vet Samples prospects",
@@ -153,6 +145,14 @@
    "eta_ts": 1796509800,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261205T220000Z"
+  },
+  {
+   "id": "cal-dqoa6pha7377i8om",
+   "title": "Breakout: machine-native process conversion \u2014 step 6: Close conversion project with each approved workflow passing and recoverable configuration; verifier Medic, acceptance Bruce",
+   "owner": "crew",
+   "eta_ts": 1796511600,
+   "source": "planned-work-calendar",
+   "event_id": "dqoa6pha7377i8om94ov7e152k"
   }
  ]
 }
