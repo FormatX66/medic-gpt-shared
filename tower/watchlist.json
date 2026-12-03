@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796325060,
+ "generated_ts": 1796330445,
  "horizon_h": 48,
  "items": [
   {
@@ -145,6 +145,14 @@
    "eta_ts": 1796497200,
    "source": "planned-work-calendar",
    "event_id": "8tld1v6s2j43vq1tcp567tuq28"
+  },
+  {
+   "id": "cal-p97a433m5t0eh5k7",
+   "title": "Breakout: machine-native process conversion \u2014 step 5: Independently verify workflow fixtures and reviewed integration evidence against approved scope",
+   "owner": "crew",
+   "eta_ts": 1796504400,
+   "source": "planned-work-calendar",
+   "event_id": "p97a433m5t0eh5k7bs49icl72g"
   }
  ]
 }
