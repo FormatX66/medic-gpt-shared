@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796307047,
+ "generated_ts": 1796308838,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1796308200,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261203T140000Z"
-  },
   {
    "id": "cal-vomsjm6oeubbvo2d",
    "title": "Agent commons watch \u2014 step 2: Test full-match, partial-match, stale-source and duplicate cases in fixtures",
