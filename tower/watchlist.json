@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796251248,
+ "generated_ts": 1796305287,
  "horizon_h": 48,
  "items": [
   {
@@ -161,6 +161,22 @@
    "eta_ts": 1796423400,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261204T220000Z"
+  },
+  {
+   "id": "cal-bp2sbbsj0elgghf4",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796478600,
+   "source": "planned-work-calendar",
+   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261205T133000Z"
+  },
+  {
+   "id": "cal-tucrq1bk7h5kefnr",
+   "title": "Breakout: machine-native process conversion \u2014 step 1: Inventory current machine-native workflows and cloud-room design from existing sources",
+   "owner": "crew",
+   "eta_ts": 1796479200,
+   "source": "planned-work-calendar",
+   "event_id": "tucrq1bk7h5kefnrvbq2r5v284"
   }
  ]
 }
