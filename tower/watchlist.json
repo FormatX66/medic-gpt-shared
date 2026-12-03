@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796317843,
+ "generated_ts": 1796321443,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-n27ajsk20c0g93du",
-   "title": "Medic Connetic Instagram account \u2014 step 3: Close the project \u2014 done = profile verified public with the hold cleared (Step 1) and messaging proven working by the delivered test (Step 2); verifier is the receiving crew account's owne...",
-   "owner": "crew",
-   "eta_ts": 1796320800,
-   "source": "planned-work-calendar",
-   "event_id": "n27ajsk20c0g93dusun0op7chs"
-  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
@@ -153,6 +145,14 @@
    "eta_ts": 1796490000,
    "source": "planned-work-calendar",
    "event_id": "gi7mq5i9hu65i712thq14q1mm4"
+  },
+  {
+   "id": "cal-r75sj6jdh5843ofu",
+   "title": "Process sample emails \u2014 midday",
+   "owner": "crew",
+   "eta_ts": 1796495400,
+   "source": "planned-work-calendar",
+   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261205T180000Z"
   }
  ]
 }
