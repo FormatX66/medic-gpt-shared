@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796335862,
+ "generated_ts": 1796337285,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2748,8 +2748,8 @@
    "owner": "crew",
    "eta_ts": 1795732200,
    "escalate_ts": 1795732200,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796337285,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3993,7 +3993,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796337283
   },
   {
    "id": "cal-a2adb75f3e34d11e",
@@ -4188,6 +4190,17 @@
    "owner": "crew",
    "eta_ts": 1796509800,
    "escalate_ts": 1796509800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8da5014b445bc4df",
+   "title": "Breakout: machine-native process conversion \u2014 step 6: Close conversion project with each approved workflow passing and recoverable configuration; verifier Medic, acceptance Bruce",
+   "owner": "rivet",
+   "eta_ts": 1796511600,
+   "escalate_ts": 1796511600,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
