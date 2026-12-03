@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796308483,
+ "generated_ts": 1796312084,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2607,8 +2607,8 @@
    "owner": "rivet",
    "eta_ts": 1795707000,
    "escalate_ts": 1795707000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796312084,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3902,7 +3902,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796312081
   },
   {
    "id": "cal-5aa8f9694c7ad52b",
@@ -4108,6 +4110,17 @@
    "owner": "crew",
    "eta_ts": 1796481000,
    "escalate_ts": 1796481000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8249df1d56a8da26",
+   "title": "Breakout: machine-native process conversion \u2014 step 2: Define remaining conversions, exact end-state criteria and interface mapping; file scope for Bruce",
+   "owner": "rivet",
+   "eta_ts": 1796486400,
+   "escalate_ts": 1796486400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
