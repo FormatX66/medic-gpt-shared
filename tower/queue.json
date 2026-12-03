@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796321086,
+ "generated_ts": 1796322885,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2657,8 +2657,8 @@
    "owner": "crew",
    "eta_ts": 1795717800,
    "escalate_ts": 1795717800,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796322885,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -3954,7 +3954,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796322882
   },
   {
    "id": "cal-d70647d1b5a7c102",
@@ -4149,6 +4151,17 @@
    "owner": "crew",
    "eta_ts": 1796495400,
    "escalate_ts": 1796495400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-844021041383a935",
+   "title": "Breakout: machine-native process conversion \u2014 step 4: Implement approved remaining conversions and cloud-room fixture prototype with rollback",
+   "owner": "rivet",
+   "eta_ts": 1796497200,
+   "escalate_ts": 1796497200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
