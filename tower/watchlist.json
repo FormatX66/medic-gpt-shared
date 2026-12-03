@@ -1,23 +1,7 @@
 {
- "generated_ts": 1796305287,
+ "generated_ts": 1796307047,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bp2sbbsj0elgghf4",
-   "title": "Vet Samples prospects",
-   "owner": "crew",
-   "eta_ts": 1796305800,
-   "source": "planned-work-calendar",
-   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261203T133000Z"
-  },
-  {
-   "id": "cal-fuvpl3f3gbagpdgv",
-   "title": "Agent commons watch \u2014 step 1: Read existing fingerprint definition, watch config, last sweep and dedup receipts",
-   "owner": "crew",
-   "eta_ts": 1796306400,
-   "source": "planned-work-calendar",
-   "event_id": "fuvpl3f3gbagpdgvdbk1gtana4"
-  },
   {
    "id": "cal-bcvd6iakvgodj3sv",
    "title": "Process sample emails \u2014 morning",
@@ -177,6 +161,14 @@
    "eta_ts": 1796479200,
    "source": "planned-work-calendar",
    "event_id": "tucrq1bk7h5kefnrvbq2r5v284"
+  },
+  {
+   "id": "cal-bcvd6iakvgodj3sv",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796481000,
+   "source": "planned-work-calendar",
+   "event_id": "bcvd6iakvgodj3svvuflece30k_20261205T140000Z"
   }
  ]
 }
