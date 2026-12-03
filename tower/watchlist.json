@@ -1,23 +1,7 @@
 {
- "generated_ts": 1796316041,
+ "generated_ts": 1796317843,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-94e5nf6dp5n3sugt",
-   "title": "Agent commons watch \u2014 step 3: Repair only proven watch defects and validate quiet-path behavior",
-   "owner": "crew",
-   "eta_ts": 1796317200,
-   "source": "planned-work-calendar",
-   "event_id": "94e5nf6dp5n3sugt83fbvlumc0"
-  },
-  {
-   "id": "cal-lbj6j551ih4ogahe",
-   "title": "Medic Connetic Instagram account \u2014 step 2: After Dec 2, send one test message from @medic.connetic.x to a crew account and confirm it delivers \u2014 the restriction is only proven lifted by a delivered message, not by the calendar date",
-   "owner": "crew",
-   "eta_ts": 1796317200,
-   "source": "planned-work-calendar",
-   "event_id": "lbj6j551ih4ogahe84ah2lm7r8"
-  },
   {
    "id": "cal-n27ajsk20c0g93du",
    "title": "Medic Connetic Instagram account \u2014 step 3: Close the project \u2014 done = profile verified public with the hold cleared (Step 1) and messaging proven working by the delivered test (Step 2); verifier is the receiving crew account's owne...",
