@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796308838,
+ "generated_ts": 1796312445,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-vomsjm6oeubbvo2d",
-   "title": "Agent commons watch \u2014 step 2: Test full-match, partial-match, stale-source and duplicate cases in fixtures",
-   "owner": "crew",
-   "eta_ts": 1796311800,
-   "source": "planned-work-calendar",
-   "event_id": "vomsjm6oeubbvo2dthfsrl1hs0"
-  },
   {
    "id": "cal-94e5nf6dp5n3sugt",
    "title": "Agent commons watch \u2014 step 3: Repair only proven watch defects and validate quiet-path behavior",
@@ -161,6 +153,14 @@
    "eta_ts": 1796481000,
    "source": "planned-work-calendar",
    "event_id": "bcvd6iakvgodj3svvuflece30k_20261205T140000Z"
+  },
+  {
+   "id": "cal-i3ctbk87q660ma9m",
+   "title": "Breakout: machine-native process conversion \u2014 step 2: Define remaining conversions, exact end-state criteria and interface mapping; file scope for Bruce",
+   "owner": "crew",
+   "eta_ts": 1796486400,
+   "source": "planned-work-calendar",
+   "event_id": "i3ctbk87q660ma9mu7bg1l0m9c"
   }
  ]
 }
