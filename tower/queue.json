@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796328640,
+ "generated_ts": 1796330452,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4164,6 +4164,17 @@
    "owner": "rivet",
    "eta_ts": 1796497200,
    "escalate_ts": 1796497200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-7342820a1503e7d9",
+   "title": "Breakout: machine-native process conversion \u2014 step 5: Independently verify workflow fixtures and reviewed integration evidence against approved scope",
+   "owner": "medic",
+   "eta_ts": 1796504400,
+   "escalate_ts": 1796504400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
