@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796312084,
+ "generated_ts": 1796316048,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4121,6 +4121,17 @@
    "owner": "rivet",
    "eta_ts": 1796486400,
    "escalate_ts": 1796486400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-f3e40c5909a233de",
+   "title": "Breakout: machine-native process conversion \u2014 step 3: Approve the enumerated conversion scope/cloud-room behavior and any explicit cost cap",
+   "owner": "bruce",
+   "eta_ts": 1796490000,
+   "escalate_ts": 1796490000,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
