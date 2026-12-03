@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796312445,
+ "generated_ts": 1796316041,
  "horizon_h": 48,
  "items": [
   {
@@ -161,6 +161,14 @@
    "eta_ts": 1796486400,
    "source": "planned-work-calendar",
    "event_id": "i3ctbk87q660ma9mu7bg1l0m9c"
+  },
+  {
+   "id": "cal-gi7mq5i9hu65i712",
+   "title": "Breakout: machine-native process conversion \u2014 step 3: Approve the enumerated conversion scope/cloud-room behavior and any explicit cost cap",
+   "owner": "crew",
+   "eta_ts": 1796490000,
+   "source": "planned-work-calendar",
+   "event_id": "gi7mq5i9hu65i712thq14q1mm4"
   }
  ]
 }
