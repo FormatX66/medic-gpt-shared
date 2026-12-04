@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796392486,
+ "generated_ts": 1796393485,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2800,8 +2800,8 @@
    "owner": "rivet",
    "eta_ts": 1795788000,
    "escalate_ts": 1795788000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796393485,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -4225,6 +4225,17 @@
    "owner": "rivet",
    "eta_ts": 1796565600,
    "escalate_ts": 1796565600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-92e78d2b78334e0e",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796567400,
+   "escalate_ts": 1796567400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
