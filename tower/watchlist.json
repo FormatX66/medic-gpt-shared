@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796416851,
+ "generated_ts": 1796418674,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-6v85qi2ugvfn3e0d",
-   "title": "Binary dual book cipher \u2014 step 5: Close real-book demonstration with exact inputs, reproducible harness and limits; verifier Medic, acceptance Bruce",
-   "owner": "crew",
-   "eta_ts": 1796418000,
-   "source": "planned-work-calendar",
-   "event_id": "6v85qi2ugvfn3e0d29i5bc2j9g"
-  },
   {
    "id": "cal-ht37mik1jt0ohnn5",
    "title": "Process sample emails \u2014 evening",
