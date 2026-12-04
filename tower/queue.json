@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796398483,
+ "generated_ts": 1796400653,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2837,8 +2837,8 @@
    "owner": "rivet",
    "eta_ts": 1795795200,
    "escalate_ts": 1795795200,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796400653,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -4251,6 +4251,17 @@
    "owner": "bruce",
    "eta_ts": 1796569200,
    "escalate_ts": 1796569200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-64d80e1bd1748f81",
+   "title": "Codelation QPU experiments \u2014 step 3: Verify approved existing QPU access and prepare simulator baseline and bounded job specification",
+   "owner": "rivet",
+   "eta_ts": 1796574600,
+   "escalate_ts": 1796574600,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
