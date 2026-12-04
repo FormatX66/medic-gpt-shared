@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796407852,
+ "generated_ts": 1796409282,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2915,8 +2915,8 @@
    "owner": "crew",
    "eta_ts": 1795804200,
    "escalate_ts": 1795804200,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796409282,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -4069,7 +4069,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796409279
   },
   {
    "id": "cal-6367bd739d4ab06f",
@@ -4286,6 +4288,17 @@
    "owner": "crew",
    "eta_ts": 1796581800,
    "escalate_ts": 1796581800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8a6ffe5b8f7f319b",
+   "title": "Codelation QPU experiments \u2014 step 5: Run simulator control, then one approved bounded QPU experiment and capture provider result/usage",
+   "owner": "rivet",
+   "eta_ts": 1796583600,
+   "escalate_ts": 1796583600,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
