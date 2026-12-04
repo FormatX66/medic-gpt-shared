@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796400646,
+ "generated_ts": 1796404238,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-32v54ui2n4fr22dq",
-   "title": "Binary dual book cipher \u2014 step 3: Run real-text encode/decode roundtrip plus wrong-edition and malformed-input cases",
-   "owner": "crew",
-   "eta_ts": 1796403600,
-   "source": "planned-work-calendar",
-   "event_id": "32v54ui2n4fr22dqov81c3818s"
-  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
@@ -161,6 +153,14 @@
    "eta_ts": 1796574600,
    "source": "planned-work-calendar",
    "event_id": "or66kuatf9cup3av0953laccv0"
+  },
+  {
+   "id": "cal-j1iculovqoqgct4o",
+   "title": "Codelation QPU experiments \u2014 step 4: Complete provider sign-in/account consent if required by the approved platform",
+   "owner": "crew",
+   "eta_ts": 1796578200,
+   "source": "planned-work-calendar",
+   "event_id": "j1iculovqoqgct4omtb48oli0g"
   }
  ]
 }
