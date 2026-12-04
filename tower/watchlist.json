@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796409638,
+ "generated_ts": 1796411438,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-337ndb143shftep5",
-   "title": "Binary dual book cipher \u2014 step 4: Reproduce roundtrip and compare original/decoded bytes independently",
-   "owner": "crew",
-   "eta_ts": 1796410800,
-   "source": "planned-work-calendar",
-   "event_id": "337ndb143shftep5519or06ko8"
-  },
   {
    "id": "cal-6v85qi2ugvfn3e0d",
    "title": "Binary dual book cipher \u2014 step 5: Close real-book demonstration with exact inputs, reproducible harness and limits; verifier Medic, acceptance Bruce",
