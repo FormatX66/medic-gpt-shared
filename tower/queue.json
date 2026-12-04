@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796346645,
+ "generated_ts": 1796391650,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4201,6 +4201,28 @@
    "owner": "rivet",
    "eta_ts": 1796511600,
    "escalate_ts": 1796511600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-214ffe1c915dd90e",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796565000,
+   "escalate_ts": 1796565000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-fdeb7dbf737b5bf9",
+   "title": "Codelation QPU experiments \u2014 step 1: Record parked state and preserve existing experiment spec/results without executing or provisioning",
+   "owner": "rivet",
+   "eta_ts": 1796565600,
+   "escalate_ts": 1796565600,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
