@@ -1,23 +1,7 @@
 {
- "generated_ts": 1796391643,
+ "generated_ts": 1796393469,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bp2sbbsj0elgghf4",
-   "title": "Vet Samples prospects",
-   "owner": "crew",
-   "eta_ts": 1796392200,
-   "source": "planned-work-calendar",
-   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261204T133000Z"
-  },
-  {
-   "id": "cal-ipabuf4sppktps27",
-   "title": "Binary dual book cipher \u2014 step 1: Provide the two exact book text files he may use and identify their editions",
-   "owner": "crew",
-   "eta_ts": 1796392800,
-   "source": "planned-work-calendar",
-   "event_id": "ipabuf4sppktps271veat9dq8s"
-  },
   {
    "id": "cal-bcvd6iakvgodj3sv",
    "title": "Process sample emails \u2014 morning",
@@ -169,6 +153,14 @@
    "eta_ts": 1796565000,
    "source": "planned-work-calendar",
    "event_id": "bp2sbbsj0elgghf4q384807m8k_20261206T133000Z"
+  },
+  {
+   "id": "cal-bcvd6iakvgodj3sv",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796567400,
+   "source": "planned-work-calendar",
+   "event_id": "bcvd6iakvgodj3svvuflece30k_20261206T140000Z"
   }
  ]
 }
