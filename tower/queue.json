@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796339473,
+ "generated_ts": 1796346645,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2774,8 +2774,8 @@
    "owner": "Medic",
    "eta_ts": 1795741200,
    "escalate_ts": 1795741200,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796346645,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
