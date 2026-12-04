@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796395236,
+ "generated_ts": 1796398838,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-8rm1jvksl3o83vue",
-   "title": "Binary dual book cipher \u2014 step 2: Normalize copies under the existing cipher spec and pin input hashes/edition provenance",
-   "owner": "crew",
-   "eta_ts": 1796398200,
-   "source": "planned-work-calendar",
-   "event_id": "8rm1jvksl3o83vuesutkhf0iro"
-  },
   {
    "id": "cal-32v54ui2n4fr22dq",
    "title": "Binary dual book cipher \u2014 step 3: Run real-text encode/decode roundtrip plus wrong-edition and malformed-input cases",
