@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796422247,
+ "generated_ts": 1796423689,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2993,8 +2993,8 @@
    "owner": "crew",
    "eta_ts": 1795818600,
    "escalate_ts": 1795818600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796423689,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -4108,7 +4108,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796423683
   },
   {
    "id": "cal-cbdc42016338822d",
@@ -4325,6 +4327,17 @@
    "owner": "crew",
    "eta_ts": 1796596200,
    "escalate_ts": 1796596200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-9c4599937d6d4327",
+   "title": "Codelation QPU experiments \u2014 step 7: Close bounded experiment with reproducible report and cost receipt; verifier Medic, acceptance Bruce",
+   "owner": "rivet",
+   "eta_ts": 1796598000,
+   "escalate_ts": 1796598000,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
