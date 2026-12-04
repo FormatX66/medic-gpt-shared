@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796393485,
+ "generated_ts": 1796394884,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -2813,8 +2813,8 @@
    "owner": "crew",
    "eta_ts": 1795789800,
    "escalate_ts": 1795789800,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796394884,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -4030,7 +4030,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796394882
   },
   {
    "id": "cal-bb2aeed37acb6afd",
@@ -4236,6 +4238,17 @@
    "owner": "crew",
    "eta_ts": 1796567400,
    "escalate_ts": 1796567400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-2ad9872777031a01",
+   "title": "Codelation QPU experiments \u2014 step 2: Explicitly resume QPU experiments and state allowed platform, account action and spend cap",
+   "owner": "bruce",
+   "eta_ts": 1796569200,
+   "escalate_ts": 1796569200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
