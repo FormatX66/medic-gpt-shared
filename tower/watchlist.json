@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796393469,
+ "generated_ts": 1796395236,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1796394600,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261204T140000Z"
-  },
   {
    "id": "cal-8rm1jvksl3o83vue",
    "title": "Binary dual book cipher \u2014 step 2: Normalize copies under the existing cipher spec and pin input hashes/edition provenance",
@@ -161,6 +153,14 @@
    "eta_ts": 1796567400,
    "source": "planned-work-calendar",
    "event_id": "bcvd6iakvgodj3svvuflece30k_20261206T140000Z"
+  },
+  {
+   "id": "cal-t3r2p8dr8d6aimsf",
+   "title": "Codelation QPU experiments \u2014 step 2: Explicitly resume QPU experiments and state allowed platform, account action and spend cap",
+   "owner": "crew",
+   "eta_ts": 1796569200,
+   "source": "planned-work-calendar",
+   "event_id": "t3r2p8dr8d6aimsfreq2hrqh4k"
   }
  ]
 }
