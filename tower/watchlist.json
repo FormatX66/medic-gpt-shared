@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796337649,
+ "generated_ts": 1796391643,
  "horizon_h": 48,
  "items": [
   {
@@ -153,6 +153,22 @@
    "eta_ts": 1796511600,
    "source": "planned-work-calendar",
    "event_id": "dqoa6pha7377i8om94ov7e152k"
+  },
+  {
+   "id": "cal-ai9d1cs2cv5u0hca",
+   "title": "Codelation QPU experiments \u2014 step 1: Record parked state and preserve existing experiment spec/results without executing or provisioning",
+   "owner": "crew",
+   "eta_ts": 1796565600,
+   "source": "planned-work-calendar",
+   "event_id": "ai9d1cs2cv5u0hcahi19eruc4s"
+  },
+  {
+   "id": "cal-bp2sbbsj0elgghf4",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796565000,
+   "source": "planned-work-calendar",
+   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261206T133000Z"
   }
  ]
 }
