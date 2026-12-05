@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796478885,
+ "generated_ts": 1796479486,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3043,8 +3043,8 @@
    "owner": "rivet",
    "eta_ts": 1795874400,
    "escalate_ts": 1795874400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796479486,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -4134,7 +4134,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796479483
   },
   {
    "id": "cal-d82e7d4487cdbbf6",
@@ -4351,6 +4353,28 @@
    "owner": "crew",
    "eta_ts": 1796651400,
    "escalate_ts": 1796651400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d247df8c326154e3",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796653800,
+   "escalate_ts": 1796653800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-39835a44d54627d8",
+   "title": "Offload Governor \u2014 report-only week review",
+   "owner": "crew",
+   "eta_ts": 1796655600,
+   "escalate_ts": 1796655600,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
