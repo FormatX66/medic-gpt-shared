@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796510449,
+ "generated_ts": 1796512266,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-dqoa6pha7377i8om",
-   "title": "Breakout: machine-native process conversion \u2014 step 6: Close conversion project with each approved workflow passing and recoverable configuration; verifier Medic, acceptance Bruce",
-   "owner": "crew",
-   "eta_ts": 1796511600,
-   "source": "planned-work-calendar",
-   "event_id": "dqoa6pha7377i8om94ov7e152k"
-  },
   {
    "id": "cal-ai9d1cs2cv5u0hca",
    "title": "Codelation QPU experiments \u2014 step 1: Record parked state and preserve existing experiment spec/results without executing or provisioning",
