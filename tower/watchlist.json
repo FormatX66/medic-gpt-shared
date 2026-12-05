@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796508644,
+ "generated_ts": 1796510449,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-ht37mik1jt0ohnn5",
-   "title": "Process sample emails \u2014 evening",
-   "owner": "crew",
-   "eta_ts": 1796509800,
-   "source": "planned-work-calendar",
-   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261205T220000Z"
-  },
   {
    "id": "cal-dqoa6pha7377i8om",
    "title": "Breakout: machine-native process conversion \u2014 step 6: Close conversion project with each approved workflow passing and recoverable configuration; verifier Medic, acceptance Bruce",
