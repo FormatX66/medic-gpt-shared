@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796424041,
+ "generated_ts": 1796478041,
  "horizon_h": 48,
  "items": [
   {
@@ -169,6 +169,14 @@
    "eta_ts": 1796598000,
    "source": "planned-work-calendar",
    "event_id": "vpqr7pnr1a9rorq24q8tpuevc8"
+  },
+  {
+   "id": "cal-bp2sbbsj0elgghf4",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796651400,
+   "source": "planned-work-calendar",
+   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261207T133000Z"
   }
  ]
 }
