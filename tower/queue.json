@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796504688,
+ "generated_ts": 1796508652,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4396,6 +4396,17 @@
    "owner": "crew",
    "eta_ts": 1796668200,
    "escalate_ts": 1796668200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-ca3fa226b8412678",
+   "title": "Process sample emails \u2014 evening",
+   "owner": "crew",
+   "eta_ts": 1796682600,
+   "escalate_ts": 1796682600,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
