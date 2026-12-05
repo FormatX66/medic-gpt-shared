@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796433042,
+ "generated_ts": 1796478046,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4338,6 +4338,17 @@
    "owner": "rivet",
    "eta_ts": 1796598000,
    "escalate_ts": 1796598000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d0b63da390f031c4",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796651400,
+   "escalate_ts": 1796651400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
