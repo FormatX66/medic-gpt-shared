@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796496046,
+ "generated_ts": 1796497847,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-8tld1v6s2j43vq1t",
-   "title": "Breakout: machine-native process conversion \u2014 step 4: Implement approved remaining conversions and cloud-room fixture prototype with rollback",
-   "owner": "crew",
-   "eta_ts": 1796497200,
-   "source": "planned-work-calendar",
-   "event_id": "8tld1v6s2j43vq1tcp567tuq28"
-  },
   {
    "id": "cal-p97a433m5t0eh5k7",
    "title": "Breakout: machine-native process conversion \u2014 step 5: Independently verify workflow fixtures and reviewed integration evidence against approved scope",
