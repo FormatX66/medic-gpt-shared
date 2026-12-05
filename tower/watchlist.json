@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796479838,
+ "generated_ts": 1796481646,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1796481000,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261205T140000Z"
-  },
   {
    "id": "cal-i3ctbk87q660ma9m",
    "title": "Breakout: machine-native process conversion \u2014 step 2: Define remaining conversions, exact end-state criteria and interface mapping; file scope for Bruce",
