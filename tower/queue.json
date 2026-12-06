@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796596489,
+ "generated_ts": 1796598289,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4413,7 +4413,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796598283,
+   "reoffered_to": "copilot",
+   "reoffered_from": "rivet"
   },
   {
    "id": "cal-b213073d9432f932",
@@ -4424,7 +4428,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796598283,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "cal-c8600404c086462c",
