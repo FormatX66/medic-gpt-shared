@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796569845,
+ "generated_ts": 1796575243,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-or66kuatf9cup3av",
-   "title": "Codelation QPU experiments \u2014 step 3: Verify approved existing QPU access and prepare simulator baseline and bounded job specification",
-   "owner": "crew",
-   "eta_ts": 1796574600,
-   "source": "planned-work-calendar",
-   "event_id": "or66kuatf9cup3av0953laccv0"
-  },
   {
    "id": "cal-j1iculovqoqgct4o",
    "title": "Codelation QPU experiments \u2014 step 4: Complete provider sign-in/account consent if required by the approved platform",
@@ -121,6 +113,14 @@
    "eta_ts": 1796740200,
    "source": "planned-work-calendar",
    "event_id": "bcvd6iakvgodj3svvuflece30k_20261208T140000Z"
+  },
+  {
+   "id": "cal-daot57e5kj3fhnp4",
+   "title": "Offload Governor step 4 \u2014 Hex sensor build (Tally, to Medic's contract; starts only after the F: rescue completes)",
+   "owner": "crew",
+   "eta_ts": 1796749200,
+   "source": "planned-work-calendar",
+   "event_id": "daot57e5kj3fhnp4mfanfe58h0"
   }
  ]
 }
