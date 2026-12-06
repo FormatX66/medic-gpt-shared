@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796512266,
+ "generated_ts": 1796517648,
  "horizon_h": 48,
  "items": [
   {
@@ -81,6 +81,14 @@
    "eta_ts": 1796596200,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261206T220000Z"
+  },
+  {
+   "id": "cal-l2cntok1j5vh9sms",
+   "title": "Tiny Seed flash drive: build from scratch + crew assignment",
+   "owner": "crew",
+   "eta_ts": 1796598000,
+   "source": "planned-work-calendar",
+   "event_id": "l2cntok1j5vh9smslc4jr9t3j0"
   },
   {
    "id": "cal-vpqr7pnr1a9rorq2",
