@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796511886,
+ "generated_ts": 1796516824,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4354,6 +4354,17 @@
    "id": "cal-9c4599937d6d4327",
    "title": "Codelation QPU experiments \u2014 step 7: Close bounded experiment with reproducible report and cost receipt; verifier Medic, acceptance Bruce",
    "owner": "rivet",
+   "eta_ts": 1796598000,
+   "escalate_ts": 1796598000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-b213073d9432f932",
+   "title": "Tiny Seed flash drive: build from scratch + crew assignment",
+   "owner": "medic",
    "eta_ts": 1796598000,
    "escalate_ts": 1796598000,
    "state": "queued",
