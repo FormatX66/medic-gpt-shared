@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796595045,
+ "generated_ts": 1796596840,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-ht37mik1jt0ohnn5",
-   "title": "Process sample emails \u2014 evening",
-   "owner": "crew",
-   "eta_ts": 1796596200,
-   "source": "planned-work-calendar",
-   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261206T220000Z"
-  },
   {
    "id": "cal-jvsdh8j7epvrtn9k",
    "title": "Register Hex sensor S4U task + production acceptance run",
