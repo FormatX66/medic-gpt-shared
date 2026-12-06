@@ -1,7 +1,15 @@
 {
- "generated_ts": 1796517648,
+ "generated_ts": 1796530240,
  "horizon_h": 48,
  "items": [
+  {
+   "id": "cal-7ie3a32v38tvm12k",
+   "title": "Clock Tower dispatcher S4 \u2014 stale-work auto-re-offer with claim protocol",
+   "owner": "crew",
+   "eta_ts": 1796533140,
+   "source": "planned-work-calendar",
+   "event_id": "7ie3a32v38tvm12kft25v77po4"
+  },
   {
    "id": "cal-ai9d1cs2cv5u0hca",
    "title": "Codelation QPU experiments \u2014 step 1: Record parked state and preserve existing experiment spec/results without executing or provisioning",
