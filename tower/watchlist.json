@@ -1,31 +1,7 @@
 {
- "generated_ts": 1796596840,
+ "generated_ts": 1796598651,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-jvsdh8j7epvrtn9k",
-   "title": "Register Hex sensor S4U task + production acceptance run",
-   "owner": "crew",
-   "eta_ts": 1796598000,
-   "source": "planned-work-calendar",
-   "event_id": "jvsdh8j7epvrtn9kdv55u44erk"
-  },
-  {
-   "id": "cal-l2cntok1j5vh9sms",
-   "title": "Tiny Seed flash drive: build from scratch + crew assignment",
-   "owner": "crew",
-   "eta_ts": 1796598000,
-   "source": "planned-work-calendar",
-   "event_id": "l2cntok1j5vh9smslc4jr9t3j0"
-  },
-  {
-   "id": "cal-vpqr7pnr1a9rorq2",
-   "title": "Codelation QPU experiments \u2014 step 7: Close bounded experiment with reproducible report and cost receipt; verifier Medic, acceptance Bruce",
-   "owner": "crew",
-   "eta_ts": 1796598000,
-   "source": "planned-work-calendar",
-   "event_id": "vpqr7pnr1a9rorq24q8tpuevc8"
-  },
   {
    "id": "cal-vpjcns2mr3evrdcp",
    "title": "Harness\u00b2 trial seat for Square \u2014 build + one refinement step",
