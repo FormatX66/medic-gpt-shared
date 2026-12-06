@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796568046,
+ "generated_ts": 1796569845,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-t3r2p8dr8d6aimsf",
-   "title": "Codelation QPU experiments \u2014 step 2: Explicitly resume QPU experiments and state allowed platform, account action and spend cap",
-   "owner": "crew",
-   "eta_ts": 1796569200,
-   "source": "planned-work-calendar",
-   "event_id": "t3r2p8dr8d6aimsfreq2hrqh4k"
-  },
   {
    "id": "cal-or66kuatf9cup3av",
    "title": "Codelation QPU experiments \u2014 step 3: Verify approved existing QPU access and prepare simulator baseline and bounded job specification",
