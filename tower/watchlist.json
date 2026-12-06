@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796578843,
+ "generated_ts": 1796580643,
  "horizon_h": 48,
  "items": [
   {
@@ -33,6 +33,14 @@
    "eta_ts": 1796596200,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261206T220000Z"
+  },
+  {
+   "id": "cal-jvsdh8j7epvrtn9k",
+   "title": "Register Hex sensor S4U task + production acceptance run",
+   "owner": "crew",
+   "eta_ts": 1796598000,
+   "source": "planned-work-calendar",
+   "event_id": "jvsdh8j7epvrtn9kdv55u44erk"
   },
   {
    "id": "cal-l2cntok1j5vh9sms",
@@ -113,6 +121,14 @@
    "eta_ts": 1796749200,
    "source": "planned-work-calendar",
    "event_id": "daot57e5kj3fhnp4mfanfe58h0"
+  },
+  {
+   "id": "cal-r75sj6jdh5843ofu",
+   "title": "Process sample emails \u2014 midday",
+   "owner": "crew",
+   "eta_ts": 1796754600,
+   "source": "planned-work-calendar",
+   "event_id": "r75sj6jdh5843ofuuv5ijerohs_20261208T180000Z"
   }
  ]
 }
