@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796567686,
+ "generated_ts": 1796574890,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4316,7 +4316,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796574884,
+   "reoffered_to": "copilot",
+   "reoffered_from": "rivet"
   },
   {
    "id": "cal-55174630998284a6",
@@ -4467,6 +4471,17 @@
    "owner": "crew",
    "eta_ts": 1796740200,
    "escalate_ts": 1796740200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-acd47027cec9a32c",
+   "title": "Offload Governor step 4 \u2014 Hex sensor build (Tally, to Medic's contract; starts only after the F: rescue completes)",
+   "owner": "tally",
+   "eta_ts": 1796749200,
+   "escalate_ts": 1796749200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
