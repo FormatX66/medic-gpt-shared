@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796529091,
+ "generated_ts": 1796529422,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4239,6 +4239,17 @@
    "source": "planned-work-calendar",
    "reoffered": true,
    "reoffered_ts": 1796511883
+  },
+  {
+   "id": "cal-e015b07d879e802e",
+   "title": "Clock Tower dispatcher S4 \u2014 stale-work auto-re-offer with claim protocol",
+   "owner": "medic",
+   "eta_ts": 1796533140,
+   "escalate_ts": 1796533140,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
   },
   {
    "id": "cal-214ffe1c915dd90e",
