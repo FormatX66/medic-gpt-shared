@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796582450,
+ "generated_ts": 1796584251,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-790h07i8gncgpjmk",
-   "title": "Codelation QPU experiments \u2014 step 5: Run simulator control, then one approved bounded QPU experiment and capture provider result/usage",
-   "owner": "crew",
-   "eta_ts": 1796583600,
-   "source": "planned-work-calendar",
-   "event_id": "790h07i8gncgpjmkgv1aua47j0"
-  },
   {
    "id": "cal-aof5eh357em5o03c",
    "title": "Codelation QPU experiments \u2014 step 6: Compare QPU result to simulator/control and verify cost, provenance and limitations",
