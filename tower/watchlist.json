@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796584251,
+ "generated_ts": 1796591437,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-aof5eh357em5o03c",
-   "title": "Codelation QPU experiments \u2014 step 6: Compare QPU result to simulator/control and verify cost, provenance and limitations",
-   "owner": "crew",
-   "eta_ts": 1796590800,
-   "source": "planned-work-calendar",
-   "event_id": "aof5eh357em5o03c3q99k2jm3k"
-  },
   {
    "id": "cal-ht37mik1jt0ohnn5",
    "title": "Process sample emails \u2014 evening",
@@ -41,6 +33,14 @@
    "eta_ts": 1796598000,
    "source": "planned-work-calendar",
    "event_id": "vpqr7pnr1a9rorq24q8tpuevc8"
+  },
+  {
+   "id": "cal-vpjcns2mr3evrdcp",
+   "title": "Harness\u00b2 trial seat for Square \u2014 build + one refinement step",
+   "owner": "crew",
+   "eta_ts": 1796601600,
+   "source": "planned-work-calendar",
+   "event_id": "vpjcns2mr3evrdcpnk82kg3ce0"
   },
   {
    "id": "cal-bp2sbbsj0elgghf4",
