@@ -1,23 +1,7 @@
 {
- "generated_ts": 1796564445,
+ "generated_ts": 1796566274,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-ai9d1cs2cv5u0hca",
-   "title": "Codelation QPU experiments \u2014 step 1: Record parked state and preserve existing experiment spec/results without executing or provisioning",
-   "owner": "crew",
-   "eta_ts": 1796565600,
-   "source": "planned-work-calendar",
-   "event_id": "ai9d1cs2cv5u0hcahi19eruc4s"
-  },
-  {
-   "id": "cal-bp2sbbsj0elgghf4",
-   "title": "Vet Samples prospects",
-   "owner": "crew",
-   "eta_ts": 1796565000,
-   "source": "planned-work-calendar",
-   "event_id": "bp2sbbsj0elgghf4q384807m8k_20261206T133000Z"
-  },
   {
    "id": "cal-bcvd6iakvgodj3sv",
    "title": "Process sample emails \u2014 morning",
@@ -145,6 +129,14 @@
    "eta_ts": 1796737800,
    "source": "planned-work-calendar",
    "event_id": "bp2sbbsj0elgghf4q384807m8k_20261208T133000Z"
+  },
+  {
+   "id": "cal-bcvd6iakvgodj3sv",
+   "title": "Process sample emails \u2014 morning",
+   "owner": "crew",
+   "eta_ts": 1796740200,
+   "source": "planned-work-calendar",
+   "event_id": "bcvd6iakvgodj3svvuflece30k_20261208T140000Z"
   }
  ]
 }
