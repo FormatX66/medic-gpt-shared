@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796575243,
+ "generated_ts": 1796578843,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-j1iculovqoqgct4o",
-   "title": "Codelation QPU experiments \u2014 step 4: Complete provider sign-in/account consent if required by the approved platform",
-   "owner": "crew",
-   "eta_ts": 1796578200,
-   "source": "planned-work-calendar",
-   "event_id": "j1iculovqoqgct4omtb48oli0g"
-  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
