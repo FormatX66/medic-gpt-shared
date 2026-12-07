@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796652646,
+ "generated_ts": 1796654455,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1796653800,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261207T140000Z"
-  },
   {
    "id": "cal-hr5dc9qefseepb2j",
    "title": "Offload Governor \u2014 report-only week review",
