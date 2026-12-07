@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796601901,
+ "generated_ts": 1796650853,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4554,6 +4554,17 @@
    "owner": "crew",
    "eta_ts": 1796769000,
    "escalate_ts": 1796769000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d63322aff421b6bd",
+   "title": "Vet Samples prospects",
+   "owner": "crew",
+   "eta_ts": 1796824200,
+   "escalate_ts": 1796824200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
