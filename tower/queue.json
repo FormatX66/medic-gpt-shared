@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796682886,
+ "generated_ts": 1796685041,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3517,8 +3517,8 @@
    "owner": "Medic. Build a BLE HID-over-GATT peripheral (keyboard+mouse combo) on BBPI4 (kali-raspberrypi, BlueZ 5.85) so the Pi can inject hardware-level input into Hex, incl. login screen. Recipe-first: adapt the maintained hidbridge project (BlueZ dongle backend, dbus+PyGObject). Deliverables: HID service 0x1812 + DIS + Battery, advertisement \"BBPI4 Keys\", control CLI on the Pi (type/key/move/click), systemd unit enabled only after interactive proof, pairing with Hex as final step (may need one tap from Bruce at Hex). Do not disturb pi-tower. ETA: Pi side verified advertising by ~18:00 EST 2026-11-30.",
    "eta_ts": 1796079600,
    "escalate_ts": 1796079600,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796685041,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
