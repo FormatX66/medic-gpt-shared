@@ -1,7 +1,15 @@
 {
- "generated_ts": 1796656237,
+ "generated_ts": 1796661637,
  "horizon_h": 48,
  "items": [
+  {
+   "id": "cal-uuagnciq6dctaukr",
+   "title": "Clock Tower dispatcher S2 \u2014 Pi lane resilience (repo fetch + board GET flake)",
+   "owner": "crew",
+   "eta_ts": 1796662800,
+   "source": "planned-work-calendar",
+   "event_id": "uuagnciq6dctaukr9cqcgfmljc"
+  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
@@ -17,6 +25,22 @@
    "eta_ts": 1796682600,
    "source": "planned-work-calendar",
    "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261207T220000Z"
+  },
+  {
+   "id": "cal-r0a14jlrgfmpig2f",
+   "title": "Clock Tower dispatcher S3 \u2014 severity-ranked Tower signals",
+   "owner": "crew",
+   "eta_ts": 1796705940,
+   "source": "planned-work-calendar",
+   "event_id": "r0a14jlrgfmpig2frfcujfmldg"
+  },
+  {
+   "id": "cal-vubpvqpg9jk7e074",
+   "title": "Clock Tower dispatcher S5 \u2014 effect-receipt item closing",
+   "owner": "crew",
+   "eta_ts": 1796705940,
+   "source": "planned-work-calendar",
+   "event_id": "vubpvqpg9jk7e074rrsbdfr7ts"
   },
   {
    "id": "cal-bp2sbbsj0elgghf4",
