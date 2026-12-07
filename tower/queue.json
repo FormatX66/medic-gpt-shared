@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796655887,
+ "generated_ts": 1796661029,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4511,6 +4511,17 @@
    "owner": "crew",
    "eta_ts": 1796682600,
    "escalate_ts": 1796682600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-91eae6064dcf466f",
+   "title": "Clock Tower dispatcher S5 \u2014 effect-receipt item closing",
+   "owner": "medic",
+   "eta_ts": 1796705940,
+   "escalate_ts": 1796705940,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
