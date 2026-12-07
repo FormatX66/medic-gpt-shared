@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796668837,
+ "generated_ts": 1796672436,
  "horizon_h": 48,
  "items": [
   {
@@ -49,6 +49,14 @@
    "eta_ts": 1796749200,
    "source": "planned-work-calendar",
    "event_id": "daot57e5kj3fhnp4mfanfe58h0"
+  },
+  {
+   "id": "cal-eimgigv37f7tkq4j",
+   "title": "Queue store experiment \u2014 SQLite mirror vs JSON (parallel, no production change)",
+   "owner": "crew",
+   "eta_ts": 1796749200,
+   "source": "planned-work-calendar",
+   "event_id": "eimgigv37f7tkq4jkv8svh5h3s"
   },
   {
    "id": "cal-r75sj6jdh5843ofu",
