@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796674236,
+ "generated_ts": 1796676041,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4603,6 +4603,17 @@
    "owner": "crew",
    "eta_ts": 1796754600,
    "escalate_ts": 1796754600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d5dc719e547dfe68",
+   "title": "Build the Catalog (DNS model) \u2014 trilogy-build v1",
+   "owner": "medic",
+   "eta_ts": 1796756400,
+   "escalate_ts": 1796756400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
