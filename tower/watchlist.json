@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796681438,
+ "generated_ts": 1796683247,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-ht37mik1jt0ohnn5",
-   "title": "Process sample emails \u2014 evening",
-   "owner": "crew",
-   "eta_ts": 1796682600,
-   "source": "planned-work-calendar",
-   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261207T220000Z"
-  },
   {
    "id": "cal-r0a14jlrgfmpig2f",
    "title": "Clock Tower dispatcher S3 \u2014 severity-ranked Tower signals",
