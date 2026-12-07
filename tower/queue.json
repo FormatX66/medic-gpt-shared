@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796661378,
+ "generated_ts": 1796661589,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4493,6 +4493,17 @@
    "reoffered_ts": 1796655881,
    "reoffered_to": "copilot",
    "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-e5704fc406acf863",
+   "title": "Clock Tower dispatcher S2 \u2014 Pi lane resilience (repo fetch + board GET flake)",
+   "owner": "medic",
+   "eta_ts": 1796662800,
+   "escalate_ts": 1796662800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
   },
   {
    "id": "cal-9ff0ebf320c4c6c1",
