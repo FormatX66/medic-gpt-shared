@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796661637,
+ "generated_ts": 1796663438,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-uuagnciq6dctaukr",
-   "title": "Clock Tower dispatcher S2 \u2014 Pi lane resilience (repo fetch + board GET flake)",
-   "owner": "crew",
-   "eta_ts": 1796662800,
-   "source": "planned-work-calendar",
-   "event_id": "uuagnciq6dctaukr9cqcgfmljc"
-  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
