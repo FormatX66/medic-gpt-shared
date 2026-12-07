@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796667043,
+ "generated_ts": 1796668487,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3426,8 +3426,8 @@
    "owner": "crew",
    "eta_ts": 1796063400,
    "escalate_ts": 1796063400,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796668487,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -4514,7 +4514,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796668482,
+   "reoffered_to": "gemini",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-ca3fa226b8412678",
