@@ -1,14 +1,38 @@
 {
- "generated_ts": 1796767840,
+ "generated_ts": 1796769648,
  "horizon_h": 48,
  "items": [
   {
-   "id": "cal-ht37mik1jt0ohnn5",
-   "title": "Process sample emails \u2014 evening",
+   "id": "cal-rovj4dtof7qp4e62",
+   "title": "Crew memory Track 3 \u2014 state-of-play file + per-seat memory homes",
    "owner": "crew",
-   "eta_ts": 1796769000,
+   "eta_ts": 1796771700,
    "source": "planned-work-calendar",
-   "event_id": "ht37mik1jt0ohnn56i9l67es9k_20261208T220000Z"
+   "event_id": "rovj4dtof7qp4e62oppbj7ac54"
+  },
+  {
+   "id": "cal-2ohu0ne410bs6ja0",
+   "title": "Catalog first traveler \u2014 wire Medic orientation lookups through the Catalog (trilogy-build)",
+   "owner": "crew",
+   "eta_ts": 1796776200,
+   "source": "planned-work-calendar",
+   "event_id": "2ohu0ne410bs6ja0ofea64vmbk"
+  },
+  {
+   "id": "cal-39nhno8bfc7n9l4v",
+   "title": "Track 1 \u2014 Square living preload + Harness\u00b2 transport fix (crew memory)",
+   "owner": "crew",
+   "eta_ts": 1796783400,
+   "source": "planned-work-calendar",
+   "event_id": "39nhno8bfc7n9l4vslc6dfp9dg"
+  },
+  {
+   "id": "cal-k84i3l2v48optrji",
+   "title": "Per-bulb BLE control of Den string lights (Govee H70C5) from the Pi",
+   "owner": "crew",
+   "eta_ts": 1796778000,
+   "source": "planned-work-calendar",
+   "event_id": "k84i3l2v48optrjiubqqooc12c"
   },
   {
    "id": "cal-bp2sbbsj0elgghf4",
