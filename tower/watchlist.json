@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796769648,
+ "generated_ts": 1796773241,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-rovj4dtof7qp4e62",
-   "title": "Crew memory Track 3 \u2014 state-of-play file + per-seat memory homes",
-   "owner": "crew",
-   "eta_ts": 1796771700,
-   "source": "planned-work-calendar",
-   "event_id": "rovj4dtof7qp4e62oppbj7ac54"
-  },
   {
    "id": "cal-2ohu0ne410bs6ja0",
    "title": "Catalog first traveler \u2014 wire Medic orientation lookups through the Catalog (trilogy-build)",
