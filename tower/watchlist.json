@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796755239,
+ "generated_ts": 1796757040,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bbfnqhk6v80bupni",
-   "title": "Build the Catalog (DNS model) \u2014 trilogy-build v1",
-   "owner": "crew",
-   "eta_ts": 1796756400,
-   "source": "planned-work-calendar",
-   "event_id": "bbfnqhk6v80bupnilcd0b95g7k"
-  },
   {
    "id": "cal-ht37mik1jt0ohnn5",
    "title": "Process sample emails \u2014 evening",
