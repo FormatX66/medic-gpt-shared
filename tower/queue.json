@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796758525,
+ "generated_ts": 1796758532,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4066,8 +4066,8 @@
    "owner": "crew",
    "eta_ts": 1796409000,
    "escalate_ts": 1796409000,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "claimed",
+   "t_claimed": 1796758532,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
