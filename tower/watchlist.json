@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796739040,
+ "generated_ts": 1796740840,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1796740200,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261208T140000Z"
-  },
   {
    "id": "cal-b38uq02jjf679a7v",
    "title": "Echo build Phase 2 \u2014 Alexa ask-Medic skill + endpoint (Bruce design 2026-11-30; go 2026-12-07)",
