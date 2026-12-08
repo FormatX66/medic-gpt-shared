@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796767848,
+ "generated_ts": 1796769285,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4664,6 +4664,54 @@
    "owner": "crew",
    "eta_ts": 1796769000,
    "escalate_ts": 1796769000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796769279,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-af3950ed3c39eb54",
+   "title": "Crew memory Track 3 \u2014 state-of-play file + per-seat memory homes",
+   "owner": "crew",
+   "eta_ts": 1796771700,
+   "escalate_ts": 1796771700,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-a1fe19e468e4f0c8",
+   "title": "Catalog first traveler \u2014 wire Medic orientation lookups through the Catalog (trilogy-build)",
+   "owner": "medic",
+   "eta_ts": 1796776200,
+   "escalate_ts": 1796776200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-d987656b26676db3",
+   "title": "Per-bulb BLE control of Den string lights (Govee H70C5) from the Pi",
+   "owner": "crew",
+   "eta_ts": 1796778000,
+   "escalate_ts": 1796778000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-a7df2c32212798b6",
+   "title": "Track 1 \u2014 Square living preload + Harness\u00b2 transport fix (crew memory)",
+   "owner": "crew",
+   "eta_ts": 1796783400,
+   "escalate_ts": 1796783400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
