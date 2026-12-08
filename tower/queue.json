@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796685041,
+ "generated_ts": 1796701245,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4574,6 +4574,17 @@
    "owner": "crew",
    "eta_ts": 1796740200,
    "escalate_ts": 1796740200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-764805bbf149f2a9",
+   "title": "Echo build Phase 2 \u2014 Alexa ask-Medic skill + endpoint (Bruce design 2026-11-30; go 2026-12-07)",
+   "owner": "medic",
+   "eta_ts": 1796749200,
+   "escalate_ts": 1796749200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
