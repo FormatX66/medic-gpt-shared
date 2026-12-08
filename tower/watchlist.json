@@ -1,31 +1,7 @@
 {
- "generated_ts": 1796748041,
+ "generated_ts": 1796749837,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-b38uq02jjf679a7v",
-   "title": "Echo build Phase 2 \u2014 Alexa ask-Medic skill + endpoint (Bruce design 2026-11-30; go 2026-12-07)",
-   "owner": "crew",
-   "eta_ts": 1796749200,
-   "source": "planned-work-calendar",
-   "event_id": "b38uq02jjf679a7vebsn7tgie8"
-  },
-  {
-   "id": "cal-daot57e5kj3fhnp4",
-   "title": "Offload Governor step 4 \u2014 Hex sensor build (Tally, to Medic's contract; starts only after the F: rescue completes)",
-   "owner": "crew",
-   "eta_ts": 1796749200,
-   "source": "planned-work-calendar",
-   "event_id": "daot57e5kj3fhnp4mfanfe58h0"
-  },
-  {
-   "id": "cal-eimgigv37f7tkq4j",
-   "title": "Queue store experiment \u2014 SQLite mirror vs JSON (parallel, no production change)",
-   "owner": "crew",
-   "eta_ts": 1796749200,
-   "source": "planned-work-calendar",
-   "event_id": "eimgigv37f7tkq4jkv8svh5h3s"
-  },
   {
    "id": "cal-bbfnqhk6v80bupni",
    "title": "Build the Catalog (DNS model) \u2014 trilogy-build v1",
