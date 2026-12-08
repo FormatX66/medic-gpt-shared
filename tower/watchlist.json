@@ -1,23 +1,7 @@
 {
- "generated_ts": 1796701239,
+ "generated_ts": 1796706638,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-r0a14jlrgfmpig2f",
-   "title": "Clock Tower dispatcher S3 \u2014 severity-ranked Tower signals",
-   "owner": "crew",
-   "eta_ts": 1796705940,
-   "source": "planned-work-calendar",
-   "event_id": "r0a14jlrgfmpig2frfcujfmldg"
-  },
-  {
-   "id": "cal-vubpvqpg9jk7e074",
-   "title": "Clock Tower dispatcher S5 \u2014 effect-receipt item closing",
-   "owner": "crew",
-   "eta_ts": 1796705940,
-   "source": "planned-work-calendar",
-   "event_id": "vubpvqpg9jk7e074rrsbdfr7ts"
-  },
   {
    "id": "cal-bp2sbbsj0elgghf4",
    "title": "Vet Samples prospects",
