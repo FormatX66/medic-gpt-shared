@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796776840,
+ "generated_ts": 1796778640,
  "horizon_h": 48,
  "items": [
   {
@@ -9,14 +9,6 @@
    "eta_ts": 1796783400,
    "source": "planned-work-calendar",
    "event_id": "39nhno8bfc7n9l4vslc6dfp9dg"
-  },
-  {
-   "id": "cal-k84i3l2v48optrji",
-   "title": "Per-bulb BLE control of Den string lights (Govee H70C5) from the Pi",
-   "owner": "crew",
-   "eta_ts": 1796778000,
-   "source": "planned-work-calendar",
-   "event_id": "k84i3l2v48optrjiubqqooc12c"
   },
   {
    "id": "cal-bp2sbbsj0elgghf4",
