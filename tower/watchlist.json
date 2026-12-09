@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796773241,
+ "generated_ts": 1796776840,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-2ohu0ne410bs6ja0",
-   "title": "Catalog first traveler \u2014 wire Medic orientation lookups through the Catalog (trilogy-build)",
-   "owner": "crew",
-   "eta_ts": 1796776200,
-   "source": "planned-work-calendar",
-   "event_id": "2ohu0ne410bs6ja0ofea64vmbk"
-  },
   {
    "id": "cal-39nhno8bfc7n9l4v",
    "title": "Track 1 \u2014 Square living preload + Harness\u00b2 transport fix (crew memory)",
