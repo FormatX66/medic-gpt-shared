@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796913015,
+ "generated_ts": 1796917238,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -3899,8 +3899,8 @@
    "owner": "rivet",
    "eta_ts": 1796311800,
    "escalate_ts": 1796311800,
-   "state": "queued",
-   "t_claimed": null,
+   "state": "held",
+   "t_claimed": 1796917238,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
