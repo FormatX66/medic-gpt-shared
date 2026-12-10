@@ -1,15 +1,7 @@
 {
- "generated_ts": 1796913640,
+ "generated_ts": 1796924437,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-v2nfkc0fmdn78a3j",
-   "title": "Clock Tower dispatcher S1 \u2014 tower-death watchdog production wiring + fallback notifier",
-   "owner": "crew",
-   "eta_ts": 1796922000,
-   "source": "planned-work-calendar",
-   "event_id": "v2nfkc0fmdn78a3j6eh0dem9ig"
-  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
