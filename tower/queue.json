@@ -1,5 +1,5 @@
 {
- "generated_ts": 1796911859,
+ "generated_ts": 1796913015,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4817,7 +4817,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796913007,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-83b2068d1ba419c0",
@@ -4924,6 +4928,17 @@
    "owner": "crew",
    "eta_ts": 1797085800,
    "escalate_ts": 1797085800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-040eab70c1b6aca8",
+   "title": "Send sample and coupon inquiries",
+   "owner": "crew",
+   "eta_ts": 1797089400,
+   "escalate_ts": 1797089400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
