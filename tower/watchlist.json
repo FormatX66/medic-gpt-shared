@@ -1,15 +1,7 @@
 {
- "generated_ts": 1797000040,
+ "generated_ts": 1797003635,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-968iokgb56p94hrq",
-   "title": "Send sample and coupon inquiries",
-   "owner": "crew",
-   "eta_ts": 1797003000,
-   "source": "planned-work-calendar",
-   "event_id": "968iokgb56p94hrqpmtijum80c_20261211T143000Z"
-  },
   {
    "id": "cal-r75sj6jdh5843ofu",
    "title": "Process sample emails \u2014 midday",
