@@ -1,5 +1,5 @@
 {
- "generated_ts": 1797082853,
+ "generated_ts": 1797083685,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4952,7 +4952,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1797083679,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-ce8be313ec457750",
