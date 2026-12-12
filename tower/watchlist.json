@@ -1,15 +1,7 @@
 {
- "generated_ts": 1797084666,
+ "generated_ts": 1797086435,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-bcvd6iakvgodj3sv",
-   "title": "Process sample emails \u2014 morning",
-   "owner": "crew",
-   "eta_ts": 1797085800,
-   "source": "planned-work-calendar",
-   "event_id": "bcvd6iakvgodj3svvuflece30k_20261212T140000Z"
-  },
   {
    "id": "cal-968iokgb56p94hrq",
    "title": "Send sample and coupon inquiries",
@@ -89,6 +81,14 @@
    "eta_ts": 1797258600,
    "source": "planned-work-calendar",
    "event_id": "bcvd6iakvgodj3svvuflece30k_20261214T140000Z"
+  },
+  {
+   "id": "cal-968iokgb56p94hrq",
+   "title": "Send sample and coupon inquiries",
+   "owner": "crew",
+   "eta_ts": 1797262200,
+   "source": "planned-work-calendar",
+   "event_id": "968iokgb56p94hrqpmtijum80c_20261214T143000Z"
   }
  ]
 }
