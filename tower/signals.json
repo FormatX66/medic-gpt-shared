@@ -1,0 +1,17 @@
+{
+ "approval_pending": false,
+ "blocker": false,
+ "blocker_reason": null,
+ "hotline": {
+  "medic_last_post_ts": null,
+  "observed_ts": null,
+  "rivet_last_post_ts": null,
+  "rivet_last_seen_active_ts": null
+ },
+ "rivet_activity": {
+  "doc": 1792597843,
+  "mq": 1794624831
+ },
+ "source": "vm-signals-publisher-prep",
+ "ts": 1797667152
+}

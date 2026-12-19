@@ -1,0 +1,39 @@
+{
+  "task_id": "task-20260919-009",
+  "completed": "2026-09-19T20:34:01.5714233Z",
+  "status": "partial",
+  "summary": "Hub is now running and healthy on localhost:8090, but reports version 1.2.0 rather than 1.2.4. Both requested QPU endpoints returned HTTP 502.",
+  "checks": [
+    {
+      "path": "/health",
+      "http_status": 200,
+      "ok": true,
+      "version": "1.2.0"
+    },
+    {
+      "path": "/v1/qpu/backends",
+      "http_status": 502
+    },
+    {
+      "path": "/v1/qpu/usage",
+      "http_status": 502
+    }
+  ],
+  "steps": [
+    "Found medic-model-hub already running after the external Docker restart.",
+    "No docker compose startup was needed or performed.",
+    "Read /health, /v1/qpu/backends and /v1/qpu/usage once in the bounded verification.",
+    "Captured only matching access-log lines; excluded unrelated logs and provider payloads."
+  ],
+  "sanitized_access_log": [
+    "GET /health -> GET /health HTTP/1.1 200 -",
+    "GET /v1/qpu/backends -> GET /v1/qpu/backends HTTP/1.1 502 -",
+    "GET /v1/qpu/usage -> GET /v1/qpu/usage HTTP/1.1 502 -",
+    "GET /health -> GET /health HTTP/1.1 200 -",
+    "GET /health -> GET /health HTTP/1.1 200 -",
+    "GET /v1/qpu/backends -> GET /v1/qpu/backends HTTP/1.1 502 -",
+    "GET /health -> GET /health HTTP/1.1 200 -",
+    "GET /v1/qpu/usage -> GET /v1/qpu/usage HTTP/1.1 502 -"
+  ],
+  "notes": "Supersedes earlier engine-unavailable result after verified external state change. The current task does not establish version 1.2.4 or QPU availability. No .env/configuration/image changes, rebuild, restart, hardware job, or repeated endpoint recovery attempt occurred. Provider error details and quota remain unverified."
+}

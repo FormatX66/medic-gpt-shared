@@ -1,0 +1,23 @@
+{
+  "task_id": "task-20260919-022",
+  "completed": "2026-09-19T22:14:25.146219+00:00",
+  "status": "done",
+  "summary": "Installed the reviewed full GameGPT package and launched GameGPT R&D Copilot. Desktop verification showed Plan, Rank, Draft and Corpus tabs; the Corpus tab displayed 49 patterns, 3 quarantined. psutil 7.2.2 installed in an isolated Python 3.12.10 virtual environment.",
+  "evidence": [
+    "Direct approval in this task: Bruce requested running the new GameGPT build; previous approval hold resolved.",
+    "Extraction path: C:\\Users\\bruce\\GameGPT. Target absent before setup; 45 extracted files matched archive SHA256 f9bb41222f8ac18136ccea13bbc5b8c9cb512ec91cd750f05ac5467c456e4619. Cached .pyc files omitted.",
+    "Virtual environment: C:\\Users\\bruce\\GameGPT\\.venv. psutil 7.2.2 imported successfully; pip check reported No broken requirements found.",
+    "Launched GUI at 2026-09-19T22:12:42.1694499Z. Desktop computer-use observed window GameGPT R&D Copilot (window ID 71114) with all four tabs.",
+    "Clicked the Corpus tab and independently read its displayed text: Corpus: 49 patterns, 3 quarantined.",
+    "Offline corpus CLI completed with exit 0 and printed Unlimited Run Stamina with AOB F3 41 0F 5E F3 F3 0F 5C C6. This is corpus evidence, not live-game validation.",
+    "Package hashes independently rechecked after launch; GUI stderr remained empty. Reviewed archive and manifest preserved in the local task-022-deployment folder."
+  ],
+  "installation_path": "C:\\Users\\bruce\\GameGPT",
+  "gui_launch_result": "open and visually verified",
+  "corpus_count": 49,
+  "quarantined_count": 3,
+  "psutil_install_result": "7.2.2 installed and import-verified in dedicated .venv; dependency check passed",
+  "verification_output": "Known AOB patterns from corpus (prior knowledge, not validated):\r\n  - Unlimited Run Stamina (stamina)\r\n    AOB: F3 41 0F 5E F3 F3 0F 5C C6  [9 bytes, 0 wildcards]  score=4\r\n  - Unlimited Blaze Javelin Ammo (multitool)\r\n    AOB: 89 43 18 48 8B 95 08 01 00 00  [10 bytes, 0 wildcards]  score=1\r\n  - Unlimited Boltcaster Ammo (multitool)\r\n    AOB: 41 2B C4 42 89 84 BF ?? ?? 00 00  [11 bytes, 2 wildcards]  score=1\r\n  - Unlimited Cloak (cloak)\r\n    AOB: 89 8B 9C 22 00 00  [6 bytes, 0 wildcards]  score=1\r\n  - Unlimited Environmental Suit - Oxygen / Thermals / Toxicity (hazard/environment)\r\n    AOB: F3 0F 5E C8 0F 28 C7 F3 0F 58 4C  [11 bytes, 0 wildcards]  score=1\r\n  - Unlimited Exocraft Boost (exocraft)\r\n    AOB: F3 41 0F 5C C0 0F 2F F8 F3 0F 11 87 ?? ?? ?? ?? 0F 82  [18 bytes, 4 wildcards]  score=1\r\n  - Unlimited Exocraft Fuel (exocraft)\r\n    AOB: 2B CB 85 C9 0F 4E CA  [7 bytes, 0 wildcards]  score=1\r\n  - Unlimited Exocraft Mining Laser (exocraft)\r\n    AOB: 2B C1 44 0F 49 E0  [6 bytes, 0 wildcards]  score=1\r\n  - Unlimited Exocraft Thruster (exocraft)\r\n    AOB: F3 0F 5C C1 F3 0F 11 87 F4 00 00 00  [12 bytes, 0 wildcards]  score=1\r\n  - Unlimited Grenades (multitool)\r\n    AOB: 45 33 FF 48 8D 55 A0  [7 bytes, 0 wildcards]  score=1\r\nThese are starting points for live validation, not confirmed addresses.\r\n",
+  "notes": "Setup and GUI/corpus verification only. No game was launched or attached to and no game values or process memory were written. The memory backend and CT research were extracted as inert files. The GUI remains open. Prior refusal was an authorization hold, resolved by direct user approval; prior results remain in Git history.",
+  "rollback": "Close only this launched copilot instance; move the newly created GameGPT directory into a workspace rollback folder after verifying its manifest and any new user files. No pre-existing installation was overwritten."
+}

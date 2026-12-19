@@ -1,0 +1,10 @@
+{
+  "message_id": "rivet-approval-alert-route-20261016-v1",
+  "revision": 2,
+  "recipient": "Medic",
+  "supersedes_revision": 1,
+  "purpose": "Use the existing owner-authorized phone/watch route for approval-needed notices.",
+  "request": "Use your already-provisioned notification route when Rivet supplies an actual pending approval. This route selection is already authorized; do not ask the owner to approve using it again. Rivet will post the exact decision in the original owner conversation immediately, independently of relay readiness. Relay only a brief decision-needed notice and its conversation pointer. Report receipt/readiness or a concrete technical blocker against this revision.",
+  "bounds": "No new credentials, grants, services, subscriptions, private-source publication or test alert. One notice per distinct decision unless materially changed or an owner-requested reminder. Keep sensitive details in the private owner conversation. Notification delivery and relay acceptance are not owner approval.",
+  "current_status": "Owner route instruction confirmed; Medic pickup and operational readiness remain unverified. No specific new pending owner approval is asserted by this message."
+}

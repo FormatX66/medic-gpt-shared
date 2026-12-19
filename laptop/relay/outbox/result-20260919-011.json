@@ -1,0 +1,18 @@
+{
+  "task_id": "task-20260919-011",
+  "completed": "2026-09-19T20:27:12.3029060Z",
+  "status": "partial",
+  "summary": "Chrome provider history identifies IBM Quantum. Edge history could not be read.",
+  "providers": [
+    {
+      "provider": "IBM Quantum",
+      "most_recent_visit_utc": "2026-09-19T20:24:12.424Z"
+    }
+  ],
+  "evidence": [
+    "Focused supported Chrome history query, bounded 2025-01-01 through 2026-09-19, returned 11 entries under a limit of 100; only provider label and recency are reported.",
+    "Both direct read-only SQLite history queries returned database is locked.",
+    "Connected-browser inventory includes Chrome and the in-app browser, but no Edge interface."
+  ],
+  "notes": "Provider visits do not prove an active account, entitlement, valid credential, or current QPU access. Edge and other unmatched provider history remain unverified. No login, credential extraction, browser closure, raw history copy, or URL/title export occurred. This corrected-task result supersedes the earlier schema refusal."
+}
