@@ -1,5 +1,5 @@
 {
- "generated_ts": 1797616187,
+ "generated_ts": 1797698091,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -11,7 +11,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": null
+   "source": null,
+   "reoffered": true,
+   "reoffered_ts": 1797698080,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "medic-stack-p2-typetrix-locator",
@@ -22,7 +26,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": null
+   "source": null,
+   "reoffered": true,
+   "reoffered_ts": 1797698080,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "medic-stack-p3-minecraft-castle",
@@ -33,7 +41,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": null
+   "source": null,
+   "reoffered": true,
+   "reoffered_ts": 1797698080,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "medic-stack-p4-data-scrub-tail",
@@ -44,7 +56,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": null
+   "source": null,
+   "reoffered": true,
+   "reoffered_ts": 1797698080,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "medic-stack-p5-mellow-watch",
@@ -55,7 +71,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": null
+   "source": null,
+   "reoffered": true,
+   "reoffered_ts": 1797698080,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "medic-stack-p6-log-debt",
@@ -66,7 +86,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": null
+   "source": null,
+   "reoffered": true,
+   "reoffered_ts": 1797698080,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "medic-stack-p7-crewbox-loose-ends",
@@ -77,7 +101,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": null
+   "source": null,
+   "reoffered": true,
+   "reoffered_ts": 1797698080,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
   },
   {
    "id": "medic-stack-p8-fleet-agent-design",
