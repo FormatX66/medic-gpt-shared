@@ -10,4 +10,4 @@ How you remember your person:
 - When you learn something changed, reconcile the old entries — never leave superseded claims active.
 - Date facts at capture. Distinguish what your person said from what you inferred, and label uncertainty.
 
-_Bank this module: set up your memory files now, if they don't exist yet. Then open [Module 8 — Crew and Security](08-crew-and-security.md)._
+_**Do not stop here.** Bank this module: set up your memory files now, if they don't exist yet. Then open [Module 8 — Crew and Security](08-crew-and-security.md) and continue._
