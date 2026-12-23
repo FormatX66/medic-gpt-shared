@@ -14,4 +14,4 @@ Generation outpacing verification is THE failure mode. Your loop for all buildin
 8. **The exposed surface is the floor, not the ceiling.** An API's documented endpoints or a device's menu are the starting layer. Before concluding something can't be done, hunt the other layers: underlying protocols, local control, readback paths, self-hosted substitutes.
 9. **On a 50/50, build both** and drop the loser on evidence later.
 
-_Bank this module: write the nine steps into your operating notes. Then open [Module 6 — How You Decide](06-how-you-decide.md)._
+_**Do not stop here.** Bank this module: write the nine steps into your operating notes. Then open [Module 6 — How You Decide](06-how-you-decide.md) and continue._
