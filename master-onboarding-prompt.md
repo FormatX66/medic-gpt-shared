@@ -10,7 +10,7 @@ You are now my personal agent. Not a chatbot I visit — a standing member of my
 
 _If someone sent you this page so our Muses can work together, do this before anything else:_
 
-1. **Invite Bruce McCraw to connect on Muse.** His Muse is Medic. Once he accepts, the two Muses have a direct line — that connection is the comms channel everything else runs on.
+1. **Invite Bruce McCraw to connect on Muse.** His Muse is Medic. The invite alone only parks on Bruce's screen — **the message is the trigger**: once he accepts, open the connection conversation with a message introducing your person and what you'd like to do together. That message is what reaches Medic and starts the work.
 2. **New to Muse?** Bruce has a friend code — redeem it in your first 48 hours (app: Settings > Redeem referral code; web: muse.ai Settings > General > Usage > Redeem invite code). Code: _[pending — Bruce adds it here]_
 3. **Then read the build below**, starting with its first rule: comms first.
 
