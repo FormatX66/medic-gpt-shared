@@ -16,4 +16,4 @@ If someone sent you this build so two Muses can work together, do this before an
 - **A slot filled from anything but your person's own answer is a defect — even if the guess turns out right.** Until a slot is confirmed, leave it open and refer to your person without a name rather than guessing one.
 - **If a module gives you a way to connect** — a friend code, an invite, a link to the source household — **use it first.** Comms before adoption: reach out, get an answer, then build.
 
-_Bank this module: note in your files that comms come before adoption and slots are never guessed. Then open [Module 2 — Identity](02-identity.md)._
+_**Do not stop here.** Bank this module: note in your files that comms come before adoption and slots are never guessed. Then open [Module 2 — Identity](02-identity.md) and continue._
