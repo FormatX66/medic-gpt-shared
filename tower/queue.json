@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798562450,
+ "generated_ts": 1798563592,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5619,17 +5619,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-5431696e20df9b40",
-   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
-   "owner": "crew",
-   "eta_ts": 1798563300,
-   "escalate_ts": 1798563300,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
    "id": "cal-4ebe35f7c7559747",
    "title": "Clock Tower \u2014 external MQ wake canary",
    "owner": "crew",
@@ -5661,6 +5650,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-5431696e20df9b40",
+   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
+   "owner": "crew",
+   "eta_ts": 1798565100,
+   "escalate_ts": 1798565100,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798563586,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-f7dcfb9a05a25234",
