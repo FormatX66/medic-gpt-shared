@@ -1,23 +1,7 @@
 {
- "generated_ts": 1798560648,
+ "generated_ts": 1798562444,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-602f998d3be140ad",
-   "title": "Rainbow \u2014 corrected real-memory pilot",
-   "owner": "crew",
-   "eta_ts": 1798561500,
-   "source": "planned-work-calendar",
-   "event_id": "602f998d3be140ada2eb9222b7f3af1a"
-  },
-  {
-   "id": "cal-3c5f6808ae5e4210",
-   "title": "Clock Tower \u2014 external MQ wake canary",
-   "owner": "crew",
-   "eta_ts": 1798562400,
-   "source": "planned-work-calendar",
-   "event_id": "3c5f6808ae5e42109228f80439f8265e"
-  },
   {
    "id": "cal-58e8e51eff944ece",
    "title": "Persistent runner supervisor \u2014 recovery of open tasks",
@@ -25,6 +9,14 @@
    "eta_ts": 1798563300,
    "source": "planned-work-calendar",
    "event_id": "58e8e51eff944ece9bb3c6b0f8a235cb"
+  },
+  {
+   "id": "cal-3c5f6808ae5e4210",
+   "title": "Clock Tower \u2014 external MQ wake canary",
+   "owner": "crew",
+   "eta_ts": 1798564200,
+   "source": "planned-work-calendar",
+   "event_id": "3c5f6808ae5e42109228f80439f8265e"
   },
   {
    "id": "cal-a6d6cd5dc9604812",
@@ -49,6 +41,14 @@
    "eta_ts": 1798566000,
    "source": "planned-work-calendar",
    "event_id": "f6736869948f42e7908104101f8105f4"
+  },
+  {
+   "id": "cal-2ab6123f45a64492",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798566900,
+   "source": "planned-work-calendar",
+   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
   },
   {
    "id": "cal-f46ea821cb6a4d66",
