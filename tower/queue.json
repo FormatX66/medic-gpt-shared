@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798563592,
+ "generated_ts": 1798564258,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5619,28 +5619,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-4ebe35f7c7559747",
-   "title": "Clock Tower \u2014 external MQ wake canary",
-   "owner": "crew",
-   "eta_ts": 1798564200,
-   "escalate_ts": 1798564200,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
-   "id": "cal-f16aeeaea621aa9f",
-   "title": "Build verification and learning \u2014 reuse on actual handoffs",
-   "owner": "crew",
-   "eta_ts": 1798564200,
-   "escalate_ts": 1798564200,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
    "id": "cal-3504f7a37c2dbbc8",
    "title": "Rainbow \u2014 larger-store capacity qualification",
    "owner": "crew",
@@ -5665,6 +5643,17 @@
    "reoffered_ts": 1798563586,
    "reoffered_to": "copilot",
    "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-4ebe35f7c7559747",
+   "title": "Clock Tower \u2014 external MQ wake canary",
+   "owner": "crew",
+   "eta_ts": 1798566000,
+   "escalate_ts": 1798566000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
   },
   {
    "id": "cal-f7dcfb9a05a25234",
@@ -5713,6 +5702,17 @@
   {
    "id": "cal-51aab6a678857d2d",
    "title": "TypeTrix Luna provider qualification \u2014 owner session",
+   "owner": "crew",
+   "eta_ts": 1798569600,
+   "escalate_ts": 1798569600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-f16aeeaea621aa9f",
+   "title": "Build verification and learning \u2014 reuse on actual handoffs",
    "owner": "crew",
    "eta_ts": 1798569600,
    "escalate_ts": 1798569600,
