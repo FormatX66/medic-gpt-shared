@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798565387,
+ "generated_ts": 1798566287,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5627,18 +5627,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
-   "id": "cal-4ebe35f7c7559747",
-   "title": "Clock Tower \u2014 external MQ wake canary",
-   "owner": "crew",
-   "eta_ts": 1798566600,
-   "escalate_ts": 1798566600,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798566280,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Medic"
   },
   {
    "id": "cal-3504f7a37c2dbbc8",
@@ -5661,6 +5654,17 @@
    "owner": "crew",
    "eta_ts": 1798566900,
    "escalate_ts": 1798566900,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-4ebe35f7c7559747",
+   "title": "Clock Tower \u2014 external MQ wake canary",
+   "owner": "crew",
+   "eta_ts": 1798567500,
+   "escalate_ts": 1798567500,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
