@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798576191,
+ "generated_ts": 1798576851,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5649,62 +5649,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-4ebe35f7c7559747",
-   "title": "Clock Tower \u2014 external MQ wake canary",
-   "owner": "crew",
-   "eta_ts": 1798576800,
-   "escalate_ts": 1798576800,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798568680,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
-   "id": "cal-5431696e20df9b40",
-   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
-   "owner": "crew",
-   "eta_ts": 1798576800,
-   "escalate_ts": 1798576800,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798563586,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
-   "id": "cal-f16aeeaea621aa9f",
-   "title": "Build verification and learning \u2014 reuse on actual handoffs",
-   "owner": "crew",
-   "eta_ts": 1798576800,
-   "escalate_ts": 1798576800,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
-   "id": "cal-748a4166d0e42cc6",
-   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
-   "owner": "crew",
-   "eta_ts": 1798577100,
-   "escalate_ts": 1798577100,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798576183,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-3504f7a37c2dbbc8",
    "title": "Rainbow \u2014 larger-store capacity qualification",
    "owner": "crew",
@@ -5716,6 +5660,21 @@
    "source": "planned-work-calendar",
    "reoffered": true,
    "reoffered_ts": 1798565381,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-4ebe35f7c7559747",
+   "title": "Clock Tower \u2014 external MQ wake canary",
+   "owner": "crew",
+   "eta_ts": 1798577700,
+   "escalate_ts": 1798577700,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798568680,
    "reoffered_to": "copilot",
    "reoffered_from": "crew"
   },
@@ -5748,6 +5707,47 @@
    "reoffered_ts": 1798570783,
    "reoffered_to": "copilot",
    "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-748a4166d0e42cc6",
+   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
+   "owner": "crew",
+   "eta_ts": 1798578000,
+   "escalate_ts": 1798578000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798576183,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-5431696e20df9b40",
+   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
+   "owner": "crew",
+   "eta_ts": 1798578600,
+   "escalate_ts": 1798578600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798563586,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-f16aeeaea621aa9f",
+   "title": "Build verification and learning \u2014 reuse on actual handoffs",
+   "owner": "crew",
+   "eta_ts": 1798578600,
+   "escalate_ts": 1798578600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
   }
  ]
 }
