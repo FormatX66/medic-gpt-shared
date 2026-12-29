@@ -1,15 +1,7 @@
 {
- "generated_ts": 1798557043,
+ "generated_ts": 1798560648,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-f6736869948f42e7",
-   "title": "Meta Quest connections \u2014 reconcile open build",
-   "owner": "crew",
-   "eta_ts": 1798560600,
-   "source": "planned-work-calendar",
-   "event_id": "f6736869948f42e7908104101f8105f4"
-  },
   {
    "id": "cal-602f998d3be140ad",
    "title": "Rainbow \u2014 corrected real-memory pilot",
@@ -41,6 +33,22 @@
    "eta_ts": 1798564200,
    "source": "planned-work-calendar",
    "event_id": "a6d6cd5dc9604812bb76cc5a383ae36f"
+  },
+  {
+   "id": "cal-41f06dea878d4067",
+   "title": "Rainbow \u2014 larger-store capacity qualification",
+   "owner": "crew",
+   "eta_ts": 1798565100,
+   "source": "planned-work-calendar",
+   "event_id": "41f06dea878d4067abf54c3c01e35bd1"
+  },
+  {
+   "id": "cal-f6736869948f42e7",
+   "title": "Meta Quest connections \u2014 reconcile open build",
+   "owner": "crew",
+   "eta_ts": 1798566000,
+   "source": "planned-work-calendar",
+   "event_id": "f6736869948f42e7908104101f8105f4"
   },
   {
    "id": "cal-f46ea821cb6a4d66",
