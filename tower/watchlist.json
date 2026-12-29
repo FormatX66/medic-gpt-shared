@@ -1,38 +1,14 @@
 {
- "generated_ts": 1798564252,
+ "generated_ts": 1798566047,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-41f06dea878d4067",
-   "title": "Rainbow \u2014 larger-store capacity qualification",
-   "owner": "crew",
-   "eta_ts": 1798565100,
-   "source": "planned-work-calendar",
-   "event_id": "41f06dea878d4067abf54c3c01e35bd1"
-  },
-  {
-   "id": "cal-58e8e51eff944ece",
-   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
-   "owner": "crew",
-   "eta_ts": 1798565100,
-   "source": "planned-work-calendar",
-   "event_id": "58e8e51eff944ece9bb3c6b0f8a235cb"
-  },
   {
    "id": "cal-3c5f6808ae5e4210",
    "title": "Clock Tower \u2014 external MQ wake canary",
    "owner": "crew",
-   "eta_ts": 1798566000,
+   "eta_ts": 1798566600,
    "source": "planned-work-calendar",
    "event_id": "3c5f6808ae5e42109228f80439f8265e"
-  },
-  {
-   "id": "cal-f6736869948f42e7",
-   "title": "Meta Quest connections \u2014 reconcile open build",
-   "owner": "crew",
-   "eta_ts": 1798566000,
-   "source": "planned-work-calendar",
-   "event_id": "f6736869948f42e7908104101f8105f4"
   },
   {
    "id": "cal-2ab6123f45a64492",
@@ -41,6 +17,22 @@
    "eta_ts": 1798566900,
    "source": "planned-work-calendar",
    "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
+  },
+  {
+   "id": "cal-41f06dea878d4067",
+   "title": "Rainbow \u2014 larger-store capacity qualification",
+   "owner": "crew",
+   "eta_ts": 1798566900,
+   "source": "planned-work-calendar",
+   "event_id": "41f06dea878d4067abf54c3c01e35bd1"
+  },
+  {
+   "id": "cal-58e8e51eff944ece",
+   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
+   "owner": "crew",
+   "eta_ts": 1798567800,
+   "source": "planned-work-calendar",
+   "event_id": "58e8e51eff944ece9bb3c6b0f8a235cb"
   },
   {
    "id": "cal-f46ea821cb6a4d66",
