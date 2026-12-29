@@ -1,5 +1,70 @@
 {
- "generated_ts": 1797617439,
+ "generated_ts": 1798557043,
  "horizon_h": 48,
- "items": []
+ "items": [
+  {
+   "id": "cal-f6736869948f42e7",
+   "title": "Meta Quest connections \u2014 reconcile open build",
+   "owner": "crew",
+   "eta_ts": 1798560600,
+   "source": "planned-work-calendar",
+   "event_id": "f6736869948f42e7908104101f8105f4"
+  },
+  {
+   "id": "cal-602f998d3be140ad",
+   "title": "Rainbow \u2014 corrected real-memory pilot",
+   "owner": "crew",
+   "eta_ts": 1798561500,
+   "source": "planned-work-calendar",
+   "event_id": "602f998d3be140ada2eb9222b7f3af1a"
+  },
+  {
+   "id": "cal-3c5f6808ae5e4210",
+   "title": "Clock Tower \u2014 external MQ wake canary",
+   "owner": "crew",
+   "eta_ts": 1798562400,
+   "source": "planned-work-calendar",
+   "event_id": "3c5f6808ae5e42109228f80439f8265e"
+  },
+  {
+   "id": "cal-58e8e51eff944ece",
+   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
+   "owner": "crew",
+   "eta_ts": 1798563300,
+   "source": "planned-work-calendar",
+   "event_id": "58e8e51eff944ece9bb3c6b0f8a235cb"
+  },
+  {
+   "id": "cal-a6d6cd5dc9604812",
+   "title": "Build verification and learning \u2014 reuse on actual handoffs",
+   "owner": "crew",
+   "eta_ts": 1798564200,
+   "source": "planned-work-calendar",
+   "event_id": "a6d6cd5dc9604812bb76cc5a383ae36f"
+  },
+  {
+   "id": "cal-f46ea821cb6a4d66",
+   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
+   "owner": "crew",
+   "eta_ts": 1798567800,
+   "source": "planned-work-calendar",
+   "event_id": "f46ea821cb6a4d669b3b54f275e767a1"
+  },
+  {
+   "id": "cal-cc40de29fdb34c32",
+   "title": "CrewBox \u2014 supported account/device connection",
+   "owner": "crew",
+   "eta_ts": 1798568700,
+   "source": "planned-work-calendar",
+   "event_id": "cc40de29fdb34c32aac51b14fb741c95"
+  },
+  {
+   "id": "cal-1f87bde1f230435b",
+   "title": "TypeTrix Luna provider qualification \u2014 owner session",
+   "owner": "crew",
+   "eta_ts": 1798569600,
+   "source": "planned-work-calendar",
+   "event_id": "1f87bde1f230435bb9a5e2f71a501ba1"
+  }
+ ]
 }
