@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798557049,
+ "generated_ts": 1798560653,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5604,17 +5604,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-f7dcfb9a05a25234",
-   "title": "Meta Quest connections \u2014 reconcile open build",
-   "owner": "crew",
-   "eta_ts": 1798560600,
-   "escalate_ts": 1798560600,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
    "id": "cal-22117a8ea7ebec24",
    "title": "Rainbow \u2014 corrected real-memory pilot",
    "owner": "crew",
@@ -5653,6 +5642,28 @@
    "owner": "crew",
    "eta_ts": 1798564200,
    "escalate_ts": 1798564200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-3504f7a37c2dbbc8",
+   "title": "Rainbow \u2014 larger-store capacity qualification",
+   "owner": "crew",
+   "eta_ts": 1798565100,
+   "escalate_ts": 1798565100,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-f7dcfb9a05a25234",
+   "title": "Meta Quest connections \u2014 reconcile open build",
+   "owner": "Medic",
+   "eta_ts": 1798566000,
+   "escalate_ts": 1798566000,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
