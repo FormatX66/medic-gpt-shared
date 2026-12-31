@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798728891,
+ "generated_ts": 1798729492,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5679,21 +5679,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-6f82da4689ca401e",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "escalate_ts": 1798724400,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798567185,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-748a4166d0e42cc6",
    "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
    "owner": "crew",
@@ -5833,7 +5818,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798729480,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet + Medic. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:50:00.000Z. Pick one verified shared recipe such as exact source verification, map it to one other seat's actual task and have that seat independently use it. Reuse existing private repo and Calendar receipt; don't treat note delivery as learning."
   },
   {
    "id": "cal-67dfa90ca33a9812",
@@ -5867,6 +5856,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-6f82da4689ca401e",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798731600,
+   "escalate_ts": 1798731600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798567185,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-81265f5cf2f8a258",
