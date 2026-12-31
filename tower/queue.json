@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798727686,
+ "generated_ts": 1798728285,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5818,7 +5818,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798728279,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:30:00.000Z. Baseline two repeated workflows: Samples actual 278 cleared,15 replies,0 initial, and existing supervisor checkpoint cycles. Measure wall-time/tool calls/duplicates only from real logs, unknown metrics explicit; test batching/reuse without lower quality."
   },
   {
    "id": "cal-536bed06719b4bc4",
