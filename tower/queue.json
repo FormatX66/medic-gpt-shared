@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798729492,
+ "generated_ts": 1798730086,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5750,36 +5750,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-1806a4d7f6723a27",
-   "title": "Continuous improvement \u2014 Recurring bottleneck removal",
-   "owner": "Rivet; Medic peer verification. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:10:00.000Z. Rank actual delays by blocked elapsed time and frequency (wake readiness, Samples historical hold register, Blade activation). Choose one recurring cause and test a bounded fix, not a new dashboard.",
-   "eta_ts": 1798726800,
-   "escalate_ts": 1798726800,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798727078,
-   "reoffered_to": "copilot",
-   "reoffered_from": "Rivet; Medic peer verification. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:10:00.000Z. Rank actual delays by blocked elapsed time and frequency (wake readiness, Samples historical hold register, Blade activation). Choose one recurring cause and test a bounded fix, not a new dashboard."
-  },
-  {
-   "id": "cal-8cd1ac8dfc3956b1",
-   "title": "Continuous improvement \u2014 Dependency health and blocker ownership",
-   "owner": "Rivet; Medic independently validates crew dependencies. State: QUEUED, initial actual dependency reconciliation captured. PRIORITY failure-first. Read existing Calendar dependencies, actual receipts and owner, detect missing/stale/circular prerequisites and mark affected edge only. ClockTower and Rainbow peer checks don't freeze TypeTrix or Samples intake.",
-   "eta_ts": 1798726800,
-   "escalate_ts": 1798726800,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798727078,
-   "reoffered_to": "copilot",
-   "reoffered_from": "Rivet; Medic independently validates crew dependencies. State: QUEUED, initial actual dependency reconciliation captured. PRIORITY failure-first. Read existing Calendar dependencies, actual receipts and owner, detect missing/stale/circular prerequisites and mark affected edge only. ClockTower and Rainbow peer checks don't freeze TypeTrix or Samples intake."
-  },
-  {
    "id": "cal-568451390e651bbb",
    "title": "Continuous improvement \u2014 Approval and access friction review",
    "owner": "Rivet. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:20:00.000Z. Use exact Blade cleanup approval and successful owner-scoped re-entry as the first case. Categorize required human approval vs missing access/incorrect routing/duplicate prompts; propose supported fixes, never automatic bypass.",
@@ -5833,7 +5803,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798730079,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic confirms canonical expiry semantics. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:00:00.000Z. Use card's existing ETA/expiry, don't create a second clock. Flag stale eligible jobs for reconciliation or reoffer only; never silently delete or treat silence as completion. Keep unresolved extension cap open."
   },
   {
    "id": "cal-324bae3fa12d13bd",
@@ -5856,6 +5830,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-1806a4d7f6723a27",
+   "title": "Continuous improvement \u2014 Recurring bottleneck removal",
+   "owner": "Rivet; Medic peer verification. State: IN_PROGRESS, first bounded evidence recorded. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T15:30:00.000Z. Rank actual delays by blocked elapsed time and frequency (wake readiness, Samples historical hold register, Blade activation). Choose one recurring cause and test a bounded fix, not a new dashboard.",
+   "eta_ts": 1798731600,
+   "escalate_ts": 1798731600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798727078,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic peer verification. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:10:00.000Z. Rank actual delays by blocked elapsed time and frequency (wake readiness, Samples historical hold register, Blade activation). Choose one recurring cause and test a bounded fix, not a new dashboard."
   },
   {
    "id": "cal-6f82da4689ca401e",
@@ -5882,6 +5871,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8cd1ac8dfc3956b1",
+   "title": "Continuous improvement \u2014 Dependency health and blocker ownership",
+   "owner": "Rivet; Medic independently validates crew dependencies. State: IN_PROGRESS, first bounded evidence recorded. PRIORITY failure-first. Read existing Calendar dependencies, actual receipts and owner, detect missing/stale/circular prerequisites and mark affected edge only. ClockTower and Rainbow peer checks don't freeze TypeTrix or Samples intake.",
+   "eta_ts": 1798731600,
+   "escalate_ts": 1798731600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798727078,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic independently validates crew dependencies. State: QUEUED, initial actual dependency reconciliation captured. PRIORITY failure-first. Read existing Calendar dependencies, actual receipts and owner, detect missing/stale/circular prerequisites and mark affected edge only. ClockTower and Rainbow peer checks don't freeze TypeTrix or Samples intake."
   },
   {
    "id": "cal-9211e3132c21a28a",
