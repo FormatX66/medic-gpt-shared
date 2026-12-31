@@ -1,28 +1,12 @@
 {
- "generated_ts": 1798742443,
+ "generated_ts": 1798744242,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-4346a6617e13445a",
-   "title": "ArkmatX dashboard / Chat Tree \u2014 ecosystem interface",
-   "owner": "crew",
-   "eta_ts": 1798743000,
-   "source": "planned-work-calendar",
-   "event_id": "4346a6617e13445a9558b1b1348f0f1e"
-  },
-  {
-   "id": "cal-392dba9a5dd344c8",
-   "title": "GameGPT \u2014 BG3 and No Man's Sky adapters",
-   "owner": "crew",
-   "eta_ts": 1798743600,
-   "source": "planned-work-calendar",
-   "event_id": "392dba9a5dd344c892f96d8aea501e4f"
-  },
   {
    "id": "cal-2ab6123f45a64492",
    "title": "Rainbow \u2014 grounded recall repair",
    "owner": "crew",
-   "eta_ts": 1798744200,
+   "eta_ts": 1798746000,
    "source": "planned-work-calendar",
    "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
   },
