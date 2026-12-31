@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798743285,
+ "generated_ts": 1798743885,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6148,14 +6148,18 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798743879,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-6f82da4689ca401e",
    "title": "Rainbow \u2014 grounded recall repair",
    "owner": "crew",
-   "eta_ts": 1798744200,
-   "escalate_ts": 1798744200,
+   "eta_ts": 1798746000,
+   "escalate_ts": 1798746000,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
