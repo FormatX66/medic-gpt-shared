@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798747855,
+ "generated_ts": 1798749640,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6155,32 +6155,32 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-6f82da4689ca401e",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798748700,
-   "escalate_ts": 1798748700,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798567185,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-748a4166d0e42cc6",
    "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
    "owner": "crew",
-   "eta_ts": 1798749000,
-   "escalate_ts": 1798749000,
+   "eta_ts": 1798750500,
+   "escalate_ts": 1798750500,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
    "reoffered_ts": 1798576183,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-6f82da4689ca401e",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798751400,
+   "escalate_ts": 1798751400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798567185,
    "reoffered_to": "copilot",
    "reoffered_from": "crew"
   }
