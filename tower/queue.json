@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798755048,
+ "generated_ts": 1798756486,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5784,17 +5784,6 @@
    "reoffered_from": "Rivet; Medic peer verification. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:10:00.000Z. Rank actual delays by blocked elapsed time and frequency (wake readiness, Samples historical hold register, Blade activation). Choose one recurring cause and test a bounded fix, not a new dashboard."
   },
   {
-   "id": "cal-60f97c82cde239bf",
-   "title": "Work card \u2014 recipe enforcement",
-   "owner": "Rivet; Medic validates shared contract. State: IN_PROGRESS, first isolated acceptance test PASS; no external trigger or new runner without reconciliation. Next 10:30 ET. Work card supplies identity/authority/ownership/timing and completion; the feature is enforcement of the applicable existing pinned recipe/version or justified no-match, not another ledger. Add applicable recipe/version or justified no-match to card pickup; finish gate checks recipe evidence. First exercise on a synthetic card; don't create a new recipe library.",
-   "eta_ts": 1798731600,
-   "escalate_ts": 1798731600,
-   "state": "held",
-   "t_claimed": 1798726264,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
    "id": "cal-81265f5cf2f8a258",
    "title": "Continuous improvement \u2014 Consolidated owner decision queue",
    "owner": "Rivet. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:30:00.000Z. Use existing work-card owner-action field, group genuinely pending choices into compact list with consequences; routine authorized work continues. Do not bundle unrelated required action-time confirmations or ask for resolved choices.",
@@ -6163,20 +6152,9 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
-   "id": "cal-748a4166d0e42cc6",
-   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
-   "owner": "crew",
-   "eta_ts": 1798756200,
-   "escalate_ts": 1798756200,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
-   "reoffered_ts": 1798576183,
+   "reoffered_ts": 1798756480,
    "reoffered_to": "copilot",
    "reoffered_from": "crew"
   },
@@ -6194,6 +6172,32 @@
    "reoffered_ts": 1798567185,
    "reoffered_to": "copilot",
    "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-748a4166d0e42cc6",
+   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
+   "owner": "crew",
+   "eta_ts": 1798757400,
+   "escalate_ts": 1798757400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798576183,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-60f97c82cde239bf",
+   "title": "Work card \u2014 recipe enforcement",
+   "owner": "Rivet; Medic validates shared contract. State: IN_PROGRESS, first isolated acceptance test PASS; no external trigger or new runner without reconciliation. Next 10:30 ET. Work card supplies identity/authority/ownership/timing and completion; the feature is enforcement of the applicable existing pinned recipe/version or justified no-match, not another ledger. Add applicable recipe/version or justified no-match to card pickup; finish gate checks recipe evidence. First exercise on a synthetic card; don't create a new recipe library.",
+   "eta_ts": 1798757700,
+   "escalate_ts": 1798757700,
+   "state": "held",
+   "t_claimed": 1798726264,
+   "t_effect": null,
+   "source": "planned-work-calendar"
   }
  ]
 }
