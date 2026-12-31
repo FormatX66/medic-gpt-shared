@@ -1,55 +1,7 @@
 {
- "generated_ts": 1798731650,
+ "generated_ts": 1798733447,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-gt1sovac49pf8tg1",
-   "title": "Next Presence build \u2014 clean repackage + VM boot-check gate + Quest OS control layer + XR Simulator setup (Bruce confirmed 2026-12-30)",
-   "owner": "crew",
-   "eta_ts": 1798732800,
-   "source": "planned-work-calendar",
-   "event_id": "gt1sovac49pf8tg1b5ksf6bank"
-  },
-  {
-   "id": "cal-c347f370014f49c7",
-   "title": "Continuous improvement \u2014 Automation value and waste review",
-   "owner": "crew",
-   "eta_ts": 1798732200,
-   "source": "planned-work-calendar",
-   "event_id": "c347f370014f49c7855febd465c172c3"
-  },
-  {
-   "id": "cal-2ab6123f45a64492",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798732500,
-   "source": "planned-work-calendar",
-   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
-  },
-  {
-   "id": "cal-58e8e51eff944ece",
-   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
-   "owner": "crew",
-   "eta_ts": 1798732500,
-   "source": "planned-work-calendar",
-   "event_id": "58e8e51eff944ece9bb3c6b0f8a235cb"
-  },
-  {
-   "id": "cal-08c23cacd012436d",
-   "title": "Continuous improvement \u2014 Privacy and retention discipline",
-   "owner": "crew",
-   "eta_ts": 1798732800,
-   "source": "planned-work-calendar",
-   "event_id": "08c23cacd012436d8e95968832f143fe"
-  },
-  {
-   "id": "cal-4acce6572f5f402e",
-   "title": "Continuous improvement \u2014 Source freshness and revalidation",
-   "owner": "crew",
-   "eta_ts": 1798733400,
-   "source": "planned-work-calendar",
-   "event_id": "4acce6572f5f402eae65bcf302c67814"
-  },
   {
    "id": "cal-1a1733368c074a46",
    "title": "Continuous improvement \u2014 Reversible change rollback drills",
@@ -57,6 +9,14 @@
    "eta_ts": 1798734000,
    "source": "planned-work-calendar",
    "event_id": "1a1733368c074a46a3dfc49476ba1652"
+  },
+  {
+   "id": "cal-2ab6123f45a64492",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798734300,
+   "source": "planned-work-calendar",
+   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
   },
   {
    "id": "cal-77becaea788b4efb",
