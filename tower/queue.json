@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798737289,
+ "generated_ts": 1798738849,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6005,21 +6005,6 @@
    "reoffered_from": "Rivet + Medic. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:30:00.000Z. Use precise owner corrections already in project (Blade not Hex; recovery continues while approved work waits; Samples refusals catalog then archive/read). Convert one into scoped test and verify later task chooses correctly. Do not change saved custom instructions unless explicitly requested."
   },
   {
-   "id": "cal-6f82da4689ca401e",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798735200,
-   "escalate_ts": 1798735200,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798567185,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-b6e9525010c4d798",
    "title": "Quest \u2014 ecosystem operations dashboard",
    "owner": "Medic (Quest app / headset) + Rivet (ecosystem data integration, independent verification). State: QUEUED; read-only prototype first. Bruce voice Dec31 explicitly requested overall ecosystem dashboard. Reuse MedicPresence and existing sources, no duplicate tracker/launcher. Clock Tower heartbeat vs actual matched task completion separate; current cards, blockers, approvals, sources, device/runners, project lanes. Green/current verified, yellow decision, red blocker, neutral unknown/stale. Source timestamp and exact evidence link, voice/select detail. No credentials/private email, no external action controls until separately authorized. Independent synthetic stale/partial/unreachable tests, Android boot and actual headset proof separate. Next checkpoint 12:00 ET; no interruption of current Quest build. Plan @c9c6eac83d853ec2b9f4e3cc1a72642131791803 blob be921b68bed7655fd7906fd3aeed8c509afb6970.",
@@ -6050,21 +6035,6 @@
    "reoffered_from": "Medic"
   },
   {
-   "id": "cal-f35f051511f8adb8",
-   "title": "Medic stack P1.8: Fleet control program \u2014 design pass (DESIGN.md filed 2026-12-18; Rivet red-team packet filed + wake paired; Blade prototype; build follows DESIGN.md S8 unit order)",
-   "owner": "crew",
-   "eta_ts": 1798738800,
-   "escalate_ts": 1798738800,
-   "state": "held",
-   "t_claimed": 1798222235,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1797616179,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-764805bbf149f2a9",
    "title": "Echo build Phase 2 \u2014 Alexa ask-Medic skill + endpoint (Bruce design 2026-11-30; go 2026-12-07)",
    "owner": "medic",
@@ -6078,6 +6048,21 @@
    "reoffered_ts": 1796749479,
    "reoffered_to": "copilot",
    "reoffered_from": "medic"
+  },
+  {
+   "id": "cal-6f82da4689ca401e",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798739700,
+   "escalate_ts": 1798739700,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798567185,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-839d2bb0efc71a77",
@@ -6155,6 +6140,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-f35f051511f8adb8",
+   "title": "Medic stack P1.8: Fleet control program \u2014 design pass (DESIGN.md filed 2026-12-18; Rivet red-team packet filed + wake paired; Blade prototype; build follows DESIGN.md S8 unit order)",
+   "owner": "crew",
+   "eta_ts": 1798746000,
+   "escalate_ts": 1798746000,
+   "state": "held",
+   "t_claimed": 1798222235,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1797616179,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   }
  ]
 }
