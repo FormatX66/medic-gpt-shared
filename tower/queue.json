@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798731889,
+ "generated_ts": 1798732489,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5664,21 +5664,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-4ebe35f7c7559747",
-   "title": "Clock Tower \u2014 external MQ wake canary",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "escalate_ts": 1798724400,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798568680,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-748a4166d0e42cc6",
    "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
    "owner": "crew",
@@ -5878,7 +5863,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798732483,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Bruce receives meaningful recommendations. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:40:00.000Z. Review actual recurring run receipts, distinguish useful result from no-change poll and missing outcomes; propose tune, combine or stop only low-value duplicates, keep protected owner commitments intact."
   },
   {
    "id": "cal-129c47dc0261a735",
@@ -5907,21 +5896,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-6f82da4689ca401e",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798732500,
-   "escalate_ts": 1798732500,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798567185,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-92f77528d39ff134",
    "title": "Next Presence build \u2014 clean repackage + VM boot-check gate + Quest OS control layer + XR Simulator setup (Bruce confirmed 2026-12-30)",
    "owner": "crew",
@@ -5942,6 +5916,36 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-6f82da4689ca401e",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798733100,
+   "escalate_ts": 1798733100,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798567185,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-4ebe35f7c7559747",
+   "title": "Clock Tower \u2014 external MQ wake canary",
+   "owner": "crew",
+   "eta_ts": 1798733400,
+   "escalate_ts": 1798733400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798568680,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-67dfa90ca33a9812",
