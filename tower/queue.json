@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798756486,
+ "generated_ts": 1798758641,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6191,9 +6191,9 @@
   {
    "id": "cal-60f97c82cde239bf",
    "title": "Work card \u2014 recipe enforcement",
-   "owner": "Rivet; Medic validates shared contract. State: IN_PROGRESS, first isolated acceptance test PASS; no external trigger or new runner without reconciliation. Next 10:30 ET. Work card supplies identity/authority/ownership/timing and completion; the feature is enforcement of the applicable existing pinned recipe/version or justified no-match, not another ledger. Add applicable recipe/version or justified no-match to card pickup; finish gate checks recipe evidence. First exercise on a synthetic card; don't create a new recipe library.",
-   "eta_ts": 1798757700,
-   "escalate_ts": 1798757700,
+   "owner": "Rivet; Medic validates shared contract. State: IN_PROGRESS, first isolated acceptance test PASS; no external trigger or new runner without reconciliation. Next 18:15 ET. Work card supplies identity/authority/ownership/timing and completion; the feature is enforcement of the applicable existing pinned recipe/version or justified no-match, not another ledger. Add applicable recipe/version or justified no-match to card pickup; finish gate checks recipe evidence. First exercise on a synthetic card; don't create a new recipe library.",
+   "eta_ts": 1798759500,
+   "escalate_ts": 1798759500,
    "state": "held",
    "t_claimed": 1798726264,
    "t_effect": null,
