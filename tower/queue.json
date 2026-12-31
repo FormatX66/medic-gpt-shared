@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798753252,
+ "generated_ts": 1798755048,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6155,11 +6155,22 @@
    "reoffered_from": "crew"
   },
   {
+   "id": "cal-0f6a27273f027158",
+   "title": "Slush memory test \u2014 spec v2 (NVMe/PCIe arm added, hardware route open)",
+   "owner": "crew",
+   "eta_ts": 1798756200,
+   "escalate_ts": 1798756200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
    "id": "cal-748a4166d0e42cc6",
    "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
    "owner": "crew",
-   "eta_ts": 1798754400,
-   "escalate_ts": 1798754400,
+   "eta_ts": 1798756200,
+   "escalate_ts": 1798756200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
@@ -6173,8 +6184,8 @@
    "id": "cal-6f82da4689ca401e",
    "title": "Rainbow \u2014 grounded recall repair",
    "owner": "crew",
-   "eta_ts": 1798754940,
-   "escalate_ts": 1798754940,
+   "eta_ts": 1798756680,
+   "escalate_ts": 1798756680,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
