@@ -1,39 +1,7 @@
 {
- "generated_ts": 1798738839,
+ "generated_ts": 1798740643,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-b38uq02jjf679a7v",
-   "title": "Echo build Phase 2 \u2014 Alexa ask-Medic skill + endpoint (Bruce design 2026-11-30; go 2026-12-07)",
-   "owner": "crew",
-   "eta_ts": 1798739400,
-   "source": "planned-work-calendar",
-   "event_id": "b38uq02jjf679a7vebsn7tgie8"
-  },
-  {
-   "id": "cal-2ab6123f45a64492",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798739700,
-   "source": "planned-work-calendar",
-   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
-  },
-  {
-   "id": "cal-3d5375b0d76c4bf6",
-   "title": "Offload Governor \u2014 reconcile resource sensor",
-   "owner": "crew",
-   "eta_ts": 1798740000,
-   "source": "planned-work-calendar",
-   "event_id": "3d5375b0d76c4bf6b2b74113ae4fcfbe"
-  },
-  {
-   "id": "cal-f10a50ea9c3e402c",
-   "title": "Aurum storage daemon \u2014 reconcile safe pilot",
-   "owner": "crew",
-   "eta_ts": 1798740600,
-   "source": "planned-work-calendar",
-   "event_id": "f10a50ea9c3e402c9c08253b59559762"
-  },
   {
    "id": "cal-407b2001ac1d41c6",
    "title": "Future Branch \u2014 bounded fallback paths",
