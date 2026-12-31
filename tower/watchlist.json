@@ -1,23 +1,7 @@
 {
- "generated_ts": 1798735242,
+ "generated_ts": 1798737038,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-ad31feed685242cf",
-   "title": "Quest \u2014 ecosystem operations dashboard",
-   "owner": "crew",
-   "eta_ts": 1798737000,
-   "source": "planned-work-calendar",
-   "event_id": "ad31feed685242cfbea5b66faab23f81"
-  },
-  {
-   "id": "cal-f6736869948f42e7",
-   "title": "Meta Quest connections \u2014 reconcile open build",
-   "owner": "crew",
-   "eta_ts": 1798737000,
-   "source": "planned-work-calendar",
-   "event_id": "f6736869948f42e7908104101f8105f4"
-  },
   {
    "id": "cal-spj1dgioq4gld3ev",
    "title": "Medic stack P1.8: Fleet control program \u2014 design pass (DESIGN.md filed 2026-12-18; Rivet red-team packet filed + wake paired; Blade prototype; build follows DESIGN.md S8 unit order)",
