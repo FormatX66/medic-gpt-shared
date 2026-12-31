@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798729840,
+ "generated_ts": 1798731650,
  "horizon_h": 48,
  "items": [
   {
@@ -11,52 +11,28 @@
    "event_id": "gt1sovac49pf8tg1b5ksf6bank"
   },
   {
-   "id": "cal-4a9e05c93f014ff2",
-   "title": "Continuous improvement \u2014 Outcome scoring and routing quality",
-   "owner": "crew",
-   "eta_ts": 1798730400,
-   "source": "planned-work-calendar",
-   "event_id": "4a9e05c93f014ff2b35f4407ff2ce9a0"
-  },
-  {
-   "id": "cal-d7572d819aa442c0",
-   "title": "Continuous improvement \u2014 Per-card time and resource budgets",
-   "owner": "crew",
-   "eta_ts": 1798731000,
-   "source": "planned-work-calendar",
-   "event_id": "d7572d819aa442c0be1ff8ceb2c5eb89"
-  },
-  {
-   "id": "cal-2ab6123f45a64492",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798731600,
-   "source": "planned-work-calendar",
-   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
-  },
-  {
-   "id": "cal-2c9f38df7caf475c",
-   "title": "Continuous improvement \u2014 Time, tool and compute efficiency",
-   "owner": "crew",
-   "eta_ts": 1798731600,
-   "source": "planned-work-calendar",
-   "event_id": "2c9f38df7caf475cbfc6f116df397c80"
-  },
-  {
-   "id": "cal-5284bf1ce55743e9",
-   "title": "Continuous improvement \u2014 Consolidated owner decision queue",
-   "owner": "crew",
-   "eta_ts": 1798731600,
-   "source": "planned-work-calendar",
-   "event_id": "5284bf1ce55743e9ae3ffd9a6341c058"
-  },
-  {
    "id": "cal-c347f370014f49c7",
    "title": "Continuous improvement \u2014 Automation value and waste review",
    "owner": "crew",
    "eta_ts": 1798732200,
    "source": "planned-work-calendar",
    "event_id": "c347f370014f49c7855febd465c172c3"
+  },
+  {
+   "id": "cal-2ab6123f45a64492",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798732500,
+   "source": "planned-work-calendar",
+   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
+  },
+  {
+   "id": "cal-58e8e51eff944ece",
+   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
+   "owner": "crew",
+   "eta_ts": 1798732500,
+   "source": "planned-work-calendar",
+   "event_id": "58e8e51eff944ece9bb3c6b0f8a235cb"
   },
   {
    "id": "cal-08c23cacd012436d",
