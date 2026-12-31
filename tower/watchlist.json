@@ -1,7 +1,63 @@
 {
- "generated_ts": 1798724438,
+ "generated_ts": 1798726258,
  "horizon_h": 48,
  "items": [
+  {
+   "id": "cal-05a4a40a14824670",
+   "title": "Continuous improvement \u2014 Recurring bottleneck removal",
+   "owner": "crew",
+   "eta_ts": 1798726800,
+   "source": "planned-work-calendar",
+   "event_id": "05a4a40a14824670816a6e1aefa45654"
+  },
+  {
+   "id": "cal-e706d6b80cdf4bc9",
+   "title": "Continuous improvement \u2014 Dependency health and blocker ownership",
+   "owner": "crew",
+   "eta_ts": 1798726800,
+   "source": "planned-work-calendar",
+   "event_id": "e706d6b80cdf4bc9a4717bf4b4a188f0"
+  },
+  {
+   "id": "cal-9ec34e09b6fd4b87",
+   "title": "Continuous improvement \u2014 Approval and access friction review",
+   "owner": "crew",
+   "eta_ts": 1798727400,
+   "source": "planned-work-calendar",
+   "event_id": "9ec34e09b6fd4b87bbc60c7318d0dfcb"
+  },
+  {
+   "id": "cal-2c9f38df7caf475c",
+   "title": "Continuous improvement \u2014 Time, tool and compute efficiency",
+   "owner": "crew",
+   "eta_ts": 1798728000,
+   "source": "planned-work-calendar",
+   "event_id": "2c9f38df7caf475cbfc6f116df397c80"
+  },
+  {
+   "id": "cal-f148480334ca43c9",
+   "title": "Continuous improvement \u2014 Convert repeated work into tested capabilities",
+   "owner": "crew",
+   "eta_ts": 1798728600,
+   "source": "planned-work-calendar",
+   "event_id": "f148480334ca43c9bc1026fa4a1cef1d"
+  },
+  {
+   "id": "cal-ee6b58e4d4ab4b97",
+   "title": "Continuous improvement \u2014 Crew knowledge transfer and adoption",
+   "owner": "crew",
+   "eta_ts": 1798729200,
+   "source": "planned-work-calendar",
+   "event_id": "ee6b58e4d4ab4b9780aff1e9029c5de3"
+  },
+  {
+   "id": "cal-843b2688aabc4281",
+   "title": "Continuous improvement \u2014 Stale work and expiry handling",
+   "owner": "crew",
+   "eta_ts": 1798729800,
+   "source": "planned-work-calendar",
+   "event_id": "843b2688aabc4281a28172cffe7ec867"
+  },
   {
    "id": "cal-gt1sovac49pf8tg1",
    "title": "Next Presence build \u2014 clean repackage + VM boot-check gate + Quest OS control layer + XR Simulator setup (Bruce confirmed 2026-12-30)",
@@ -9,6 +65,94 @@
    "eta_ts": 1798732800,
    "source": "planned-work-calendar",
    "event_id": "gt1sovac49pf8tg1b5ksf6bank"
+  },
+  {
+   "id": "cal-4a9e05c93f014ff2",
+   "title": "Continuous improvement \u2014 Outcome scoring and routing quality",
+   "owner": "crew",
+   "eta_ts": 1798730400,
+   "source": "planned-work-calendar",
+   "event_id": "4a9e05c93f014ff2b35f4407ff2ce9a0"
+  },
+  {
+   "id": "cal-d7572d819aa442c0",
+   "title": "Continuous improvement \u2014 Per-card time and resource budgets",
+   "owner": "crew",
+   "eta_ts": 1798731000,
+   "source": "planned-work-calendar",
+   "event_id": "d7572d819aa442c0be1ff8ceb2c5eb89"
+  },
+  {
+   "id": "cal-5284bf1ce55743e9",
+   "title": "Continuous improvement \u2014 Consolidated owner decision queue",
+   "owner": "crew",
+   "eta_ts": 1798731600,
+   "source": "planned-work-calendar",
+   "event_id": "5284bf1ce55743e9ae3ffd9a6341c058"
+  },
+  {
+   "id": "cal-c347f370014f49c7",
+   "title": "Continuous improvement \u2014 Automation value and waste review",
+   "owner": "crew",
+   "eta_ts": 1798732200,
+   "source": "planned-work-calendar",
+   "event_id": "c347f370014f49c7855febd465c172c3"
+  },
+  {
+   "id": "cal-08c23cacd012436d",
+   "title": "Continuous improvement \u2014 Privacy and retention discipline",
+   "owner": "crew",
+   "eta_ts": 1798732800,
+   "source": "planned-work-calendar",
+   "event_id": "08c23cacd012436d8e95968832f143fe"
+  },
+  {
+   "id": "cal-4acce6572f5f402e",
+   "title": "Continuous improvement \u2014 Source freshness and revalidation",
+   "owner": "crew",
+   "eta_ts": 1798733400,
+   "source": "planned-work-calendar",
+   "event_id": "4acce6572f5f402eae65bcf302c67814"
+  },
+  {
+   "id": "cal-1a1733368c074a46",
+   "title": "Continuous improvement \u2014 Reversible change rollback drills",
+   "owner": "crew",
+   "eta_ts": 1798734000,
+   "source": "planned-work-calendar",
+   "event_id": "1a1733368c074a46a3dfc49476ba1652"
+  },
+  {
+   "id": "cal-77becaea788b4efb",
+   "title": "Continuous improvement \u2014 Accessibility and practical user experience",
+   "owner": "crew",
+   "eta_ts": 1798734600,
+   "source": "planned-work-calendar",
+   "event_id": "77becaea788b4efb97cd7216cc29daf4"
+  },
+  {
+   "id": "cal-c57cf04874b8490c",
+   "title": "Continuous improvement \u2014 Owner correction to durable behavior test",
+   "owner": "crew",
+   "eta_ts": 1798735200,
+   "source": "planned-work-calendar",
+   "event_id": "c57cf04874b8490cbe7d402acfcc65ee"
+  },
+  {
+   "id": "cal-ad31feed685242cf",
+   "title": "Quest \u2014 ecosystem operations dashboard",
+   "owner": "crew",
+   "eta_ts": 1798737000,
+   "source": "planned-work-calendar",
+   "event_id": "ad31feed685242cfbea5b66faab23f81"
+  },
+  {
+   "id": "cal-f6736869948f42e7",
+   "title": "Meta Quest connections \u2014 reconcile open build",
+   "owner": "crew",
+   "eta_ts": 1798737000,
+   "source": "planned-work-calendar",
+   "event_id": "f6736869948f42e7908104101f8105f4"
   }
  ]
 }
