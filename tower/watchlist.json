@@ -1,39 +1,7 @@
 {
- "generated_ts": 1798733447,
+ "generated_ts": 1798735242,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-1a1733368c074a46",
-   "title": "Continuous improvement \u2014 Reversible change rollback drills",
-   "owner": "crew",
-   "eta_ts": 1798734000,
-   "source": "planned-work-calendar",
-   "event_id": "1a1733368c074a46a3dfc49476ba1652"
-  },
-  {
-   "id": "cal-2ab6123f45a64492",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798734300,
-   "source": "planned-work-calendar",
-   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
-  },
-  {
-   "id": "cal-77becaea788b4efb",
-   "title": "Continuous improvement \u2014 Accessibility and practical user experience",
-   "owner": "crew",
-   "eta_ts": 1798734600,
-   "source": "planned-work-calendar",
-   "event_id": "77becaea788b4efb97cd7216cc29daf4"
-  },
-  {
-   "id": "cal-c57cf04874b8490c",
-   "title": "Continuous improvement \u2014 Owner correction to durable behavior test",
-   "owner": "crew",
-   "eta_ts": 1798735200,
-   "source": "planned-work-calendar",
-   "event_id": "c57cf04874b8490cbe7d402acfcc65ee"
-  },
   {
    "id": "cal-ad31feed685242cf",
    "title": "Quest \u2014 ecosystem operations dashboard",
