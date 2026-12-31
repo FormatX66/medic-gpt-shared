@@ -1,31 +1,7 @@
 {
- "generated_ts": 1798740643,
+ "generated_ts": 1798742443,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-407b2001ac1d41c6",
-   "title": "Future Branch \u2014 bounded fallback paths",
-   "owner": "crew",
-   "eta_ts": 1798741200,
-   "source": "planned-work-calendar",
-   "event_id": "407b2001ac1d41c692213e60713836eb"
-  },
-  {
-   "id": "cal-6b807d33409846df",
-   "title": "OmniRoute / OmniCode \u2014 reconcile routing and coding adapters",
-   "owner": "crew",
-   "eta_ts": 1798741800,
-   "source": "planned-work-calendar",
-   "event_id": "6b807d33409846dfb3438bf9a1c55886"
-  },
-  {
-   "id": "cal-19a500563cab4661",
-   "title": "Aurum Farmer / Hopper \u2014 build and testbed continuity",
-   "owner": "crew",
-   "eta_ts": 1798742400,
-   "source": "planned-work-calendar",
-   "event_id": "19a500563cab466180abfb1267c5b639"
-  },
   {
    "id": "cal-4346a6617e13445a",
    "title": "ArkmatX dashboard / Chat Tree \u2014 ecosystem interface",
@@ -41,6 +17,14 @@
    "eta_ts": 1798743600,
    "source": "planned-work-calendar",
    "event_id": "392dba9a5dd344c892f96d8aea501e4f"
+  },
+  {
+   "id": "cal-2ab6123f45a64492",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798744200,
+   "source": "planned-work-calendar",
+   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
   },
   {
    "id": "cal-spj1dgioq4gld3ev",
