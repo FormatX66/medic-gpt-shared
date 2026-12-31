@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798728285,
+ "generated_ts": 1798728891,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5810,21 +5810,6 @@
    "reoffered_from": "Rivet. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:20:00.000Z. Use exact Blade cleanup approval and successful owner-scoped re-entry as the first case. Categorize required human approval vs missing access/incorrect routing/duplicate prompts; propose supported fixes, never automatic bypass."
   },
   {
-   "id": "cal-9211e3132c21a28a",
-   "title": "Continuous improvement \u2014 Time, tool and compute efficiency",
-   "owner": "Rivet. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:30:00.000Z. Baseline two repeated workflows: Samples actual 278 cleared,15 replies,0 initial, and existing supervisor checkpoint cycles. Measure wall-time/tool calls/duplicates only from real logs, unknown metrics explicit; test batching/reuse without lower quality.",
-   "eta_ts": 1798728000,
-   "escalate_ts": 1798728000,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798728279,
-   "reoffered_to": "copilot",
-   "reoffered_from": "Rivet. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:30:00.000Z. Baseline two repeated workflows: Samples actual 278 cleared,15 replies,0 initial, and existing supervisor checkpoint cycles. Measure wall-time/tool calls/duplicates only from real logs, unknown metrics explicit; test batching/reuse without lower quality."
-  },
-  {
    "id": "cal-536bed06719b4bc4",
    "title": "Continuous improvement \u2014 Convert repeated work into tested capabilities",
    "owner": "Rivet; Medic independent test. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:40:00.000Z. Select one repeat workflow from operational recipes: exact before/after Inbox disposition or TypeTrix verification. Convert repeated sequence into narrow repeatable helper/checklist with error tests and usable instructions; enforce through existing recipe card.",
@@ -5833,7 +5818,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798728878,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic independent test. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:40:00.000Z. Select one repeat workflow from operational recipes: exact before/after Inbox disposition or TypeTrix verification. Convert repeated sequence into narrow repeatable helper/checklist with error tests and usable instructions; enforce through existing recipe card."
   },
   {
    "id": "cal-f272df6cd9e62dda",
@@ -5889,6 +5878,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-9211e3132c21a28a",
+   "title": "Continuous improvement \u2014 Time, tool and compute efficiency",
+   "owner": "Rivet. State: IN_PROGRESS; first read-only connector benchmark verified, source-only advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T15:30:00.000Z. Baseline two repeated workflows: Samples actual 278 cleared,15 replies,0 initial, and existing supervisor checkpoint cycles. Measure wall-time/tool calls/duplicates only from real logs, unknown metrics explicit; test batching/reuse without lower quality.",
+   "eta_ts": 1798731600,
+   "escalate_ts": 1798731600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798728279,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:30:00.000Z. Baseline two repeated workflows: Samples actual 278 cleared,15 replies,0 initial, and existing supervisor checkpoint cycles. Measure wall-time/tool calls/duplicates only from real logs, unknown metrics explicit; test batching/reuse without lower quality."
   },
   {
    "id": "cal-1790c3e5249abdb1",
