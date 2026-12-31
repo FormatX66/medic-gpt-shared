@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798732790,
+ "generated_ts": 1798733086,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5908,7 +5908,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798733079,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-b9b7564d6fcf6fdc",
@@ -5919,7 +5923,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798733079,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic independent verification. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T15:50:00.000Z. Review one synthetic card and existing approved private catalog workflow: minimum needed records, appropriate audience, no credentials or unnecessary personal data in receipts. Use existing retention policy; never delete production or old backups without explicit authorization."
   },
   {
    "id": "cal-4ebe35f7c7559747",
