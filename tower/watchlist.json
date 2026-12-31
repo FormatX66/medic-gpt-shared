@@ -1,63 +1,7 @@
 {
- "generated_ts": 1798722638,
+ "generated_ts": 1798724438,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-3c5f6808ae5e4210",
-   "title": "Clock Tower \u2014 external MQ wake canary",
-   "owner": "crew",
-   "eta_ts": 1798723500,
-   "source": "planned-work-calendar",
-   "event_id": "3c5f6808ae5e42109228f80439f8265e"
-  },
-  {
-   "id": "cal-2ab6123f45a64492",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "source": "planned-work-calendar",
-   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
-  },
-  {
-   "id": "cal-41f06dea878d4067",
-   "title": "Rainbow \u2014 larger-store capacity qualification",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "source": "planned-work-calendar",
-   "event_id": "41f06dea878d4067abf54c3c01e35bd1"
-  },
-  {
-   "id": "cal-58e8e51eff944ece",
-   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "source": "planned-work-calendar",
-   "event_id": "58e8e51eff944ece9bb3c6b0f8a235cb"
-  },
-  {
-   "id": "cal-a6d6cd5dc9604812",
-   "title": "Build verification and learning \u2014 reuse on actual handoffs",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "source": "planned-work-calendar",
-   "event_id": "a6d6cd5dc9604812bb76cc5a383ae36f"
-  },
-  {
-   "id": "cal-cc40de29fdb34c32",
-   "title": "CrewBox \u2014 supported account/device connection",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "source": "planned-work-calendar",
-   "event_id": "cc40de29fdb34c32aac51b14fb741c95"
-  },
-  {
-   "id": "cal-f46ea821cb6a4d66",
-   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
-   "owner": "crew",
-   "eta_ts": 1798724400,
-   "source": "planned-work-calendar",
-   "event_id": "f46ea821cb6a4d669b3b54f275e767a1"
-  },
   {
    "id": "cal-gt1sovac49pf8tg1",
    "title": "Next Presence build \u2014 clean repackage + VM boot-check gate + Quest OS control layer + XR Simulator setup (Bruce confirmed 2026-12-30)",
