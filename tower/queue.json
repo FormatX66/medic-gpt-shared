@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798727085,
+ "generated_ts": 1798727686,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5803,7 +5803,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798727680,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:20:00.000Z. Use exact Blade cleanup approval and successful owner-scoped re-entry as the first case. Categorize required human approval vs missing access/incorrect routing/duplicate prompts; propose supported fixes, never automatic bypass."
   },
   {
    "id": "cal-9211e3132c21a28a",
