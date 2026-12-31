@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798749640,
+ "generated_ts": 1798753252,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6158,8 +6158,8 @@
    "id": "cal-748a4166d0e42cc6",
    "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
    "owner": "crew",
-   "eta_ts": 1798750500,
-   "escalate_ts": 1798750500,
+   "eta_ts": 1798754400,
+   "escalate_ts": 1798754400,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
@@ -6173,8 +6173,8 @@
    "id": "cal-6f82da4689ca401e",
    "title": "Rainbow \u2014 grounded recall repair",
    "owner": "crew",
-   "eta_ts": 1798751400,
-   "escalate_ts": 1798751400,
+   "eta_ts": 1798754940,
+   "escalate_ts": 1798754940,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
