@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798730086,
+ "generated_ts": 1798730687,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5724,17 +5724,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-60f97c82cde239bf",
-   "title": "Work card \u2014 recipe enforcement",
-   "owner": "Rivet; Medic validates shared contract. State: QUEUED source-only; no external trigger or new runner without reconciliation. Next 09:00 ET. Work card supplies identity/authority/ownership/timing and completion; the feature is enforcement of the applicable existing pinned recipe/version or justified no-match, not another ledger. Add applicable recipe/version or justified no-match to card pickup; finish gate checks recipe evidence. First exercise on a synthetic card; don't create a new recipe library.",
-   "eta_ts": 1798726200,
-   "escalate_ts": 1798726200,
-   "state": "held",
-   "t_claimed": 1798726264,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
    "id": "cal-f16aeeaea621aa9f",
    "title": "Build verification and learning \u2014 reuse on actual handoffs",
    "owner": "crew",
@@ -5818,7 +5807,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798730681,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet + Medic. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:10:00.000Z. Use only actual verified deliverables, relevant failure causes and lead time; no score for mere notices or penalties for access/transport faults. Start with distinct real vs read-only Samples counts and actual TypeTrix install vs live test."
   },
   {
    "id": "cal-2edd97c571d1d999",
@@ -5845,6 +5838,17 @@
    "reoffered_ts": 1798727078,
    "reoffered_to": "copilot",
    "reoffered_from": "Rivet; Medic peer verification. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:10:00.000Z. Rank actual delays by blocked elapsed time and frequency (wake readiness, Samples historical hold register, Blade activation). Choose one recurring cause and test a bounded fix, not a new dashboard."
+  },
+  {
+   "id": "cal-60f97c82cde239bf",
+   "title": "Work card \u2014 recipe enforcement",
+   "owner": "Rivet; Medic validates shared contract. State: IN_PROGRESS, first isolated acceptance test PASS; no external trigger or new runner without reconciliation. Next 10:30 ET. Work card supplies identity/authority/ownership/timing and completion; the feature is enforcement of the applicable existing pinned recipe/version or justified no-match, not another ledger. Add applicable recipe/version or justified no-match to card pickup; finish gate checks recipe evidence. First exercise on a synthetic card; don't create a new recipe library.",
+   "eta_ts": 1798731600,
+   "escalate_ts": 1798731600,
+   "state": "held",
+   "t_claimed": 1798726264,
+   "t_effect": null,
+   "source": "planned-work-calendar"
   },
   {
    "id": "cal-6f82da4689ca401e",
