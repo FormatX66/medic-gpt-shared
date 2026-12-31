@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798731068,
+ "generated_ts": 1798731123,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5129,8 +5129,8 @@
    "owner": "crew",
    "eta_ts": 1797169800,
    "escalate_ts": 1797169800,
-   "state": "held",
-   "t_claimed": 1797342887,
+   "state": "claimed",
+   "t_claimed": 1798731122,
    "t_effect": null,
    "source": "planned-work-calendar",
    "reoffered": true,
@@ -5851,21 +5851,6 @@
    "source": "planned-work-calendar"
   },
   {
-   "id": "cal-6f82da4689ca401e",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798731600,
-   "escalate_ts": 1798731600,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798567185,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-81265f5cf2f8a258",
    "title": "Continuous improvement \u2014 Consolidated owner decision queue",
    "owner": "Rivet. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:30:00.000Z. Use existing work-card owner-action field, group genuinely pending choices into compact list with consequences; routine authorized work continues. Do not bundle unrelated required action-time confirmations or ask for resolved choices.",
@@ -5916,6 +5901,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-6f82da4689ca401e",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798732500,
+   "escalate_ts": 1798732500,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798567185,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-92f77528d39ff134",
