@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798734884,
+ "generated_ts": 1798737289,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6028,7 +6028,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798737281,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Medic (Quest app / headset) + Rivet (ecosystem data integration, independent verification). State: QUEUED; read-only prototype first. Bruce voice Dec31 explicitly requested overall ecosystem dashboard. Reuse MedicPresence and existing sources, no duplicate tracker/launcher. Clock Tower heartbeat vs actual matched task completion separate; current cards, blockers, approvals, sources, device/runners, project lanes. Green/current verified, yellow decision, red blocker, neutral unknown/stale. Source timestamp and exact evidence link, voice/select detail. No credentials/private email, no external action controls until separately authorized. Independent synthetic stale/partial/unreachable tests, Android boot and actual headset proof separate. Next checkpoint 12:00 ET; no interruption of current Quest build. Plan @c9c6eac83d853ec2b9f4e3cc1a72642131791803 blob be921b68bed7655fd7906fd3aeed8c509afb6970."
   },
   {
    "id": "cal-f7dcfb9a05a25234",
