@@ -1,31 +1,7 @@
 {
- "generated_ts": 1798728048,
+ "generated_ts": 1798729840,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-f148480334ca43c9",
-   "title": "Continuous improvement \u2014 Convert repeated work into tested capabilities",
-   "owner": "crew",
-   "eta_ts": 1798728600,
-   "source": "planned-work-calendar",
-   "event_id": "f148480334ca43c9bc1026fa4a1cef1d"
-  },
-  {
-   "id": "cal-ee6b58e4d4ab4b97",
-   "title": "Continuous improvement \u2014 Crew knowledge transfer and adoption",
-   "owner": "crew",
-   "eta_ts": 1798729200,
-   "source": "planned-work-calendar",
-   "event_id": "ee6b58e4d4ab4b9780aff1e9029c5de3"
-  },
-  {
-   "id": "cal-843b2688aabc4281",
-   "title": "Continuous improvement \u2014 Stale work and expiry handling",
-   "owner": "crew",
-   "eta_ts": 1798729800,
-   "source": "planned-work-calendar",
-   "event_id": "843b2688aabc4281a28172cffe7ec867"
-  },
   {
    "id": "cal-gt1sovac49pf8tg1",
    "title": "Next Presence build \u2014 clean repackage + VM boot-check gate + Quest OS control layer + XR Simulator setup (Bruce confirmed 2026-12-30)",
@@ -49,6 +25,22 @@
    "eta_ts": 1798731000,
    "source": "planned-work-calendar",
    "event_id": "d7572d819aa442c0be1ff8ceb2c5eb89"
+  },
+  {
+   "id": "cal-2ab6123f45a64492",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798731600,
+   "source": "planned-work-calendar",
+   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
+  },
+  {
+   "id": "cal-2c9f38df7caf475c",
+   "title": "Continuous improvement \u2014 Time, tool and compute efficiency",
+   "owner": "crew",
+   "eta_ts": 1798731600,
+   "source": "planned-work-calendar",
+   "event_id": "2c9f38df7caf475cbfc6f116df397c80"
   },
   {
    "id": "cal-5284bf1ce55743e9",
