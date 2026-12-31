@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798726264,
+ "generated_ts": 1798727085,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -4708,21 +4708,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-764805bbf149f2a9",
-   "title": "Echo build Phase 2 \u2014 Alexa ask-Medic skill + endpoint (Bruce design 2026-11-30; go 2026-12-07)",
-   "owner": "medic",
-   "eta_ts": 1796749200,
-   "escalate_ts": 1796749200,
-   "state": "held",
-   "t_claimed": 1797354671,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1796749479,
-   "reoffered_to": "copilot",
-   "reoffered_from": "medic"
-  },
-  {
    "id": "cal-acd47027cec9a32c",
    "title": "Offload Governor step 4 \u2014 Hex sensor build (Tally, to Medic's contract; starts only after the F: rescue completes)",
    "owner": "tally",
@@ -5589,21 +5574,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-f35f051511f8adb8",
-   "title": "Medic stack P1.8: Fleet control program \u2014 design pass (DESIGN.md filed 2026-12-18; Rivet red-team packet filed + wake paired; Blade prototype; build follows DESIGN.md S8 unit order)",
-   "owner": "crew",
-   "eta_ts": 1797615895,
-   "escalate_ts": 1797615895,
-   "state": "held",
-   "t_claimed": 1798222235,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1797616179,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-22117a8ea7ebec24",
    "title": "Rainbow \u2014 corrected real-memory pilot",
    "owner": "crew",
@@ -5803,7 +5773,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798727078,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic peer verification. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:10:00.000Z. Rank actual delays by blocked elapsed time and frequency (wake readiness, Samples historical hold register, Blade activation). Choose one recurring cause and test a bounded fix, not a new dashboard."
   },
   {
    "id": "cal-8cd1ac8dfc3956b1",
@@ -5814,7 +5788,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798727078,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic independently validates crew dependencies. State: QUEUED, initial actual dependency reconciliation captured. PRIORITY failure-first. Read existing Calendar dependencies, actual receipts and owner, detect missing/stale/circular prerequisites and mark affected edge only. ClockTower and Rainbow peer checks don't freeze TypeTrix or Samples intake."
   },
   {
    "id": "cal-568451390e651bbb",
@@ -6006,6 +5984,113 @@
    "reoffered_ts": 1798566280,
    "reoffered_to": "copilot",
    "reoffered_from": "Medic"
+  },
+  {
+   "id": "cal-f35f051511f8adb8",
+   "title": "Medic stack P1.8: Fleet control program \u2014 design pass (DESIGN.md filed 2026-12-18; Rivet red-team packet filed + wake paired; Blade prototype; build follows DESIGN.md S8 unit order)",
+   "owner": "crew",
+   "eta_ts": 1798738800,
+   "escalate_ts": 1798738800,
+   "state": "held",
+   "t_claimed": 1798222235,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1797616179,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
+  },
+  {
+   "id": "cal-764805bbf149f2a9",
+   "title": "Echo build Phase 2 \u2014 Alexa ask-Medic skill + endpoint (Bruce design 2026-11-30; go 2026-12-07)",
+   "owner": "medic",
+   "eta_ts": 1798739400,
+   "escalate_ts": 1798739400,
+   "state": "held",
+   "t_claimed": 1797354671,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1796749479,
+   "reoffered_to": "copilot",
+   "reoffered_from": "medic"
+  },
+  {
+   "id": "cal-839d2bb0efc71a77",
+   "title": "Offload Governor \u2014 reconcile resource sensor",
+   "owner": "crew",
+   "eta_ts": 1798740000,
+   "escalate_ts": 1798740000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-fe0210482ef6ad51",
+   "title": "Aurum storage daemon \u2014 reconcile safe pilot",
+   "owner": "crew",
+   "eta_ts": 1798740600,
+   "escalate_ts": 1798740600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-17d0957a729a460f",
+   "title": "Future Branch \u2014 bounded fallback paths",
+   "owner": "crew",
+   "eta_ts": 1798741200,
+   "escalate_ts": 1798741200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-43a9ba58d0ebdf94",
+   "title": "OmniRoute / OmniCode \u2014 reconcile routing and coding adapters",
+   "owner": "crew",
+   "eta_ts": 1798741800,
+   "escalate_ts": 1798741800,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-5f1cb130242b7609",
+   "title": "Aurum Farmer / Hopper \u2014 build and testbed continuity",
+   "owner": "crew",
+   "eta_ts": 1798742400,
+   "escalate_ts": 1798742400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-f726a750b1840cc4",
+   "title": "ArkmatX dashboard / Chat Tree \u2014 ecosystem interface",
+   "owner": "crew",
+   "eta_ts": 1798743000,
+   "escalate_ts": 1798743000,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-8b8fedaf98ad3562",
+   "title": "GameGPT \u2014 BG3 and No Man's Sky adapters",
+   "owner": "crew",
+   "eta_ts": 1798743600,
+   "escalate_ts": 1798743600,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
   }
  ]
 }
