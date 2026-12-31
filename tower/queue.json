@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798734287,
+ "generated_ts": 1798734884,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5983,7 +5983,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798734878,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Bruce user testing when appropriate. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:20:00.000Z. Prioritize dyslexia-friendly proofreading and low-friction voice interactions. Evaluate concise choices, exact Undo and readable controls on disposable mocked task; no claims about medical outcomes or new provider use."
   },
   {
    "id": "cal-129c47dc0261a735",
