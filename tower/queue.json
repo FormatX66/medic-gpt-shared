@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798741488,
+ "generated_ts": 1798742087,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -6103,7 +6103,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798742082,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-5f1cb130242b7609",
@@ -6115,21 +6119,6 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
-  },
-  {
-   "id": "cal-6f82da4689ca401e",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798742400,
-   "escalate_ts": 1798742400,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798567185,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
   },
   {
    "id": "cal-f726a750b1840cc4",
@@ -6152,6 +6141,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-6f82da4689ca401e",
+   "title": "Rainbow \u2014 grounded recall repair",
+   "owner": "crew",
+   "eta_ts": 1798744200,
+   "escalate_ts": 1798744200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798567185,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-f35f051511f8adb8",
