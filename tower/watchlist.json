@@ -1,22 +1,5 @@
 {
- "generated_ts": 1798749635,
+ "generated_ts": 1798751441,
  "horizon_h": 48,
- "items": [
-  {
-   "id": "cal-f46ea821cb6a4d66",
-   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
-   "owner": "crew",
-   "eta_ts": 1798750500,
-   "source": "planned-work-calendar",
-   "event_id": "f46ea821cb6a4d669b3b54f275e767a1"
-  },
-  {
-   "id": "cal-2ab6123f45a64492",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798751400,
-   "source": "planned-work-calendar",
-   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
-  }
- ]
+ "items": []
 }
