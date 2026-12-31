@@ -1,22 +1,22 @@
 {
- "generated_ts": 1798744242,
+ "generated_ts": 1798746038,
  "horizon_h": 48,
  "items": [
   {
    "id": "cal-2ab6123f45a64492",
    "title": "Rainbow \u2014 grounded recall repair",
    "owner": "crew",
-   "eta_ts": 1798746000,
+   "eta_ts": 1798746900,
    "source": "planned-work-calendar",
    "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
   },
   {
-   "id": "cal-spj1dgioq4gld3ev",
-   "title": "Medic stack P1.8: Fleet control program \u2014 design pass (DESIGN.md filed 2026-12-18; Rivet red-team packet filed + wake paired; Blade prototype; build follows DESIGN.md S8 unit order)",
+   "id": "cal-f46ea821cb6a4d66",
+   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
    "owner": "crew",
-   "eta_ts": 1798746000,
+   "eta_ts": 1798747500,
    "source": "planned-work-calendar",
-   "event_id": "spj1dgioq4gld3evqtnc4ndv0k"
+   "event_id": "f46ea821cb6a4d669b3b54f275e767a1"
   }
  ]
 }
