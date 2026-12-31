@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798731141,
+ "generated_ts": 1798731285,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5709,21 +5709,6 @@
    "reoffered_from": "crew"
   },
   {
-   "id": "cal-5431696e20df9b40",
-   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
-   "owner": "crew",
-   "eta_ts": 1798726200,
-   "escalate_ts": 1798726200,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798563586,
-   "reoffered_to": "copilot",
-   "reoffered_from": "crew"
-  },
-  {
    "id": "cal-f16aeeaea621aa9f",
    "title": "Build verification and learning \u2014 reuse on actual handoffs",
    "owner": "crew",
@@ -5822,7 +5807,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798731278,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:20:00.000Z. Record expected wall time/usage and a bounded retry ceiling within existing card. Report unknown spend clearly; exceeding estimate parks or reoffers affected step, not other projects. No new budget or spending approval implied."
   },
   {
    "id": "cal-1806a4d7f6723a27",
@@ -5901,6 +5890,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-5431696e20df9b40",
+   "title": "Persistent runner supervisor \u2014 recovery of open tasks",
+   "owner": "crew",
+   "eta_ts": 1798732500,
+   "escalate_ts": 1798732500,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798563586,
+   "reoffered_to": "copilot",
+   "reoffered_from": "crew"
   },
   {
    "id": "cal-6f82da4689ca401e",
