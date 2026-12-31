@@ -1,20 +1,12 @@
 {
- "generated_ts": 1798756836,
+ "generated_ts": 1798758637,
  "horizon_h": 48,
  "items": [
-  {
-   "id": "cal-f46ea821cb6a4d66",
-   "title": "TypeTrix continuous proofreading \u2014 N2 live proof",
-   "owner": "crew",
-   "eta_ts": 1798757400,
-   "source": "planned-work-calendar",
-   "event_id": "f46ea821cb6a4d669b3b54f275e767a1"
-  },
   {
    "id": "cal-1340c0b2dd3f4d66",
    "title": "Work card \u2014 recipe enforcement",
    "owner": "crew",
-   "eta_ts": 1798757700,
+   "eta_ts": 1798759500,
    "source": "planned-work-calendar",
    "event_id": "1340c0b2dd3f4d66bc411ce0901fb1bc"
   }
