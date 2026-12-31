@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798733086,
+ "generated_ts": 1798733453,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5870,21 +5870,6 @@
    "reoffered_from": "Rivet; Bruce receives meaningful recommendations. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:40:00.000Z. Review actual recurring run receipts, distinguish useful result from no-change poll and missing outcomes; propose tune, combine or stop only low-value duplicates, keep protected owner commitments intact."
   },
   {
-   "id": "cal-129c47dc0261a735",
-   "title": "Continuous improvement \u2014 Owner correction to durable behavior test",
-   "owner": "Rivet + Medic. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:30:00.000Z. Use precise owner corrections already in project (Blade not Hex; recovery continues while approved work waits; Samples refusals catalog then archive/read). Convert one into scoped test and verify later task chooses correctly. Do not change saved custom instructions unless explicitly requested.",
-   "eta_ts": 1798732500,
-   "escalate_ts": 1798732500,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798732783,
-   "reoffered_to": "copilot",
-   "reoffered_from": "Rivet + Medic. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:30:00.000Z. Use precise owner corrections already in project (Blade not Hex; recovery continues while approved work waits; Samples refusals catalog then archive/read). Convert one into scoped test and verify later task chooses correctly. Do not change saved custom instructions unless explicitly requested."
-  },
-  {
    "id": "cal-5431696e20df9b40",
    "title": "Persistent runner supervisor \u2014 recovery of open tasks",
    "owner": "crew",
@@ -6006,6 +5991,21 @@
    "t_claimed": null,
    "t_effect": null,
    "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-129c47dc0261a735",
+   "title": "Continuous improvement \u2014 Owner correction to durable behavior test",
+   "owner": "Rivet + Medic. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:30:00.000Z. Use precise owner corrections already in project (Blade not Hex; recovery continues while approved work waits; Samples refusals catalog then archive/read). Convert one into scoped test and verify later task chooses correctly. Do not change saved custom instructions unless explicitly requested.",
+   "eta_ts": 1798735200,
+   "escalate_ts": 1798735200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798732783,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet + Medic. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:30:00.000Z. Use precise owner corrections already in project (Blade not Hex; recovery continues while approved work waits; Samples refusals catalog then archive/read). Convert one into scoped test and verify later task chooses correctly. Do not change saved custom instructions unless explicitly requested."
   },
   {
    "id": "cal-b6e9525010c4d798",
