@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798731285,
+ "generated_ts": 1798731889,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5769,21 +5769,6 @@
    "reoffered_from": "Rivet + Medic. State: QUEUED; first evidence captured; source-only independent advance. Existing work-card spine handles identity, authority, timing, handoff and closure. Next checkpoint: 2026-12-31T14:50:00.000Z. Pick one verified shared recipe such as exact source verification, map it to one other seat's actual task and have that seat independently use it. Reuse existing private repo and Calendar receipt; don't treat note delivery as learning."
   },
   {
-   "id": "cal-67dfa90ca33a9812",
-   "title": "Continuous improvement \u2014 Stale work and expiry handling",
-   "owner": "Rivet; Medic confirms canonical expiry semantics. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:00:00.000Z. Use card's existing ETA/expiry, don't create a second clock. Flag stale eligible jobs for reconciliation or reoffer only; never silently delete or treat silence as completion. Keep unresolved extension cap open.",
-   "eta_ts": 1798729800,
-   "escalate_ts": 1798729800,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar",
-   "reoffered": true,
-   "reoffered_ts": 1798730079,
-   "reoffered_to": "copilot",
-   "reoffered_from": "Rivet; Medic confirms canonical expiry semantics. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:00:00.000Z. Use card's existing ETA/expiry, don't create a second clock. Flag stale eligible jobs for reconciliation or reoffer only; never silently delete or treat silence as completion. Keep unresolved extension cap open."
-  },
-  {
    "id": "cal-324bae3fa12d13bd",
    "title": "Continuous improvement \u2014 Outcome scoring and routing quality",
    "owner": "Rivet + Medic. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:10:00.000Z. Use only actual verified deliverables, relevant failure causes and lead time; no score for mere notices or penalties for access/transport faults. Start with distinct real vs read-only Samples counts and actual TypeTrix install vs live test.",
@@ -5848,7 +5833,11 @@
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
-   "source": "planned-work-calendar"
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798731880,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:30:00.000Z. Use existing work-card owner-action field, group genuinely pending choices into compact list with consequences; routine authorized work continues. Do not bundle unrelated required action-time confirmations or ask for resolved choices."
   },
   {
    "id": "cal-8cd1ac8dfc3956b1",
@@ -5886,6 +5875,17 @@
    "owner": "Rivet; Bruce receives meaningful recommendations. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:40:00.000Z. Review actual recurring run receipts, distinguish useful result from no-change poll and missing outcomes; propose tune, combine or stop only low-value duplicates, keep protected owner commitments intact.",
    "eta_ts": 1798732200,
    "escalate_ts": 1798732200,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar"
+  },
+  {
+   "id": "cal-129c47dc0261a735",
+   "title": "Continuous improvement \u2014 Owner correction to durable behavior test",
+   "owner": "Rivet + Medic. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:30:00.000Z. Use precise owner corrections already in project (Blade not Hex; recovery continues while approved work waits; Samples refusals catalog then archive/read). Convert one into scoped test and verify later task chooses correctly. Do not change saved custom instructions unless explicitly requested.",
+   "eta_ts": 1798732500,
+   "escalate_ts": 1798732500,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
@@ -5944,6 +5944,21 @@
    "source": "planned-work-calendar"
   },
   {
+   "id": "cal-67dfa90ca33a9812",
+   "title": "Continuous improvement \u2014 Stale work and expiry handling",
+   "owner": "Rivet; Medic confirms canonical expiry semantics. State: IN_PROGRESS; observed release/re-hold regression verified offline. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:00:00.000Z. Use card's existing ETA/expiry, don't create a second clock. Flag stale eligible jobs for reconciliation or reoffer only; never silently delete or treat silence as completion. Keep unresolved extension cap open.",
+   "eta_ts": 1798733400,
+   "escalate_ts": 1798733400,
+   "state": "queued",
+   "t_claimed": null,
+   "t_effect": null,
+   "source": "planned-work-calendar",
+   "reoffered": true,
+   "reoffered_ts": 1798730079,
+   "reoffered_to": "copilot",
+   "reoffered_from": "Rivet; Medic confirms canonical expiry semantics. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:00:00.000Z. Use card's existing ETA/expiry, don't create a second clock. Flag stale eligible jobs for reconciliation or reoffer only; never silently delete or treat silence as completion. Keep unresolved extension cap open."
+  },
+  {
    "id": "cal-d4d703e31eb82dbb",
    "title": "Continuous improvement \u2014 Source freshness and revalidation",
    "owner": "Rivet. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:00:00.000Z. Use exact source timestamp and confidence on card; revalidate only material stale assumptions before acting. Start with historical Samples backlog vs current offer and dated peer review vs live machine.",
@@ -5971,17 +5986,6 @@
    "owner": "Rivet; Bruce user testing when appropriate. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:20:00.000Z. Prioritize dyslexia-friendly proofreading and low-friction voice interactions. Evaluate concise choices, exact Undo and readable controls on disposable mocked task; no claims about medical outcomes or new provider use.",
    "eta_ts": 1798734600,
    "escalate_ts": 1798734600,
-   "state": "queued",
-   "t_claimed": null,
-   "t_effect": null,
-   "source": "planned-work-calendar"
-  },
-  {
-   "id": "cal-129c47dc0261a735",
-   "title": "Continuous improvement \u2014 Owner correction to durable behavior test",
-   "owner": "Rivet + Medic. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:30:00.000Z. Use precise owner corrections already in project (Blade not Hex; recovery continues while approved work waits; Samples refusals catalog then archive/read). Convert one into scoped test and verify later task chooses correctly. Do not change saved custom instructions unless explicitly requested.",
-   "eta_ts": 1798735200,
-   "escalate_ts": 1798735200,
    "state": "queued",
    "t_claimed": null,
    "t_effect": null,
