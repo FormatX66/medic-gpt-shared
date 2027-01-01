@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798780232,
+ "generated_ts": 1798791035,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5741,7 +5741,7 @@
   {
    "id": "cal-324bae3fa12d13bd",
    "title": "Continuous improvement \u2014 Outcome scoring and routing quality",
-   "owner": "Rivet + Medic. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:10:00.000Z. Use only actual verified deliverables, relevant failure causes and lead time; no score for mere notices or penalties for access/transport faults. Start with distinct real vs read-only Samples counts and actual TypeTrix install vs live test.",
+   "owner": "Rivet + Medic. State: IN_PROGRESS; first real outcome scoring captured. Same existing card spine/no new infrastructure. Next checkpoint: compare the next actual qualification and sender receipts; independent Medic review of the score logic. Use only actual verified deliverables, relevant failure causes and lead time; no score for mere notices or penalties for access/transport faults. Start with distinct real vs read-only Samples counts and actual TypeTrix install vs live test.",
    "eta_ts": 1798730400,
    "escalate_ts": 1798730400,
    "state": "queued",
