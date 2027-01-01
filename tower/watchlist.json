@@ -1,14 +1,5 @@
 {
- "generated_ts": 1798764043,
+ "generated_ts": 1798765834,
  "horizon_h": 48,
- "items": [
-  {
-   "id": "cal-2ab6123f45a64492",
-   "title": "Rainbow \u2014 grounded recall repair",
-   "owner": "crew",
-   "eta_ts": 1798764900,
-   "source": "planned-work-calendar",
-   "event_id": "2ab6123f45a644929a7ddf0a2c7f1243"
-  }
- ]
+ "items": []
 }
