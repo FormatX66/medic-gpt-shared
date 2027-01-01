@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798794641,
+ "generated_ts": 1798807246,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5831,7 +5831,7 @@
   {
    "id": "cal-1790c3e5249abdb1",
    "title": "Continuous improvement \u2014 Automation value and waste review",
-   "owner": "Rivet; Bruce receives meaningful recommendations. State: QUEUED; initial contract review captured. Same existing card spine/no new infrastructure. Next checkpoint: 2026-12-31T15:40:00.000Z. Review actual recurring run receipts, distinguish useful result from no-change poll and missing outcomes; propose tune, combine or stop only low-value duplicates, keep protected owner commitments intact.",
+   "owner": "Rivet; Bruce receives meaningful recommendations. State: IN_PROGRESS; real recurring-run review captured. Same existing card spine/no new infrastructure. Next checkpoint: next eligible morning learning or material owner/receipt change. Review actual recurring run receipts, distinguish useful result from no-change poll and missing outcomes; propose tune, combine or stop only low-value duplicates, keep protected owner commitments intact.",
    "eta_ts": 1798732200,
    "escalate_ts": 1798732200,
    "state": "queued",
