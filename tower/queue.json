@@ -1,5 +1,5 @@
 {
- "generated_ts": 1798791035,
+ "generated_ts": 1798794641,
  "source": "crew-queue-projection",
  "items": [
   {
@@ -5921,7 +5921,7 @@
   {
    "id": "cal-d4d703e31eb82dbb",
    "title": "Continuous improvement \u2014 Source freshness and revalidation",
-   "owner": "Rivet. State: QUEUED; initial scope reviewed. Same work-card spine. Next checkpoint: 2026-12-31T16:00:00.000Z. Use exact source timestamp and confidence on card; revalidate only material stale assumptions before acting. Start with historical Samples backlog vs current offer and dated peer review vs live machine.",
+   "owner": "Rivet. State: IN_PROGRESS; first live source freshness reconciliation verified. Same work-card spine. Next checkpoint: next ordinary source discovery/qualification receipt; no forced repeat. Use exact source timestamp and confidence on card; revalidate only material stale assumptions before acting. Start with historical Samples backlog vs current offer and dated peer review vs live machine.",
    "eta_ts": 1798733400,
    "escalate_ts": 1798733400,
    "state": "queued",
