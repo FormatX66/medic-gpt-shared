@@ -1,7 +1,7 @@
 {
  "approval_pending": false,
- "blocker": false,
- "blocker_reason": null,
+ "blocker": true,
+ "blocker_reason": "mq",
  "hotline": {
   "medic_last_post_ts": null,
   "observed_ts": null,
@@ -13,5 +13,5 @@
   "mq": 1798812931
  },
  "source": "vm-signals-publisher-prep",
- "ts": 1798820949
+ "ts": 1798821548
 }
